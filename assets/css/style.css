@@ -726,6 +726,16 @@ h2[lang="bn"] { letter-spacing: 0; font-weight: 600; line-height: 1.35; }
   .quote-photo { width: min(100%, 320px); }
 }
 @media (max-width: 600px) {
+  /* slider controls: compact row on phones */
+  .slider-ui { gap: 10px; margin-top: 16px; }
+  .slider-count { min-width: 0; font-size: .9rem; margin-right: 4px; }
+  .slider-dots { gap: 6px; }
+  .slider-dots button { width: 7px; height: 7px; }
+  .slider-dots button[aria-selected="true"] { width: 20px; }
+  .round-btn { width: 40px; height: 40px; flex: none; }
+  .round-btn svg { width: 18px; height: 18px; }
+  .round-btn.next { background: var(--brand); color: #fff; }
+
   /* floating help: compact round button */
   .help-fab { width: 54px; height: 54px; padding: 0; justify-content: center; border-radius: 50%; }
   .help-fab .fab-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

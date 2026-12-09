@@ -22,6 +22,7 @@
 
   --sans: "Ubuntu", "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
   --bn: "Hind Siliguri", "Ubuntu", sans-serif;
+  --zh: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC";
 
   --wrap: 1200px;
   --gutter: clamp(18px, 4vw, 40px);
@@ -134,6 +135,26 @@ h2[lang="bn"] { letter-spacing: 0; font-weight: 600; line-height: 1.35; }
 .lang-toggle:hover { background: var(--brand); border-color: var(--brand); color: #fff; }
 .lang-toggle svg { width: 18px; height: 18px; flex: none; }
 .lang-toggle .lt-short { display: none; }
+.lang-toggle .lt-caret { width: 14px; height: 14px; margin-left: -2px; transition: transform .2s; }
+.lang-toggle[aria-expanded="true"] .lt-caret { transform: rotate(180deg); }
+.lang-toggle[lang="zh"] { font-family: "Ubuntu", var(--zh), system-ui, sans-serif; font-weight: 500; }
+.lang-switch { position: relative; flex: none; }
+.lang-menu { position: absolute; right: 0; top: calc(100% + 8px); z-index: 120; min-width: 160px; margin: 0; padding: 6px; list-style: none; background: #fff; border-radius: 18px; box-shadow: 0 24px 48px -16px rgba(0,0,0,.35), 0 0 0 1px rgba(0,0,0,.05); }
+.lang-menu[hidden] { display: none; }
+.lang-menu button { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 11px 14px; border: 0; border-radius: 12px; background: none; color: var(--ink, #1a1a1a); font-family: var(--sans); font-size: .98rem; font-weight: 500; text-align: left; cursor: pointer; }
+.lang-menu button[lang="bn"] { font-family: var(--bn); }
+.lang-menu button[lang="zh"] { font-family: "Ubuntu", var(--zh), system-ui, sans-serif; }
+.lang-menu button:hover, .lang-menu button:focus-visible { background: var(--brand-50); color: var(--brand); outline: none; }
+.lang-menu button[aria-current="true"] { color: var(--brand); font-weight: 600; }
+.lang-menu button[aria-current="true"]::after { content: "✓"; font-size: .9rem; }
+
+/* Chinese mode: Ubuntu for Latin letters, a Chinese system font for the rest */
+html[lang="zh"] body { font-family: "Ubuntu", var(--zh), system-ui, sans-serif; }
+html[lang="zh"] h1, html[lang="zh"] h2, html[lang="zh"] h3, html[lang="zh"] h4, html[lang="zh"] .statement { letter-spacing: .01em; }
+html[lang="zh"] h1 { line-height: 1.2; }
+html[lang="zh"] h2 { line-height: 1.3; }
+html[lang="zh"] .envoy-kicker { letter-spacing: .12em; font-size: .72rem; }
+[lang="zh"] { font-family: "Ubuntu", var(--zh), system-ui, sans-serif; }
 
 /* Bangla mode: Bangla font everywhere, calmer heading spacing */
 html[lang="bn"] body { font-family: var(--bn); }
@@ -197,6 +218,7 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
   .envoy-kicker { display: none; }
   .envoy-name { font-size: 1rem; }
   .envoy-name[lang="en"] { font-size: .92rem; white-space: nowrap; }
+  .envoy-name[lang="zh"] { font-size: .8rem; white-space: nowrap; }
   .envoy-title { font-size: .66rem; }
 }
 

@@ -76,6 +76,8 @@
     "Africa's Other Country Visa Support": 'আফ্রিকার অন্যান্য দেশের ভিসা সহায়তা',
     'Visa guidance and application help for other countries in Africa.': 'আফ্রিকার অন্যান্য দেশের ভিসা নির্দেশনা ও আবেদনে সহায়তা।',
     'Africa Tourism Package': 'আফ্রিকা ট্যুরিজম প্যাকেজ',
+    'Tanzania Visa support': 'তানজানিয়া ভিসা সহায়তা',
+    'Africa’s other country Visa Support': 'আফ্রিকার অন্যান্য দেশের ভিসা সহায়তা',
     'Tour packages for Tanzania and other African countries, planned around your dates and budget.': 'আপনার সময় ও বাজেট অনুযায়ী সাজানো তানজানিয়া ও আফ্রিকার অন্যান্য দেশের ট্যুর প্যাকেজ।',
     'Africa Investment & Business Support': 'আফ্রিকায় বিনিয়োগ ও ব্যবসা সহায়তা',
     'Introductions, market information and practical help for businesses moving into Africa.': 'আফ্রিকায় ব্যবসা সম্প্রসারণে আগ্রহী প্রতিষ্ঠানের জন্য যোগাযোগ, বাজার-তথ্য ও বাস্তব সহায়তা।',

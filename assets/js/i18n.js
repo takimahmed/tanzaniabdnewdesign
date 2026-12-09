@@ -198,6 +198,7 @@
     'Stone Town, Zanzibar': 'স্টোন টাউন, জাঞ্জিবার',
     'Dr. Eng. Rafiqul Islam': 'ড. ইঞ্জিঃ রফিকুল ইসলাম',
     'Flag of Tanzania': 'তানজানিয়ার পতাকা',
+    'Flag of Bangladesh': 'বাংলাদেশের পতাকা',
     'Dr. Eng. Rafiqul Islam on Facebook': 'ফেসবুকে ড. ইঞ্জিঃ রফিকুল ইসলাম',
     'Young Rafiqul Islam, around the time he joined the United Nations in Tanzania': 'তানজানিয়ায় জাতিসংঘে যোগদানের সময়ের তরুণ রফিকুল ইসলাম',
     "Rafiqul Islam's portrait from when he started working with the United Nations in Tanzania, over a map of Africa made of national flags": 'জাতীয় পতাকায় আঁকা আফ্রিকার মানচিত্রের ওপর তানজানিয়ায় জাতিসংঘে কাজ শুরুর সময়ের রফিকুল ইসলামের ছবি',

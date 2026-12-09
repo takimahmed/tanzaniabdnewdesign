@@ -131,6 +131,7 @@
     'More videos and updates every week on our Facebook page.': 'প্রতি সপ্তাহে আরও ভিডিও ও খবর পাবেন আমাদের ফেসবুক পেজে।',
     'Follow us on Facebook': 'ফেসবুকে ফলো করুন',
     'Featured': 'বিশেষ ব্যক্তিত্ব',
+    'Bangladesh': 'বাংলাদেশ',
     'Rafiq Khan CIP': 'রফিক খান সিআইপি',
     'Vice President, NRB World · President, AVS Group USA, Inc. · Managing Director, AVS Real Estate': 'ভাইস প্রেসিডেন্ট, এনআরবি ওয়ার্ল্ড · প্রেসিডেন্ট, AVS Group USA, Inc. · ব্যবস্থাপনা পরিচালক, AVS Real Estate',
 

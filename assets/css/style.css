@@ -128,6 +128,19 @@ h2[lang="bn"] { letter-spacing: 0; font-weight: 600; line-height: 1.35; }
 .header-phone { display: inline-flex; align-items: center; gap: 8px; color: var(--brand); font-weight: 500; text-decoration: none; font-size: .95rem; }
 .header-phone svg { width: 18px; height: 18px; }
 
+/* language switch */
+.lang-toggle { display: inline-flex; align-items: center; gap: 7px; height: 44px; padding: 0 16px 0 13px; border: 1px solid var(--brand-100); border-radius: 999px; background: var(--brand-50); color: var(--brand); font-family: var(--bn); font-size: .95rem; font-weight: 600; line-height: 1; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+.lang-toggle[lang="en"] { font-family: var(--sans); font-weight: 500; }
+.lang-toggle:hover { background: var(--brand); border-color: var(--brand); color: #fff; }
+.lang-toggle svg { width: 18px; height: 18px; flex: none; }
+.lang-toggle .lt-short { display: none; }
+
+/* Bangla mode: Bangla font everywhere, calmer heading spacing */
+html[lang="bn"] body { font-family: var(--bn); }
+html[lang="bn"] h1, html[lang="bn"] h2, html[lang="bn"] h3, html[lang="bn"] h4, html[lang="bn"] .statement { letter-spacing: 0; }
+html[lang="bn"] h1 { line-height: 1.25; }
+html[lang="bn"] h2 { line-height: 1.3; font-weight: 500; }
+
 .nav-toggle { display: none; width: 46px; height: 46px; border: 0; background: var(--brand-50); border-radius: 50%; cursor: pointer; position: relative; }
 .nav-toggle span, .nav-toggle span::before, .nav-toggle span::after { position: absolute; left: 14px; width: 18px; height: 2px; border-radius: 2px; background: var(--brand); content: ""; transition: transform .2s, background .2s; }
 .nav-toggle span { top: 22px; }
@@ -726,6 +739,12 @@ h2[lang="bn"] { letter-spacing: 0; font-weight: 600; line-height: 1.35; }
   .quote-photo { width: min(100%, 320px); }
 }
 @media (max-width: 600px) {
+  /* language switch: short label on phones */
+  .header-actions { gap: 8px; }
+  .lang-toggle { height: 46px; min-width: 46px; padding: 0 13px; gap: 0; justify-content: center; border: 0; }
+  .lang-toggle svg, .lang-toggle .lt-long { display: none; }
+  .lang-toggle .lt-short { display: inline; }
+
   /* slider controls: compact row on phones */
   .slider-ui { gap: 10px; margin-top: 16px; }
   .slider-count { min-width: 0; font-size: .9rem; margin-right: 4px; }

@@ -1,0 +1,367 @@
+(function () {
+  'use strict';
+
+  /* ---------- Header: scrolled state + mobile menu ---------- */
+  var header = document.querySelector('.site-header');
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('site-nav');
+
+  function onScroll() { header.classList.toggle('is-scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  function setMenu(open) {
+    document.body.classList.toggle('nav-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  toggle.addEventListener('click', function () { setMenu(!document.body.classList.contains('nav-open')); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+
+  /* ---------- Reveal on scroll ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('is-in'); });
+  }
+
+  /* ---------- Video modal ---------- */
+  var modal = document.getElementById('video-modal');
+  var mVideo = modal.querySelector('.modal-video');
+  var mTitle = modal.querySelector('#modal-title');
+  var mBody = modal.querySelector('.modal-body');
+  var mLast = null;
+
+  function openModal(id) {
+    var tpl = document.getElementById(id);
+    if (!tpl) return;
+    mLast = document.activeElement;
+    var yt = tpl.getAttribute('data-yt');
+    mVideo.innerHTML = '';
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + yt + '?autoplay=1&rel=0';
+    f.title = tpl.getAttribute('data-title');
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    f.allowFullscreen = true;
+    mVideo.appendChild(f);
+    mTitle.textContent = tpl.getAttribute('data-title');
+    mTitle.setAttribute('lang', /[ঀ-৿]/.test(mTitle.textContent) ? 'bn' : 'en');
+    mBody.innerHTML = '';
+    mBody.appendChild(tpl.content.cloneNode(true));
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    modal.querySelector('.modal-close').focus();
+  }
+  function closeModal() {
+    modal.hidden = true;
+    mVideo.innerHTML = '';
+    document.body.style.overflow = '';
+    if (mLast) mLast.focus();
+  }
+  document.querySelectorAll('[data-modal]').forEach(function (b) {
+    b.addEventListener('click', function () { openModal(b.getAttribute('data-modal')); });
+  });
+  modal.querySelector('.modal-close').addEventListener('click', closeModal);
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) closeModal(); });
+
+  /* ---------- Gallery ---------- */
+  // Albums come from WordPress (Tanzania Site → Photo Albums), printed by wp_localize_script as window.TG.
+  var TGD = window.TG || {};
+  var albums = TGD.albums || [];
+  var LIMIT = parseInt(TGD.limit, 10) || 9;
+
+  var tabsEl = document.querySelector('.tabs');
+  var panel = document.querySelector('.album');
+  if (panel && albums.length) {   // gallery page / section only
+  var grid = panel.querySelector('.album-grid');
+  var descEl = panel.querySelector('.album-desc');
+  var moreBtn = panel.querySelector('.album-more button');
+  var current = 0;
+
+  albums.forEach(function (a, i) {
+    var t = document.createElement('button');
+    t.className = 'tab';
+    t.type = 'button';
+    t.setAttribute('role', 'tab');
+    t.id = 'album-tab-' + i;
+    t.appendChild(document.createTextNode(a.title));
+    var cnt = document.createElement('span');
+    cnt.className = 'count';
+    cnt.textContent = a.photos.length;
+    t.appendChild(cnt);
+    t.addEventListener('click', function () { showAlbum(i); });
+    t.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        var n = (i + (e.key === 'ArrowRight' ? 1 : -1) + albums.length) % albums.length;
+        showAlbum(n);
+        tabsEl.children[n].focus();
+      }
+    });
+    tabsEl.appendChild(t);
+  });
+
+  function showAlbum(i) {
+    current = i;
+    var a = albums[i];
+    Array.prototype.forEach.call(tabsEl.children, function (t, k) {
+      t.setAttribute('aria-selected', String(k === i));
+      t.tabIndex = k === i ? 0 : -1;
+    });
+    panel.setAttribute('aria-labelledby', 'album-tab-' + i);
+    descEl.textContent = a.desc;
+    if (a.lang) descEl.setAttribute('lang', a.lang); else descEl.removeAttribute('lang');
+
+    grid.innerHTML = '';
+    var compact = a.photos.length <= 5;
+    grid.classList.toggle('is-compact', compact);
+    grid.style.setProperty('--cols', compact ? a.photos.length : 4);
+    a.photos.forEach(function (p, k) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Open photo ' + (k + 1) + ' of ' + a.photos.length);
+      if (!compact && a.photos.length > LIMIT && k >= LIMIT) b.classList.add('is-hidden');
+      var img = document.createElement('img');
+      img.src = p.sm;
+      img.alt = p.alt || (a.title + ', photo ' + (k + 1));
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      b.appendChild(img);
+      b.addEventListener('click', function () { openLightbox(k); });
+      grid.appendChild(b);
+    });
+    moreBtn.hidden = compact || a.photos.length <= LIMIT;
+    moreBtn.textContent = 'Show all ' + a.photos.length + ' photos';
+  }
+
+  moreBtn.addEventListener('click', function () {
+    grid.querySelectorAll('.is-hidden').forEach(function (b) { b.classList.remove('is-hidden'); });
+    moreBtn.hidden = true;
+  });
+
+  showAlbum(0);
+
+  /* ---------- Lightbox ---------- */
+  var lb = document.querySelector('.lightbox');
+  var lbImg = lb.querySelector('img');
+  var lbCount = lb.querySelector('.lb-count');
+  var idx = 0, lastFocus = null;
+
+  function render() {
+    var a = albums[current];
+    lbImg.src = a.photos[idx].lg;
+    lbImg.alt = a.photos[idx].alt || (a.title + ', photo ' + (idx + 1));
+    lbCount.textContent = a.title + ' — ' + (idx + 1) + ' / ' + a.photos.length;
+  }
+  function openLightbox(k) {
+    idx = k; lastFocus = document.activeElement;
+    render();
+    lb.hidden = false;
+    document.body.style.overflow = 'hidden';
+    lb.querySelector('.lb-close').focus();
+  }
+  function closeLightbox() {
+    lb.hidden = true;
+    document.body.style.overflow = '';
+    lbImg.removeAttribute('src');
+    if (lastFocus) lastFocus.focus();
+  }
+  function step(d) {
+    var n = albums[current].photos.length;
+    idx = (idx + d + n) % n;
+    render();
+  }
+
+  lb.querySelector('.lb-close').addEventListener('click', closeLightbox);
+  lb.querySelector('.lb-prev').addEventListener('click', function () { step(-1); });
+  lb.querySelector('.lb-next').addEventListener('click', function () { step(1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLightbox(); });
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') step(-1);
+    if (e.key === 'ArrowRight') step(1);
+    if (e.key === 'Tab') {
+      var f = lb.querySelectorAll('button');
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  // Swipe on touch screens
+  var x0 = null;
+  lb.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1);
+    x0 = null;
+  });
+  } // end gallery
+
+  /* ---------- Enquiry form → email ---------- */
+  var form = document.getElementById('enquiry');
+  if (form) {   // contact page / section only
+  var note = form.querySelector('.form-note');
+  var F = form.elements;
+  form.addEventListener('submit', function (e) {
+    var name = F.name.value.trim();
+    var email = F.email.value.trim();
+    var msg = F.message.value.trim();
+    if (!name || !email || !msg || !F.email.checkValidity()) {
+      e.preventDefault();
+      note.textContent = 'Please add your name, a valid email address and a short message.';
+      note.className = 'form-note is-error';
+      (!name ? F.name : (!email || !F.email.checkValidity()) ? F.email : F.message).focus();
+      return;
+    }
+    // Valid: the form is sent to WordPress (saved under Tanzania Site → Enquiries and emailed).
+    note.textContent = 'Sending…';
+    note.className = 'form-note';
+    form.querySelector('[type="submit"]').disabled = true;
+  });
+
+  /* ---------- "Get a quote" pre-selects the topic ---------- */
+  function pickQuote() {
+    for (var i = 0; i < F.topic.options.length; i++) {
+      if (F.topic.options[i].value === 'Quote request') { F.topic.selectedIndex = i; return; }
+    }
+  }
+  document.querySelectorAll('[data-topic="quote"]').forEach(function (a) {
+    a.addEventListener('click', pickQuote);
+  });
+  // arriving from another page's "Get a quote" link (contact.html?topic=quote)
+  if (/[?&]topic=quote\b/.test(location.search)) pickQuote();
+  // after sending, show the message in view
+  if (/[?&]enquiry=/.test(location.search)) note.scrollIntoView({ block: 'center' });
+  } // end form
+
+  /* ---------- Read more (long Bangla texts) ---------- */
+  document.querySelectorAll('.read-more').forEach(function (btn) {
+    var box = btn.previousElementSibling;
+    btn.addEventListener('click', function () {
+      var open = box.hidden;
+      box.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = open ? 'সংক্ষেপে দেখুন' : 'আরও পড়ুন';
+    });
+  });
+
+  /* ---------- City slider ---------- */
+  document.querySelectorAll('[data-slider]').forEach(function (root) {
+    var slides = root.querySelectorAll('.slide');
+    var dots = root.querySelector('.slider-dots');
+    var count = root.querySelector('.slider-count');
+    var n = slides.length, at = 0, timer = null;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var pad = function (v) { return (v < 10 ? '0' : '') + v; };
+
+    slides.forEach(function (s, i) {
+      s.setAttribute('role', 'group');
+      s.setAttribute('aria-roledescription', 'slide');
+      s.setAttribute('aria-label', (i + 1) + ' of ' + n);
+      var d = document.createElement('button');
+      d.type = 'button';
+      d.setAttribute('role', 'tab');
+      d.setAttribute('aria-label', 'Show slide ' + (i + 1));
+      d.addEventListener('click', function () { go(i); restart(); });
+      dots.appendChild(d);
+    });
+
+    function go(i) {
+      at = (i + n) % n;
+      slides.forEach(function (s, k) {
+        s.classList.toggle('is-active', k === at);
+        s.setAttribute('aria-hidden', String(k !== at));
+      });
+      Array.prototype.forEach.call(dots.children, function (d, k) { d.setAttribute('aria-selected', String(k === at)); });
+      count.textContent = pad(at + 1) + ' / ' + pad(n);
+    }
+    function restart() {
+      clearInterval(timer);
+      if (!reduce) timer = setInterval(function () { go(at + 1); }, 5500);
+    }
+    root.querySelector('.prev').addEventListener('click', function () { go(at - 1); restart(); });
+    root.querySelector('.next').addEventListener('click', function () { go(at + 1); restart(); });
+    root.addEventListener('mouseenter', function () { clearInterval(timer); });
+    root.addEventListener('mouseleave', restart);
+    root.addEventListener('focusin', function () { clearInterval(timer); });
+
+    var sx = null;
+    root.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; }, { passive: true });
+    root.addEventListener('touchend', function (e) {
+      if (sx === null) return;
+      var dx = e.changedTouches[0].clientX - sx;
+      if (Math.abs(dx) > 40) { go(at + (dx < 0 ? 1 : -1)); restart(); }
+      sx = null;
+    });
+
+    go(0);
+    restart();
+  });
+
+  /* ---------- Newsletter ---------- */
+  var sub = document.getElementById('subscribe');
+  if (sub) {
+    sub.addEventListener('submit', function (e) {
+      var input = sub.querySelector('input[type="email"]');
+      var note = sub.querySelector('.sub-note');
+      if (!input.value.trim() || !input.checkValidity()) {
+        e.preventDefault();
+        note.textContent = 'Please enter a valid email address.';
+        note.className = 'sub-note is-error';
+        input.focus();
+      }
+      // valid: sent to WordPress (listed in Appearance → Tanzania Setup)
+    });
+  }
+
+  /* ---------- Highlight current section in the menu ---------- */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]:not(.nav-cta)'));
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        links.forEach(function (l) { l.classList.toggle('is-current', l.getAttribute('href') === '#' + en.target.id); });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    ['services', 'about', 'gallery', 'videos', 'contact'].forEach(function (id) {
+      var el = document.getElementById(id); if (el) spy.observe(el);
+    });
+    window.addEventListener('scroll', function () {
+      if (window.scrollY < 400) links.forEach(function (l) { l.classList.toggle('is-current', l.getAttribute('href') === '#top'); });
+    }, { passive: true });
+  }
+
+  /* ---------- Services row: endless auto-scroll on phones/tablets ----------
+     The items are copied once (hidden from screen readers) so the row can
+     loop seamlessly; CSS does the moving and only on screens <= 1100px. */
+  var svcList = document.querySelector('.svc-strip ul');
+  if (svcList) {
+    Array.prototype.slice.call(svcList.children).forEach(function (li) {
+      var c = li.cloneNode(true);
+      c.classList.add('svc-dup');
+      c.setAttribute('aria-hidden', 'true');
+      c.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; });
+      svcList.appendChild(c);
+    });
+    var svcResume = null;
+    svcList.addEventListener('touchstart', function () {
+      clearTimeout(svcResume);
+      svcList.classList.add('is-paused');
+    }, { passive: true });
+    svcList.addEventListener('touchend', function () {
+      svcResume = setTimeout(function () { svcList.classList.remove('is-paused'); }, 1800);
+    }, { passive: true });
+  }
+
+  var y = document.getElementById('year');
+  if (y) y.textContent = new Date().getFullYear();
+})();

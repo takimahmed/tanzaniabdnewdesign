@@ -1,0 +1,6 @@
+/* Block editor: same fonts and colours as the site. */
+body { font-family: "Ubuntu", "Hind Siliguri", system-ui, sans-serif; color: #4a514c; font-size: 17px; line-height: 1.75; }
+h1, h2, h3, h4 { color: #1a1d1b; font-weight: 500; letter-spacing: -.015em; line-height: 1.2; }
+a { color: #0b7a3e; }
+.wp-block-button__link { border-radius: 999px; background: #0b7a3e; color: #fff; }
+[lang="bn"] { font-family: "Hind Siliguri", "Ubuntu", sans-serif; }

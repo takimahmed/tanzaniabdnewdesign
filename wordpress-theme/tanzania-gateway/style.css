@@ -1,0 +1,16 @@
+/*
+Theme Name: Tanzania Gateway
+Theme URI: https://github.com/takimahmed/tanzaniabdnewdesign
+Author: Tanzania: The Gateway to Africa
+Description: Theme for Tanzania: The Gateway to Africa (Dhaka). Every section is editable: texts and images in Appearance → Customize → Tanzania Theme; services, albums, videos, slides, partners and milestones as their own post types; any section can be placed on any page with the [tg_section] shortcode or the "Tanzania sections" block patterns. Includes English / বাংলা / 中文 switcher, a working enquiry form (saved in the dashboard and emailed) and newsletter sign-up. Run Appearance → Tanzania Setup once to import the demo content.
+Version: 1.0.0
+Requires at least: 6.3
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: tanzania-gateway
+Tags: custom-menu, custom-logo, featured-images, theme-options, translation-ready, block-patterns
+*/
+
+/* The site styles live in assets/css/style.css (shared with the HTML version) and assets/css/wp.css (WordPress additions). */

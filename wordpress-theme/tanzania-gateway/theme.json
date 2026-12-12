@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.3/theme.json",
+	"version": 2,
+	"settings": {
+		"appearanceTools": false,
+		"layout": { "contentSize": "760px", "wideSize": "1200px" },
+		"color": {
+			"palette": [
+				{ "slug": "brand", "name": "Tanzania green", "color": "#0b7a3e" },
+				{ "slug": "brand-dark", "name": "Dark green", "color": "#075a2d" },
+				{ "slug": "brand-deep", "name": "Deep green", "color": "#053f20" },
+				{ "slug": "brand-50", "name": "Light green", "color": "#eaf5ee" },
+				{ "slug": "gold", "name": "Gold", "color": "#d8b45a" },
+				{ "slug": "ink", "name": "Ink", "color": "#1a1d1b" },
+				{ "slug": "soft", "name": "Soft grey", "color": "#f7f7f6" },
+				{ "slug": "white", "name": "White", "color": "#ffffff" }
+			]
+		},
+		"typography": {
+			"fontFamilies": [
+				{ "slug": "ubuntu", "name": "Ubuntu", "fontFamily": "\"Ubuntu\", \"Hind Siliguri\", system-ui, sans-serif" },
+				{ "slug": "bangla", "name": "Hind Siliguri (Bangla)", "fontFamily": "\"Hind Siliguri\", \"Ubuntu\", sans-serif" }
+			]
+		}
+	}
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 183" width="278" height="183">
+  <defs>
+    <clipPath id="wave">
+      <path d="M20 12 C62 4 104 20 148 22 C192 24 232 18 266 30 L268 168 C232 158 194 164 150 162 C106 160 64 146 22 152 Z"/>
+    </clipPath>
+    <linearGradient id="shade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset=".18" stop-color="#000" stop-opacity=".10"/>
+      <stop offset=".38" stop-color="#fff" stop-opacity=".14"/>
+      <stop offset=".6" stop-color="#000" stop-opacity=".14"/>
+      <stop offset=".82" stop-color="#fff" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#wave)">
+    <rect width="278" height="183" fill="#006a4e"/>
+    <ellipse cx="132" cy="88" rx="50" ry="51" fill="#f42a41"/>
+    <rect width="278" height="183" fill="url(#shade)"/>
+  </g>
+</svg>

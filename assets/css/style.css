@@ -190,7 +190,7 @@ html[lang="bn"] h2 { line-height: 1.3; font-weight: 500; }
 .envoy-logo img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 8px 12px rgba(0,0,0,.4)); }
 
 /* flags on gold staffs, one at each side */
-.envoy-flags { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 4px 0 3px; }
+.envoy-flags { display: flex; align-items: center; justify-content: center; gap: 20px; margin: 4px 0 3px; }
 
 .envoy-flag { display: block; width: 34px; height: auto; border-radius: 2px; filter: drop-shadow(0 3px 5px rgba(0,0,0,.35)); }
 /* small gold flag pole with a ball on top */
@@ -223,7 +223,7 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
   .envoy-bar { gap: 8px; }
   .envoy-logo { width: 56px; height: 56px; }
   .envoy-flag { width: 26px; }
-  .envoy-flags { gap: 7px; margin-bottom: 3px; }
+  .envoy-flags { gap: 14px; margin-bottom: 3px; }
     .envoy-center { gap: 8px; }
   .envoy-halo { padding: 4px; }
   .envoy-portrait { width: 48px; }

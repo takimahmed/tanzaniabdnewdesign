@@ -104,6 +104,7 @@
 
   var tabsEl = document.querySelector('.tabs');
   var panel = document.querySelector('.album');
+  if (panel) {   // gallery page / section only
   var grid = panel.querySelector('.album-grid');
   var descEl = panel.querySelector('.album-desc');
   var moreBtn = panel.querySelector('.album-more button');
@@ -224,9 +225,11 @@
     if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1);
     x0 = null;
   });
+  } // end gallery
 
   /* ---------- Enquiry form → email ---------- */
   var form = document.getElementById('enquiry');
+  if (form) {   // contact page / section only
   var note = form.querySelector('.form-note');
   var F = form.elements;
   form.addEventListener('submit', function (e) {
@@ -250,6 +253,9 @@
   document.querySelectorAll('[data-topic="quote"]').forEach(function (a) {
     a.addEventListener('click', function () { F.topic.value = 'Quote request'; });
   });
+  // arriving from another page's "Get a quote" link (contact.html?topic=quote)
+  if (/[?&]topic=quote\b/.test(location.search)) F.topic.value = 'Quote request';
+  } // end form
 
   /* ---------- Read more (long Bangla texts) ---------- */
   document.querySelectorAll('.read-more').forEach(function (btn) {

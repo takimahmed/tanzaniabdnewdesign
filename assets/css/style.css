@@ -253,6 +253,19 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
 
 /* ---------- Hero (full-width green, City Bank style) ---------- */
 
+/* ---------- Page title band (inner pages) ---------- */
+.page-hero { position: relative; color: #fff; padding: 44px 0 56px; }
+.page-hero .crumbs { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-size: .92rem; color: rgba(255,255,255,.7); }
+.page-hero .crumbs a { color: #e8cd82; text-decoration: none; }
+.page-hero .crumbs a:hover { text-decoration: underline; }
+.page-hero h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 500; line-height: 1.05; letter-spacing: -.025em; }
+.page-hero p { margin: 16px 0 0; max-width: 40em; font-size: clamp(1rem, 1.3vw, 1.15rem); font-weight: 300; line-height: 1.55; color: rgba(255,255,255,.88); }
+@media (max-width: 600px) { .page-hero { padding: 28px 0 36px; } }
+.page-hero--overlap { padding-bottom: 150px; }
+/* inner pages: the page title already names the section, so drop its repeated heading */
+.page-first > .wrap > .sec-title:first-child { display: none; }
+.section.page-first { padding-top: clamp(48px, 6vw, 80px); }
+
 /* one continuous green stage behind the envoy band and the hero */
 .top-stage {
   position: relative; overflow: hidden;

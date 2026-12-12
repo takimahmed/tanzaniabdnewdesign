@@ -691,10 +691,19 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
 .sub-note { margin: 10px 0 0 4px; font-size: .8rem; color: #7a827d; }
 .sub-note.is-error { color: #c0392b; }
 .sub-note.is-ok { color: var(--brand); }
-.f-social { display: flex; gap: 26px; margin-top: 30px; }
-.f-social a { color: var(--ink-2); }
-.f-social a:hover { color: var(--brand); }
-.f-social svg { width: 20px; height: 20px; }
+/* social icons (footer + contact card) */
+.socials { display: flex; flex-wrap: wrap; gap: 10px; }
+.socials a { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--brand-50); color: var(--brand); text-decoration: none; transition: background .2s, color .2s, transform .2s; }
+.socials a:hover { color: #fff; transform: translateY(-2px); }
+.socials .s-fb:hover { background: #1877f2; }
+.socials .s-wa:hover { background: #25d366; }
+.socials .s-mail:hover, .socials .s-tel:hover { background: var(--brand); }
+.socials svg { width: 20px; height: 20px; }
+.f-social { margin-top: 30px; }
+.f-social a { background: #fff; box-shadow: 0 6px 16px -8px rgba(0,0,0,.25), 0 0 0 1px rgba(11,122,62,.12); }
+.c-social { display: flex; align-items: center; gap: 14px; margin: 4px 0 26px; }
+.c-social > span { font-size: .9rem; color: rgba(255,255,255,.75); }
+.c-social .socials a { background: rgba(255,255,255,.14); color: #fff; }
 .site-footer h4 { margin: 4px 0 18px; font-size: clamp(1.3rem, 1.7vw, 1.5rem); font-weight: 500; color: var(--ink); letter-spacing: -.01em; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; }
 .site-footer li { margin-bottom: 7px; font-size: 1.06rem; line-height: 1.5; }

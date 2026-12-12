@@ -358,6 +358,28 @@
     }, { passive: true });
   }
 
+  /* ---------- Services row: endless auto-scroll on phones/tablets ----------
+     The items are copied once (hidden from screen readers) so the row can
+     loop seamlessly; CSS does the moving and only on screens <= 1100px. */
+  var svcList = document.querySelector('.svc-strip ul');
+  if (svcList) {
+    Array.prototype.slice.call(svcList.children).forEach(function (li) {
+      var c = li.cloneNode(true);
+      c.classList.add('svc-dup');
+      c.setAttribute('aria-hidden', 'true');
+      c.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; });
+      svcList.appendChild(c);
+    });
+    var svcResume = null;
+    svcList.addEventListener('touchstart', function () {
+      clearTimeout(svcResume);
+      svcList.classList.add('is-paused');
+    }, { passive: true });
+    svcList.addEventListener('touchend', function () {
+      svcResume = setTimeout(function () { svcList.classList.remove('is-paused'); }, 1800);
+    }, { passive: true });
+  }
+
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();

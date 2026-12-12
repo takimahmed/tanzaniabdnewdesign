@@ -124,6 +124,15 @@ h2[lang="bn"] { letter-spacing: 0; font-weight: 600; line-height: 1.35; }
 .nav a:hover { background: var(--brand-50); color: var(--brand); }
 .nav a.is-current { background: var(--brand); color: #fff; }
 .nav-mobile-only { display: none; }
+@media (max-width: 1240px) {
+  .header-bar { gap: 14px; }
+  .nav ul { gap: 2px; }
+  .nav a { padding: 10px 13px; }
+}
+/* small laptops: Contact is in the menu, so the quote button gives way */
+@media (max-width: 1100px) and (min-width: 921px) {
+  .header-actions .pill { display: none; }
+}
 
 .header-actions { display: flex; align-items: center; gap: 14px; flex: none; }
 .header-phone { display: inline-flex; align-items: center; gap: 8px; color: var(--brand); font-weight: 500; text-decoration: none; font-size: .95rem; }

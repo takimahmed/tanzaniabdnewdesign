@@ -435,7 +435,13 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
 
 /* ---------- Statement + mosaic ---------- */
 
-.statement-wrap { background: var(--bg-soft); margin-top: -140px; padding-top: calc(clamp(72px, 9vw, 120px) + 140px); }
+.statement-wrap { background: var(--bg-soft); }
+/* when it follows the interview video, slide under the video's lower half */
+.feature-video + .statement-wrap { margin-top: -140px; padding-top: calc(clamp(72px, 9vw, 120px) + 140px); }
+.why-sec + .statement-wrap { background: #fff; }
+/* interview video just before the contact card: give the card room instead of overlapping */
+.feature-video + .contact-sec { padding-top: clamp(56px, 7vw, 88px); }
+.feature-video + .contact-sec .contact-card { margin-top: 0; }
 .statement { margin: 0 auto 64px; max-width: 30em; text-align: center; font-size: clamp(1.5rem, 2.7vw, 2.2rem); line-height: 1.38; font-weight: 400; letter-spacing: -.01em; }
 
 .mosaic { display: grid; grid-template-columns: 1fr 1fr 0.8fr; gap: 18px; align-items: end; max-width: 1000px; margin: 0 auto; }

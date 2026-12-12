@@ -580,7 +580,7 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
 .album-more { margin-top: 28px; text-align: center; }
 .album-more .pill { -webkit-appearance: none; appearance: none; min-height: 48px; padding: 11px 28px; font-family: inherit; font-size: 1rem; line-height: 1.5; color: var(--brand); background: #fff; }
 .album-more .pill:hover { color: #fff; background: var(--brand); }
-html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.05rem; line-height: 1.6; padding-top: 10px; padding-bottom: 12px; }
+html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; font-weight: 600; line-height: 1.6; padding-top: 10px; padding-bottom: 12px; }
 #gallery { padding-bottom: clamp(56px, 7vw, 90px); }
 
 /* ---------- News / video cards ---------- */

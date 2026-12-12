@@ -578,7 +578,7 @@
     [/^\d+$/, function (m) { return bnNum(m[0]); }],
     [/^(.+), photo (\d+)$/, function (m) { return (BN[m[1]] || m[1]) + ', ছবি ' + bnNum(m[2]); }],
     [/^(\d+) \/ (\d+)$/, function (m) { return bnNum(m[1]) + ' / ' + bnNum(m[2]); }],
-    [/^Show all (\d+) photos$/, function (m) { return 'সব ' + bnNum(m[1]) + 'টি ছবি দেখুন'; }],
+    [/^Show all (\d+) photos$/, function (m) { return 'সব ছবি দেখুন';   // count is on the album tab already }],
     [/^Open photo (\d+) of (\d+)$/, function (m) { return 'ছবি ' + bnNum(m[1]) + ' / ' + bnNum(m[2]); }],
     [/^Show slide (\d+)$/, function (m) { return 'স্লাইড ' + bnNum(m[1]); }],
     [/^(.+) — (\d+) \/ (\d+)$/, function (m) { return (BN[m[1]] || m[1]) + ' — ' + bnNum(m[2]) + ' / ' + bnNum(m[3]); }]

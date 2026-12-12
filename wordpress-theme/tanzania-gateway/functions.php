@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'TG_VERSION', '1.0.0' );
+define( 'TG_VERSION', '1.0.1' );
 
 require get_template_directory() . '/inc/defaults.php';
 require get_template_directory() . '/inc/helpers.php';

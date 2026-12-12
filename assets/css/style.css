@@ -184,16 +184,15 @@ html[lang="bn"] h2 { line-height: 1.3; font-weight: 500; }
 
 .envoy { position: relative; color: #fff; border-bottom: 1px solid transparent; border-image: linear-gradient(90deg, transparent, rgba(216,180,90,.5), transparent) 1;
   background: radial-gradient(520px 100px at 50% 50%, rgba(255,236,170,.12), transparent 75%); }
-.envoy-bar { height: 100px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; }
+.envoy-bar { min-height: 100px; display: flex; align-items: center; justify-content: center; padding-top: 10px; padding-bottom: 10px; }
 /* logo matches the portrait's outer size (53px + 6px ring padding each side = 65px) */
 .envoy-logo { flex: none; display: grid; place-items: center; width: 65px; height: 65px; }
 .envoy-logo img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 8px 12px rgba(0,0,0,.4)); }
 
 /* flags on gold staffs, one at each side */
-.envoy-staff { position: relative; flex: none; display: block; padding-left: 7px; align-self: center; margin-top: 8px; }
-.envoy-staff::before { content: ""; position: absolute; left: 0; top: -6px; width: 3px; height: calc(100% + 26px); border-radius: 2px; background: linear-gradient(90deg, #8a6420, #f3dc95, #a87b2c); box-shadow: 2px 4px 8px rgba(0,0,0,.3); }
-.envoy-staff::after { content: ""; position: absolute; left: -3px; top: -13px; width: 9px; height: 9px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #fff4c8, #c99a3c 60%, #7d5a1c); }
-.envoy-flag { display: block; width: 74px; height: auto; filter: drop-shadow(0 8px 12px rgba(0,0,0,.4)); }
+.envoy-flags { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 0 5px; }
+.envoy-flags i { font-style: normal; font-size: .7rem; color: #f6dd8f; }
+.envoy-flag { display: block; width: 34px; height: auto; border-radius: 2px; filter: drop-shadow(0 3px 5px rgba(0,0,0,.35)); }
 
 /* centre: portrait + name */
 .envoy-center { display: flex; align-items: center; justify-content: center; gap: 20px; min-width: 0; }
@@ -219,9 +218,9 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
 @media (max-width: 600px) {
   .envoy-bar { gap: 8px; }
   .envoy-logo { width: 56px; height: 56px; }
-  .envoy-flag { width: 30px; }
-  .envoy-staff { padding-left: 5px; }
-  .envoy-center { gap: 8px; }
+  .envoy-flag { width: 26px; }
+  .envoy-flags { gap: 7px; margin-bottom: 3px; }
+    .envoy-center { gap: 8px; }
   .envoy-halo { padding: 4px; }
   .envoy-portrait { width: 48px; }
   .envoy-kicker { display: none; }
@@ -940,8 +939,6 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
   .hero h1 { font-size: clamp(1.55rem, 8.1vw, 2rem); }
   .hero-actions { gap: 20px; }
   /* envoy band grows instead of squashing its text */
-  .envoy-bar { height: auto; min-height: 100px; padding-top: 10px; padding-bottom: 10px; }
-  .envoy-flag { width: 24px; }
   .envoy-title { font-size: .62rem; line-height: 1.35; }
   /* cards: icon above the text so the text gets the full width */
   .g4 .card, .card-sm { display: block; padding: 20px 18px; }
@@ -954,8 +951,6 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 }
 @media (max-width: 380px) {
   /* very small phones: flags give way so the name and title can breathe */
-  .envoy-bar { grid-template-columns: 1fr; }
-  .envoy-staff { display: none; }
   .envoy-title { font-size: .68rem; }
 }
 @media (max-width: 600px) {

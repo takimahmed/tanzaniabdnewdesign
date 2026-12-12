@@ -190,9 +190,13 @@ html[lang="bn"] h2 { line-height: 1.3; font-weight: 500; }
 .envoy-logo img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 8px 12px rgba(0,0,0,.4)); }
 
 /* flags on gold staffs, one at each side */
-.envoy-flags { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 0 5px; }
+.envoy-flags { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 4px 0 3px; }
 .envoy-flags i { font-style: normal; font-size: .7rem; color: #f6dd8f; }
 .envoy-flag { display: block; width: 34px; height: auto; border-radius: 2px; filter: drop-shadow(0 3px 5px rgba(0,0,0,.35)); }
+/* small gold flag pole with a ball on top */
+.envoy-pole { position: relative; display: block; padding: 4px 0 6px 5px; }
+.envoy-pole::before { content: ""; position: absolute; left: 0; top: 0; bottom: -2px; width: 2px; border-radius: 1px; background: linear-gradient(90deg, #8a6420, #f3dc95, #a87b2c); box-shadow: 1px 2px 4px rgba(0,0,0,.3); }
+.envoy-pole::after { content: ""; position: absolute; left: -2px; top: -4px; width: 6px; height: 6px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #fff4c8, #c99a3c 60%, #7d5a1c); }
 
 /* centre: portrait + name */
 .envoy-center { display: flex; align-items: center; justify-content: center; gap: 20px; min-width: 0; }

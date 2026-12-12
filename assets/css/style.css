@@ -191,7 +191,7 @@ html[lang="bn"] h2 { line-height: 1.3; font-weight: 500; }
 
 /* flags on gold staffs, one at each side */
 .envoy-flags { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 4px 0 3px; }
-.envoy-flags i { font-style: normal; font-size: .7rem; color: #f6dd8f; }
+
 .envoy-flag { display: block; width: 34px; height: auto; border-radius: 2px; filter: drop-shadow(0 3px 5px rgba(0,0,0,.35)); }
 /* small gold flag pole with a ball on top */
 .envoy-pole { position: relative; display: block; padding: 4px 0 6px 5px; }

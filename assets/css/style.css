@@ -925,3 +925,40 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
   .quote-photo { width: min(72%, 260px); }
   .quote-flag { width: 60px; }
 }
+
+/* ---------- Small phones (≤ 400px): keep everything inside the screen ---------- */
+.hero-grid > * { min-width: 0; }
+@media (max-width: 400px) {
+  /* hero title scales with the screen so "Your Gateway to Africa" stays on one line */
+  .hero h1 { font-size: clamp(1.55rem, 8.1vw, 2rem); }
+  .hero-actions { gap: 20px; }
+  /* envoy band grows instead of squashing its text */
+  .envoy-bar { height: auto; min-height: 100px; padding-top: 10px; padding-bottom: 10px; }
+  .envoy-flag { width: 24px; }
+  .envoy-title { font-size: .62rem; line-height: 1.35; }
+  /* cards: icon above the text so the text gets the full width */
+  .g4 .card, .card-sm { display: block; padding: 20px 18px; }
+  .g4 .card .ic, .card-sm .ic { margin-bottom: 14px; }
+  /* timeline: one column */
+  .timeline { grid-template-columns: 1fr; }
+  /* contact card: less padding */
+  .contact-info { padding: 26px 20px; }
+  .form { margin: 8px; padding: 22px 18px; }
+}
+@media (max-width: 380px) {
+  /* very small phones: flags give way so the name and title can breathe */
+  .envoy-bar { grid-template-columns: 1fr; }
+  .envoy-staff { display: none; }
+  .envoy-title { font-size: .68rem; }
+}
+@media (max-width: 600px) {
+  /* gallery: all albums visible as a stacked list instead of a hidden side-scroll */
+  .tabs { display: flex; flex-direction: column; flex-wrap: nowrap; overflow: visible; border-radius: 18px; }
+  .tab { display: flex; align-items: center; justify-content: space-between; gap: 10px; text-align: left; white-space: normal; border-radius: 13px; }
+}
+@media (max-width: 400px) {
+  /* contact card: "Follow us" on its own line, icons in one row */
+  .c-social { flex-wrap: wrap; gap: 10px; }
+  .c-social > span { width: 100%; }
+  .c-social .socials a { width: 40px; height: 40px; }
+}

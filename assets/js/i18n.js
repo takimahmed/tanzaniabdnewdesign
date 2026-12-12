@@ -14,6 +14,7 @@
   var BN = {
     'Tanzania: The Gateway to Africa — Visa, Travel & Investment Support from Dhaka': 'তানজানিয়া: দ্য গেটওয়ে টু আফ্রিকা — ঢাকা থেকে ভিসা, ভ্রমণ ও বিনিয়োগ সহায়তা',
     'Skip to content': 'মূল বিষয়ে যান',
+    'Need help? Chat on WhatsApp': 'সাহায্য লাগবে? হোয়াটসঅ্যাপে কথা বলুন',
     'Follow us': 'আমাদের ফলো করুন',
     'Social media': 'সোশ্যাল মিডিয়া',
     'WhatsApp': 'হোয়াটসঅ্যাপ',
@@ -294,6 +295,7 @@
   var ZH = {
     'Tanzania: The Gateway to Africa — Visa, Travel & Investment Support from Dhaka': '坦桑尼亚：通往非洲的门户 — 达卡签证、旅行与投资支持',
     'Skip to content': '跳到正文',
+    'Need help? Chat on WhatsApp': '需要帮助？通过 WhatsApp 联系我们',
     'Follow us': '关注我们',
     'Social media': '社交媒体',
     'About — Tanzania: The Gateway to Africa': '关于 — 坦桑尼亚：通往非洲的门户',

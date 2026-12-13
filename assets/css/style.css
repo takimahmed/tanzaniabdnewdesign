@@ -308,31 +308,46 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
   background: linear-gradient(160deg, rgba(255,255,255,.13), rgba(255,255,255,.03));
 }
 .hero::after { content: ""; position: absolute; left: -10%; bottom: -40%; width: 60%; height: 80%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.06), transparent); }
-/* background photos: five city shots that crossfade slowly, under a green overlay so the white text stays readable */
+/* background photos: six of Tanzania's best-known places that crossfade slowly (7s each),
+   under a green overlay so the white text stays readable. -m files are lighter versions for phones. */
 .hero-bg { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
 .hero-bg span {
-  position: absolute; inset: 0; background-size: cover; background-position: center 40%; filter: saturate(1.15) contrast(1.05);
-  opacity: 0; animation: hero-fade 35s linear infinite;
+  position: absolute; inset: 0; background-size: cover; background-position: center; filter: saturate(1.1);
+  opacity: 0; animation: hero-fade 42s linear infinite;
 }
-.hero-bg span:nth-child(1) { opacity: 1; animation-delay: 0s; }
+.hb-kilimanjaro { background-image: url(../img/hero/kilimanjaro.jpg); background-position: center 60% !important; }
+.hb-nungwi      { background-image: url(../img/hero/zanzibar-nungwi.jpg); }
+.hb-giraffe     { background-image: url(../img/hero/serengeti-giraffe.jpg); background-position: 70% center !important; }
+.hb-ngorongoro  { background-image: url(../img/hero/ngorongoro.jpg); }
+.hb-dhow        { background-image: url(../img/hero/zanzibar-dhow-sunset.jpg); }
+.hb-sunrise     { background-image: url(../img/hero/serengeti-sunrise.jpg); }
+@media (max-width: 920px) {
+  .hb-kilimanjaro { background-image: url(../img/hero/kilimanjaro-m.jpg); }
+  .hb-nungwi      { background-image: url(../img/hero/zanzibar-nungwi-m.jpg); }
+  .hb-giraffe     { background-image: url(../img/hero/serengeti-giraffe-m.jpg); }
+  .hb-ngorongoro  { background-image: url(../img/hero/ngorongoro-m.jpg); }
+  .hb-dhow        { background-image: url(../img/hero/zanzibar-dhow-sunset-m.jpg); }
+  .hb-sunrise     { background-image: url(../img/hero/serengeti-sunrise-m.jpg); }
+}
 .hero-bg span:nth-child(2) { animation-delay: 7s; }
 .hero-bg span:nth-child(3) { animation-delay: 14s; }
 .hero-bg span:nth-child(4) { animation-delay: 21s; }
 .hero-bg span:nth-child(5) { animation-delay: 28s; }
-@keyframes hero-fade {
-  0%   { opacity: 0; transform: scale(1.02); }
-  6%   { opacity: 1; }
-  20%  { opacity: 1; }
-  26%  { opacity: 0; transform: scale(1.1); }
-  100% { opacity: 0; transform: scale(1.1); }
+.hero-bg span:nth-child(6) { animation-delay: 35s; }
+@keyframes hero-fade {          /* 42s loop: fade in 2s, show 7s, fade out 2s */
+  0%    { opacity: 0; transform: scale(1.02); }
+  5%    { opacity: 1; }
+  16.7% { opacity: 1; }
+  21.7% { opacity: 0; transform: scale(1.08); }
+  100%  { opacity: 0; transform: scale(1.08); }
 }
-.hero-bg span:nth-child(1) { animation-name: hero-fade-first; }
-@keyframes hero-fade-first {  /* first photo is visible straight away */
-  0%   { opacity: 1; transform: scale(1.02); }
-  20%  { opacity: 1; }
-  26%  { opacity: 0; transform: scale(1.1); }
-  94%  { opacity: 0; transform: scale(1.02); }
-  100% { opacity: 1; transform: scale(1.02); }
+.hero-bg span:nth-child(1) { opacity: 1; animation-name: hero-fade-first; }
+@keyframes hero-fade-first {    /* first photo is visible straight away */
+  0%    { opacity: 1; transform: scale(1.02); }
+  16.7% { opacity: 1; }
+  21.7% { opacity: 0; transform: scale(1.08); }
+  95%   { opacity: 0; transform: scale(1.02); }
+  100%  { opacity: 1; transform: scale(1.02); }
 }
 .hero-bg::after {
   content: ""; position: absolute; inset: 0;
@@ -1036,3 +1051,7 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 
 /* the light curved panel would leave a visible edge across the background photos */
 .hero-bg ~ .hero-shape { display: none; }
+
+/* photo credits for the header pictures */
+.footer-bottom .photo-credits { flex-basis: 100%; order: 3; font-size: .74rem; line-height: 1.5; color: #8a929a; }
+.footer-bottom .photo-credits a { color: inherit; text-decoration: underline; }

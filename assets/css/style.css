@@ -308,19 +308,44 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
   background: linear-gradient(160deg, rgba(255,255,255,.13), rgba(255,255,255,.03));
 }
 .hero::after { content: ""; position: absolute; left: -10%; bottom: -40%; width: 60%; height: 80%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.06), transparent); }
-/* background photo: Dar es Salaam skyline, under a green overlay so the white text stays readable */
-.hero {
+/* background photos: five city shots that crossfade slowly, under a green overlay so the white text stays readable */
+.hero-bg { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
+.hero-bg span {
+  position: absolute; inset: 0; background-size: cover; background-position: center 40%;
+  opacity: 0; animation: hero-fade 35s linear infinite;
+}
+.hero-bg span:nth-child(1) { opacity: 1; animation-delay: 0s; }
+.hero-bg span:nth-child(2) { animation-delay: 7s; }
+.hero-bg span:nth-child(3) { animation-delay: 14s; }
+.hero-bg span:nth-child(4) { animation-delay: 21s; }
+.hero-bg span:nth-child(5) { animation-delay: 28s; }
+@keyframes hero-fade {
+  0%   { opacity: 0; transform: scale(1.02); }
+  6%   { opacity: 1; }
+  20%  { opacity: 1; }
+  26%  { opacity: 0; transform: scale(1.1); }
+  100% { opacity: 0; transform: scale(1.1); }
+}
+.hero-bg span:nth-child(1) { animation-name: hero-fade-first; }
+@keyframes hero-fade-first {  /* first photo is visible straight away */
+  0%   { opacity: 1; transform: scale(1.02); }
+  20%  { opacity: 1; }
+  26%  { opacity: 0; transform: scale(1.1); }
+  94%  { opacity: 0; transform: scale(1.02); }
+  100% { opacity: 1; transform: scale(1.02); }
+}
+.hero-bg::after {
+  content: ""; position: absolute; inset: 0;
   background:
     linear-gradient(90deg, rgba(5,63,32,.94) 0%, rgba(7,90,45,.82) 38%, rgba(7,90,45,.45) 72%, rgba(7,90,45,.3) 100%),
-    linear-gradient(180deg, rgba(5,63,32,.55) 0%, transparent 25%, transparent 75%, rgba(5,63,32,.5) 100%),
-    url(../img/city/pexels-droneafrica-18218728.jpg) center 40% / cover no-repeat;
+    linear-gradient(180deg, rgba(5,63,32,.55) 0%, transparent 25%, transparent 75%, rgba(5,63,32,.5) 100%);
 }
 @media (max-width: 920px) {
-  .hero {
-    background:
-      linear-gradient(180deg, rgba(5,63,32,.9) 0%, rgba(7,90,45,.8) 45%, rgba(7,90,45,.55) 100%),
-      url(../img/city/pexels-droneafrica-18218728.jpg) center / cover no-repeat;
-  }
+  .hero-bg::after { background: linear-gradient(180deg, rgba(5,63,32,.9) 0%, rgba(7,90,45,.8) 45%, rgba(7,90,45,.55) 100%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-bg span { animation: none; }
+  .hero-bg span:nth-child(1) { opacity: 1; }
 }
 .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: end; min-height: 0; }
 .hero-copy { align-self: center; padding: 56px 0 70px; }

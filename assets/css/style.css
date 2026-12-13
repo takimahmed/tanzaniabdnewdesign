@@ -352,11 +352,14 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
 .hero-bg::after {
   content: ""; position: absolute; inset: 0;
   background:
+    /* top: services strip + envoy band (about 260px) a little darker so their text reads */
+    linear-gradient(180deg, rgba(5,63,32,.5) 0, rgba(5,63,32,.32) 250px, rgba(5,63,32,0) 340px),
     linear-gradient(90deg, rgba(5,63,32,.78) 0%, rgba(7,90,45,.55) 35%, rgba(7,90,45,.18) 65%, rgba(7,90,45,.05) 100%),
-    linear-gradient(180deg, rgba(5,63,32,.4) 0%, transparent 20%, transparent 80%, rgba(5,63,32,.35) 100%);
+    linear-gradient(180deg, transparent 75%, rgba(5,63,32,.35) 100%);
 }
 @media (max-width: 920px) {
-  .hero-bg::after { background: linear-gradient(180deg, rgba(5,63,32,.72) 0%, rgba(7,90,45,.55) 45%, rgba(7,90,45,.3) 100%); }
+  .hero-bg::after { background:
+    linear-gradient(180deg, rgba(5,63,32,.62) 0, rgba(5,63,32,.5) 260px, rgba(7,90,45,.48) 420px, rgba(7,90,45,.3) 100%); }
 }
 @media (prefers-reduced-motion: reduce) {
   .hero-bg span { animation: none; }
@@ -1050,7 +1053,11 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 }
 
 /* the light curved panel would leave a visible edge across the background photos */
-.hero-bg ~ .hero-shape { display: none; }
+.hero-bg ~ .hero .hero-shape { display: none; }
+/* strip and envoy text over the photos */
+.hero-bg ~ .svc-strip a, .hero-bg ~ .envoy .envoy-id { text-shadow: 0 1px 10px rgba(0,30,12,.6), 0 1px 2px rgba(0,30,12,.5); }
+.hero-bg ~ .svc-strip { background: none; }
+.hero-bg ~ .svc-strip a { background: rgba(5,63,32,.28); }
 
 /* photo credits for the header pictures */
 .footer-bottom .photo-credits { flex-basis: 100%; order: 3; font-size: .74rem; line-height: 1.5; color: #8a929a; }

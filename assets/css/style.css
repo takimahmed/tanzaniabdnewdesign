@@ -308,6 +308,20 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
   background: linear-gradient(160deg, rgba(255,255,255,.13), rgba(255,255,255,.03));
 }
 .hero::after { content: ""; position: absolute; left: -10%; bottom: -40%; width: 60%; height: 80%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.06), transparent); }
+/* background photo: Dar es Salaam skyline, under a blue overlay so the white text stays readable */
+.hero {
+  background:
+    linear-gradient(90deg, rgba(12,74,110,.94) 0%, rgba(3,105,161,.82) 38%, rgba(3,105,161,.45) 72%, rgba(3,105,161,.3) 100%),
+    linear-gradient(180deg, rgba(12,74,110,.55) 0%, transparent 25%, transparent 75%, rgba(12,74,110,.5) 100%),
+    url(../img/city/pexels-droneafrica-18218728.jpg) center 40% / cover no-repeat;
+}
+@media (max-width: 920px) {
+  .hero {
+    background:
+      linear-gradient(180deg, rgba(12,74,110,.9) 0%, rgba(3,105,161,.8) 45%, rgba(3,105,161,.55) 100%),
+      url(../img/city/pexels-droneafrica-18218728.jpg) center / cover no-repeat;
+  }
+}
 .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: end; min-height: 0; }
 .hero-copy { align-self: center; padding: 56px 0 70px; }
 .hero h1 .nw { white-space: nowrap; }

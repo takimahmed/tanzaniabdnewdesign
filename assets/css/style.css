@@ -1062,3 +1062,9 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 /* photo credits for the header pictures */
 .footer-bottom .photo-credits { flex-basis: 100%; order: 3; font-size: .74rem; line-height: 1.5; color: #8a929a; }
 .footer-bottom .photo-credits a { color: inherit; text-decoration: underline; }
+
+/* services strip on large screens: items centred with an even gap, divider exactly in the middle of each gap */
+@media (min-width: 1101px) {
+  .svc-strip ul { --svc-gap: clamp(18px, 2.6vw, 44px); justify-content: center; gap: var(--svc-gap); }
+  .svc-strip li + li::before { left: calc(var(--svc-gap) / -2); }
+}

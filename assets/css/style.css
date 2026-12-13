@@ -1057,7 +1057,7 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 /* strip and envoy text over the photos */
 .hero-bg ~ .svc-strip a, .hero-bg ~ .envoy .envoy-id { text-shadow: 0 1px 10px rgba(0,30,12,.6), 0 1px 2px rgba(0,30,12,.5); }
 .hero-bg ~ .svc-strip { background: none; }
-.hero-bg ~ .svc-strip a { background: rgba(5,63,32,.28); }
+.hero-bg ~ .svc-strip a { background: rgba(5,63,32,.28); padding: 5px 16px 5px 5px; }   /* even space around the round icon */
 
 /* photo credits for the header pictures */
 .footer-bottom .photo-credits { flex-basis: 100%; order: 3; font-size: .74rem; line-height: 1.5; color: #8a929a; }

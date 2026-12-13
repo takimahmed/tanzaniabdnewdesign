@@ -1,15 +1,15 @@
 /* ==========================================================================
    Tanzania: The Gateway to Africa
-   Clean white layout, one strong accent (sky blue), Ubuntu.
+   Clean white layout, one strong accent (Tanzania green), Ubuntu.
    To switch the accent colour, change --brand / --brand-dark / --brand-deep / --brand-50 / --brand-100.
    ========================================================================== */
 
 :root {
-  --brand: #0284c7;
-  --brand-dark: #0369a1;
-  --brand-deep: #0c4a6e;
-  --brand-50: #eaf6fd;
-  --brand-100: #cfe9fa;
+  --brand: #0b7a3e;
+  --brand-dark: #075a2d;
+  --brand-deep: #053f20;
+  --brand-50: #eaf5ee;
+  --brand-100: #d3eadb;
 
   --ink: #1a1d1b;
   --ink-2: #4a514c;
@@ -78,7 +78,7 @@ h2[lang="bn"] { letter-spacing: 0; font-weight: 600; line-height: 1.35; }
   transition: background .25s var(--ease), color .25s var(--ease), border-color .25s var(--ease), transform .25s var(--ease), box-shadow .25s;
 }
 .pill:active { transform: translateY(1px); }
-.pill-brand { background: var(--brand); color: #fff; box-shadow: 0 8px 18px -8px rgba(2, 132, 199, .6); }
+.pill-brand { background: var(--brand); color: #fff; box-shadow: 0 8px 18px -8px rgba(11, 122, 62, .6); }
 .pill-brand:hover { background: var(--brand-dark); }
 .pill-white { background: #fff; color: var(--brand); }
 .pill-white:hover { box-shadow: 0 14px 30px -10px rgba(0,0,0,.35); }
@@ -213,7 +213,7 @@ html[lang="bn"] h2 { line-height: 1.3; font-weight: 500; }
   animation: envoy-spin 24s linear infinite; }
 @keyframes envoy-spin { to { transform: rotate(360deg); } }
 .envoy-portrait { position: relative; margin: 0; width: 53px; aspect-ratio: 1; border-radius: 50%; overflow: hidden;
-  background: radial-gradient(circle at 50% 28%, #38bdf8 0%, var(--brand) 42%, var(--brand-deep) 100%);
+  background: radial-gradient(circle at 50% 28%, #1aa55a 0%, var(--brand) 42%, var(--brand-deep) 100%);
   box-shadow: 0 0 0 3px var(--brand-deep), 0 14px 24px -10px rgba(0,0,0,.7); }
 .envoy-portrait img { position: absolute; left: 50%; bottom: -2%; width: 96%; height: auto; transform: translateX(-50%); }
 .envoy-id { min-width: 0; text-align: center; }
@@ -308,17 +308,17 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
   background: linear-gradient(160deg, rgba(255,255,255,.13), rgba(255,255,255,.03));
 }
 .hero::after { content: ""; position: absolute; left: -10%; bottom: -40%; width: 60%; height: 80%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.06), transparent); }
-/* background photo: Dar es Salaam skyline, under a blue overlay so the white text stays readable */
+/* background photo: Dar es Salaam skyline, under a green overlay so the white text stays readable */
 .hero {
   background:
-    linear-gradient(90deg, rgba(12,74,110,.94) 0%, rgba(3,105,161,.82) 38%, rgba(3,105,161,.45) 72%, rgba(3,105,161,.3) 100%),
-    linear-gradient(180deg, rgba(12,74,110,.55) 0%, transparent 25%, transparent 75%, rgba(12,74,110,.5) 100%),
+    linear-gradient(90deg, rgba(5,63,32,.94) 0%, rgba(7,90,45,.82) 38%, rgba(7,90,45,.45) 72%, rgba(7,90,45,.3) 100%),
+    linear-gradient(180deg, rgba(5,63,32,.55) 0%, transparent 25%, transparent 75%, rgba(5,63,32,.5) 100%),
     url(../img/city/pexels-droneafrica-18218728.jpg) center 40% / cover no-repeat;
 }
 @media (max-width: 920px) {
   .hero {
     background:
-      linear-gradient(180deg, rgba(12,74,110,.9) 0%, rgba(3,105,161,.8) 45%, rgba(3,105,161,.55) 100%),
+      linear-gradient(180deg, rgba(5,63,32,.9) 0%, rgba(7,90,45,.8) 45%, rgba(7,90,45,.55) 100%),
       url(../img/city/pexels-droneafrica-18218728.jpg) center / cover no-repeat;
   }
 }
@@ -377,11 +377,11 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
 .hero-phones { position: relative; align-self: end; height: 560px; }
 .phone {
   position: absolute; bottom: -40px; width: 300px; padding: 10px 10px 0;
-  border-radius: 46px 46px 0 0; background: #e6f0f6;
+  border-radius: 46px 46px 0 0; background: #e9efe9;
   box-shadow: 0 0 0 1px rgba(255,255,255,.35), 0 40px 80px -30px rgba(0,0,0,.55);
 }
 .phone::before { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 6px solid rgba(255,255,255,.55); border-bottom: 0; pointer-events: none; }
-.phone-a { z-index: 2; height: 540px; background: linear-gradient(180deg, #0377b4 0 205px, #f3f7fa 205px); }
+.phone-a { z-index: 2; height: 540px; background: linear-gradient(180deg, #0b6b37 0 205px, #f4f6f4 205px); }
 
 .phone-head { padding: 20px 18px 0; color: #fff; }
 .ph-row { display: flex; align-items: center; justify-content: space-between; }
@@ -501,7 +501,7 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
   transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s;
 }
 .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: transparent; }
-.card .ic { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--brand); color: #fff; box-shadow: 0 8px 18px -8px rgba(2,132,199,.7); }
+.card .ic { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--brand); color: #fff; box-shadow: 0 8px 18px -8px rgba(11,122,62,.7); }
 .card .ic svg { width: 22px; height: 22px; }
 .card h3 { margin: 22px 0 10px; font-size: 1.12rem; font-weight: 500; line-height: 1.35; }
 .card p { margin: 0; font-size: .92rem; color: var(--muted); }
@@ -551,7 +551,7 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
 .un-card {
   margin: 0; max-width: 340px; border-radius: var(--r); overflow: hidden; padding-bottom: 14px;
   background: linear-gradient(to bottom right, #1eb53a 0 39%, #fcd116 39% 42.5%, #111 42.5% 57.5%, #fcd116 57.5% 61%, #00a3dd 61%);
-  box-shadow: 0 30px 60px -30px rgba(12,74,110,.55);
+  box-shadow: 0 30px 60px -30px rgba(5,63,32,.55);
 }
 .un-flag { display: block; position: relative; padding: 34px 40px 24px; }
 .un-flag img {
@@ -633,7 +633,7 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 .news h3 { margin: 18px 6px 8px; font-size: 1.12rem; font-weight: 600; line-height: 1.45; }
 .news p { margin: 0 6px 20px; font-size: .9rem; color: var(--muted); flex: 1; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .news .pill { margin: 0 6px; padding: 10px 18px; font-size: .88rem; }
-.news-featured { background: var(--brand); border-color: var(--brand); color: #fff; transform: translateY(-14px); box-shadow: 0 30px 50px -24px rgba(2,132,199,.7); }
+.news-featured { background: var(--brand); border-color: var(--brand); color: #fff; transform: translateY(-14px); box-shadow: 0 30px 50px -24px rgba(11,122,62,.7); }
 .news-featured:hover { transform: translateY(-18px); }
 .news-featured p { color: rgba(255,255,255,.85); }
 
@@ -645,7 +645,7 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 /* Stories from Africa: dark band */
 .videos-sec {
   position: relative; overflow: hidden; color: #fff; padding-top: clamp(64px, 7vw, 96px);
-  background: radial-gradient(700px 420px at 85% 0%, rgba(2,132,199,.45), transparent 70%), radial-gradient(600px 400px at 0% 100%, rgba(2,132,199,.28), transparent 70%), #08141c;
+  background: radial-gradient(700px 420px at 85% 0%, rgba(11,122,62,.45), transparent 70%), radial-gradient(600px 400px at 0% 100%, rgba(11,122,62,.28), transparent 70%), #0b1711;
 }
 .videos-sec .sec-title { margin-bottom: clamp(40px, 5vw, 60px); }
 .videos-sec .sec-title h2 { color: #fff; }
@@ -656,7 +656,7 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 .videos-sec .news p { color: rgba(255,255,255,.62); }
 .videos-sec .news .pill-outline { background: transparent; color: #fff; border-color: rgba(255,255,255,.35); }
 .videos-sec .news .pill-outline:hover { background: #fff; color: var(--brand-deep); border-color: #fff; }
-.videos-sec .news-featured { background: var(--brand); border-color: var(--brand); box-shadow: 0 30px 60px -24px rgba(2,132,199,.9); }
+.videos-sec .news-featured { background: var(--brand); border-color: var(--brand); box-shadow: 0 30px 60px -24px rgba(11,122,62,.9); }
 .videos-sec .news-featured p { color: rgba(255,255,255,.88); }
 .videos-sec .news-featured .pill-white { color: var(--brand-deep); }
 .videos-follow { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-top: 48px; padding: 22px 0; border-top: 1px solid rgba(255,255,255,.12); border-bottom: 1px solid rgba(255,255,255,.12); }
@@ -715,10 +715,10 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 .subscribe { max-width: 300px; }
 .sub-field {
   display: flex; align-items: center; gap: 8px; padding: 5px 5px 5px 16px; border-radius: 999px;
-  background: #fff; border: 1.5px solid #e3e6e8; box-shadow: 0 10px 24px -16px rgba(12,74,110,.35);
+  background: #fff; border: 1.5px solid #e3e6e8; box-shadow: 0 10px 24px -16px rgba(5,63,32,.35);
   transition: border-color .2s, box-shadow .2s;
 }
-.sub-field:focus-within { border-color: var(--brand); box-shadow: 0 0 0 4px rgba(2,132,199,.12), 0 10px 24px -16px rgba(12,74,110,.35); }
+.sub-field:focus-within { border-color: var(--brand); box-shadow: 0 0 0 4px rgba(11,122,62,.12), 0 10px 24px -16px rgba(5,63,32,.35); }
 .sub-ic { flex: none; width: 18px; height: 18px; color: var(--brand); }
 .sub-field input { flex: 1; min-width: 0; padding: 9px 0; font: inherit; font-size: .92rem; color: var(--ink); border: 0; background: transparent; }
 .sub-field input:focus { outline: none; }
@@ -741,7 +741,7 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 .socials .s-mail:hover, .socials .s-tel:hover { background: var(--brand); }
 .socials svg { width: 20px; height: 20px; }
 .f-social { margin-top: 30px; }
-.f-social a { background: #fff; box-shadow: 0 6px 16px -8px rgba(0,0,0,.25), 0 0 0 1px rgba(2,132,199,.12); }
+.f-social a { background: #fff; box-shadow: 0 6px 16px -8px rgba(0,0,0,.25), 0 0 0 1px rgba(11,122,62,.12); }
 .c-social { display: flex; align-items: center; gap: 14px; margin: 4px 0 26px; }
 .c-social > span { font-size: .9rem; color: rgba(255,255,255,.75); }
 .c-social .socials a { background: rgba(255,255,255,.14); color: #fff; }
@@ -771,7 +771,7 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 .help-fab {
   position: fixed; right: 22px; bottom: 22px; z-index: 90; display: inline-flex; align-items: center; gap: 10px;
   padding: 14px 22px; border-radius: 999px; background: var(--brand); color: #fff; font-weight: 500; text-decoration: none;
-  box-shadow: 0 16px 30px -10px rgba(2,132,199,.7); transition: transform .25s var(--ease), background .2s;
+  box-shadow: 0 16px 30px -10px rgba(11,122,62,.7); transition: transform .25s var(--ease), background .2s;
 }
 .help-fab:hover { background: var(--brand-dark); transform: translateY(-2px); }
 .help-fab svg { color: #fff; }
@@ -780,7 +780,7 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 
 /* ---------- Modal & lightbox ---------- */
 
-.modal { position: fixed; inset: 0; z-index: 300; display: grid; place-items: center; padding: 20px; background: rgba(8, 14, 20, .75); backdrop-filter: blur(4px); }
+.modal { position: fixed; inset: 0; z-index: 300; display: grid; place-items: center; padding: 20px; background: rgba(10, 16, 13, .75); backdrop-filter: blur(4px); }
 .modal-box { position: relative; width: min(100%, 920px); max-height: calc(100vh - 40px); overflow: auto; border-radius: var(--r-lg); background: #fff; }
 .modal-video { aspect-ratio: 16 / 9; background: #000; }
 .modal-video iframe { width: 100%; height: 100%; border: 0; display: block; }
@@ -790,7 +790,7 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 .modal-close { position: absolute; z-index: 2; right: 14px; top: 14px; display: grid; place-items: center; width: 42px; height: 42px; border: 0; border-radius: 50%; background: #fff; color: var(--ink); cursor: pointer; box-shadow: var(--shadow); }
 .modal-close svg { width: 20px; height: 20px; }
 
-.lightbox { position: fixed; inset: 0; z-index: 300; background: rgba(6, 10, 16, .95); display: grid; grid-template-columns: 72px 1fr 72px; grid-template-rows: 64px 1fr 56px; align-items: center; }
+.lightbox { position: fixed; inset: 0; z-index: 300; background: rgba(8, 12, 10, .95); display: grid; grid-template-columns: 72px 1fr 72px; grid-template-rows: 64px 1fr 56px; align-items: center; }
 .lightbox img { grid-column: 2; grid-row: 2; max-height: calc(100vh - 140px); max-width: 100%; margin: 0 auto; object-fit: contain; border-radius: 10px; }
 .lb-btn { background: none; border: 0; color: #fff; cursor: pointer; width: 56px; height: 56px; display: grid; place-items: center; opacity: .8; }
 .lb-btn:hover { opacity: 1; }

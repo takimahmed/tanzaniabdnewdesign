@@ -679,7 +679,6 @@
     updateToggle();
     mo.takeRecords();
     busy = false;
-    try { localStorage.setItem('site-lang', lang); } catch (e) {}
   }
 
   /* Keep translating text the page adds later (gallery, video pop-ups, messages). */
@@ -743,6 +742,8 @@
         var o = e.target.closest('[data-lang]');
         if (!o) return;
         apply(o.getAttribute('data-lang'));
+        // remember only a language the visitor chose; everyone else starts in Bangla
+        try { localStorage.setItem('site-lang-pick', o.getAttribute('data-lang')); localStorage.removeItem('site-lang'); } catch (err) {}
         closeMenus();
         if (e.detail === 0) b.focus();   // keyboard choice: return focus to the button
       });
@@ -760,8 +761,8 @@
       if (!e.target.closest('[data-lang-switch]')) closeMenus();
     });
     var saved = null;
-    try { saved = localStorage.getItem('site-lang'); } catch (e) {}
-    apply(LANGS[saved] ? saved : 'en');
+    try { saved = localStorage.getItem('site-lang-pick'); } catch (e) {}
+    apply(LANGS[saved] ? saved : 'bn');   // Bangla is the default language
     mo.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS.concat('lang') });
   }
 

@@ -274,6 +274,7 @@
     var dots = root.querySelector('.slider-dots');
     var count = root.querySelector('.slider-count');
     var n = slides.length, at = 0, timer = null;
+    var bar = root.querySelector('.slider-progress span');
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var pad = function (v) { return (v < 10 ? '0' : '') + v; };
 
@@ -285,6 +286,11 @@
       d.type = 'button';
       d.setAttribute('role', 'tab');
       d.setAttribute('aria-label', 'Show slide ' + (i + 1));
+      if (dots.classList.contains('slider-thumbs')) {   // small photo instead of a dot
+        var im = s.querySelector('img'), t = document.createElement('img');
+        t.src = im.currentSrc || im.src; t.alt = ''; t.loading = 'lazy'; t.decoding = 'async';
+        d.appendChild(t);
+      }
       d.addEventListener('click', function () { go(i); restart(); });
       dots.appendChild(d);
     });
@@ -297,6 +303,7 @@
       });
       Array.prototype.forEach.call(dots.children, function (d, k) { d.setAttribute('aria-selected', String(k === at)); });
       count.textContent = pad(at + 1) + ' / ' + pad(n);
+      if (bar) { bar.classList.remove('is-running'); void bar.offsetWidth; bar.classList.add('is-running'); }   // restart the progress bar
     }
     function restart() {
       clearInterval(timer);
@@ -304,9 +311,9 @@
     }
     root.querySelector('.prev').addEventListener('click', function () { go(at - 1); restart(); });
     root.querySelector('.next').addEventListener('click', function () { go(at + 1); restart(); });
-    root.addEventListener('mouseenter', function () { clearInterval(timer); });
-    root.addEventListener('mouseleave', restart);
-    root.addEventListener('focusin', function () { clearInterval(timer); });
+    root.addEventListener('mouseenter', function () { clearInterval(timer); root.classList.add('is-paused'); });
+    root.addEventListener('mouseleave', function () { root.classList.remove('is-paused'); go(at); restart(); });
+    root.addEventListener('focusin', function () { clearInterval(timer); root.classList.add('is-paused'); });
 
     var sx = null;
     root.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; }, { passive: true });

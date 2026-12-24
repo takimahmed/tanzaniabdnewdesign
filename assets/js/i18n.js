@@ -121,6 +121,15 @@
     'Age when he joined the UN ILO/UNDP programme': 'জাতিসংঘের ILO/UNDP প্রকল্পে যোগদানের বয়স',
 
     /* why africa */
+    '54 countries': '৫৪টি দেশ',
+    'One continent of fast-growing markets for trade, travel and work.': 'বাণিজ্য, ভ্রমণ ও কাজের জন্য দ্রুত বর্ধনশীল বাজারের এক মহাদেশ।',
+    '1.4 billion people': '১৪০ কোটি মানুষ',
+    'A young population and a growing middle class looking for goods and services.': 'তরুণ জনগোষ্ঠী ও ক্রমবর্ধমান মধ্যবিত্ত শ্রেণি — পণ্য ও সেবার বড় চাহিদা।',
+    'One single market': 'একক বাজার',
+    'The African Continental Free Trade Area links the continent into one trading bloc.': 'আফ্রিকান কন্টিনেন্টাল ফ্রি ট্রেড এরিয়া পুরো মহাদেশকে একটি বাণিজ্য অঞ্চলে যুক্ত করেছে।',
+    'Gateway port': 'প্রবেশদ্বার বন্দর',
+    'Dar es Salaam serves Tanzania and its landlocked neighbours in East and Central Africa.': 'দার এস সালাম বন্দর তানজানিয়া এবং পূর্ব ও মধ্য আফ্রিকার স্থলবেষ্টিত প্রতিবেশী দেশগুলোকে সেবা দেয়।',
+    'Africa': 'আফ্রিকা',
     'Discover the vibrant cities of Africa, where new ports, roads and business districts are opening doors for Bangladesh': 'আফ্রিকার প্রাণবন্ত শহরগুলো দেখুন — যেখানে নতুন বন্দর, সড়ক ও বাণিজ্যিক এলাকা বাংলাদেশের জন্য খুলে দিচ্ছে সম্ভাবনার দুয়ার',
 
     /* gallery */
@@ -401,6 +410,15 @@
     'Age when he joined the UN ILO/UNDP programme': '加入联合国 ILO/UNDP 项目时的年龄',
 
     /* why africa */
+    '54 countries': '54个国家',
+    'One continent of fast-growing markets for trade, travel and work.': '一个在贸易、旅行和工作方面快速增长的大陆市场。',
+    '1.4 billion people': '14亿人口',
+    'A young population and a growing middle class looking for goods and services.': '年轻的人口和不断壮大的中产阶级，对商品和服务需求旺盛。',
+    'One single market': '统一大市场',
+    'The African Continental Free Trade Area links the continent into one trading bloc.': '非洲大陆自由贸易区将整个大陆连接成一个贸易区。',
+    'Gateway port': '门户港口',
+    'Dar es Salaam serves Tanzania and its landlocked neighbours in East and Central Africa.': '达累斯萨拉姆港服务于坦桑尼亚及其东非和中非的内陆邻国。',
+    'Africa': '非洲',
     'Discover the vibrant cities of Africa, where new ports, roads and business districts are opening doors for Bangladesh': '探索充满活力的非洲城市——新的港口、道路和商业区正在为孟加拉国打开机遇之门',
 
     /* gallery */

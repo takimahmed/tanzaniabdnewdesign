@@ -308,63 +308,6 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
   background: linear-gradient(160deg, rgba(255,255,255,.13), rgba(255,255,255,.03));
 }
 .hero::after { content: ""; position: absolute; left: -10%; bottom: -40%; width: 60%; height: 80%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.06), transparent); }
-/* background photos: six of Tanzania's best-known places that crossfade slowly (7s each),
-   under a green overlay so the white text stays readable. -m files are lighter versions for phones. */
-.hero-bg { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
-.hero-bg span {
-  position: absolute; inset: 0; background-size: cover; background-position: center; filter: saturate(1.1);
-  opacity: 0; animation: hero-fade 42s linear infinite;
-}
-.hb-kilimanjaro { background-image: url(../img/hero/kilimanjaro.jpg); background-position: center 60% !important; }
-.hb-nungwi      { background-image: url(../img/hero/zanzibar-nungwi.jpg); }
-.hb-giraffe     { background-image: url(../img/hero/serengeti-giraffe.jpg); background-position: 70% center !important; }
-.hb-ngorongoro  { background-image: url(../img/hero/ngorongoro.jpg); }
-.hb-dhow        { background-image: url(../img/hero/zanzibar-dhow-sunset.jpg); }
-.hb-sunrise     { background-image: url(../img/hero/serengeti-sunrise.jpg); }
-@media (max-width: 920px) {
-  .hb-kilimanjaro { background-image: url(../img/hero/kilimanjaro-m.jpg); }
-  .hb-nungwi      { background-image: url(../img/hero/zanzibar-nungwi-m.jpg); }
-  .hb-giraffe     { background-image: url(../img/hero/serengeti-giraffe-m.jpg); }
-  .hb-ngorongoro  { background-image: url(../img/hero/ngorongoro-m.jpg); }
-  .hb-dhow        { background-image: url(../img/hero/zanzibar-dhow-sunset-m.jpg); }
-  .hb-sunrise     { background-image: url(../img/hero/serengeti-sunrise-m.jpg); }
-}
-.hero-bg span:nth-child(2) { animation-delay: 7s; }
-.hero-bg span:nth-child(3) { animation-delay: 14s; }
-.hero-bg span:nth-child(4) { animation-delay: 21s; }
-.hero-bg span:nth-child(5) { animation-delay: 28s; }
-.hero-bg span:nth-child(6) { animation-delay: 35s; }
-@keyframes hero-fade {          /* 42s loop: fade in 2s, show 7s, fade out 2s */
-  0%    { opacity: 0; transform: scale(1.02); }
-  5%    { opacity: 1; }
-  16.7% { opacity: 1; }
-  21.7% { opacity: 0; transform: scale(1.08); }
-  100%  { opacity: 0; transform: scale(1.08); }
-}
-.hero-bg span:nth-child(1) { opacity: 1; animation-name: hero-fade-first; }
-@keyframes hero-fade-first {    /* first photo is visible straight away */
-  0%    { opacity: 1; transform: scale(1.02); }
-  16.7% { opacity: 1; }
-  21.7% { opacity: 0; transform: scale(1.08); }
-  95%   { opacity: 0; transform: scale(1.02); }
-  100%  { opacity: 1; transform: scale(1.02); }
-}
-.hero-bg::after {
-  content: ""; position: absolute; inset: 0;
-  background:
-    /* top: services strip + envoy band (about 260px) a little darker so their text reads */
-    linear-gradient(180deg, rgba(5,63,32,.5) 0, rgba(5,63,32,.32) 250px, rgba(5,63,32,0) 340px),
-    linear-gradient(90deg, rgba(5,63,32,.78) 0%, rgba(7,90,45,.55) 35%, rgba(7,90,45,.18) 65%, rgba(7,90,45,.05) 100%),
-    linear-gradient(180deg, transparent 75%, rgba(5,63,32,.35) 100%);
-}
-@media (max-width: 920px) {
-  .hero-bg::after { background:
-    linear-gradient(180deg, rgba(5,63,32,.62) 0, rgba(5,63,32,.5) 260px, rgba(7,90,45,.48) 420px, rgba(7,90,45,.3) 100%); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .hero-bg span { animation: none; }
-  .hero-bg span:nth-child(1) { opacity: 1; }
-}
 .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: end; min-height: 0; }
 .hero-copy { align-self: center; padding: 56px 0 70px; }
 .hero h1 .nw { white-space: nowrap; }
@@ -1053,15 +996,9 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 }
 
 /* the light curved panel would leave a visible edge across the background photos */
-.hero-bg ~ .hero .hero-shape { display: none; }
 /* strip and envoy text over the photos */
-.hero-bg ~ .svc-strip a, .hero-bg ~ .envoy .envoy-id { text-shadow: 0 1px 10px rgba(0,30,12,.6), 0 1px 2px rgba(0,30,12,.5); }
-.hero-bg ~ .svc-strip { background: none; }
-.hero-bg ~ .svc-strip a { background: rgba(5,63,32,.28); padding: 5px 16px 5px 5px; }   /* even space around the round icon */
 
 /* photo credits for the header pictures */
-.footer-bottom .photo-credits { flex-basis: 100%; order: 3; font-size: .74rem; line-height: 1.5; color: #8a929a; }
-.footer-bottom .photo-credits a { color: inherit; text-decoration: underline; }
 
 /* services strip on large screens: items centred with an even gap, divider exactly in the middle of each gap */
 @media (min-width: 1101px) {

@@ -312,8 +312,6 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
 .hero-copy { align-self: center; padding: 56px 0 70px; }
 .hero h1 .nw { white-space: nowrap; }
 .hero-note { margin: 0 0 28px; font-size: 1rem; color: rgba(255,255,255,.95); }
-/* soft shadow keeps the text crisp over the brighter photos */
-.hero-copy h1, .hero-copy .hero-note, .hero-copy .hero-lead, .hero-copy .hero-link { text-shadow: 0 2px 14px rgba(0,30,12,.55), 0 1px 3px rgba(0,30,12,.45); }
 .hero-copy .hero-lead { font-weight: 400; }
 .hero-note span { color: rgba(255,255,255,.75); }
 .hero h1 { font-size: clamp(2rem, 3.9vw, 3.4rem); text-wrap: balance; line-height: 1.05; font-weight: 500; letter-spacing: -.025em; }

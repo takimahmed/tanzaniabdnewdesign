@@ -251,9 +251,9 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
 .svc-strip li + li { position: relative; }
 .svc-strip li + li::before { content: ""; position: absolute; left: -5px; top: 20%; bottom: 20%; width: 1px; background: rgba(255,255,255,.22); }
 .svc-strip a { display: flex; align-items: center; gap: 10px; padding: 6px 12px; border-radius: 999px; color: #fff; text-decoration: none; font-size: clamp(.84rem, 1.05vw, .95rem); font-weight: 500; line-height: 1.2; white-space: nowrap; transition: background .2s; }
-.svc-strip a:hover { background: rgba(255,255,255,.08); }
-.svc-strip .svc-dot { flex: none; width: 7px; height: 7px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 4px rgba(255,255,255,.16); opacity: .85; transition: opacity .2s, box-shadow .2s; }
-.svc-strip a:hover .svc-dot { opacity: 1; box-shadow: 0 0 0 5px rgba(255,255,255,.24); }
+.svc-strip a:hover { background: none; }
+.svc-strip span { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; padding-bottom: 2px; transition: background-size .3s var(--ease); }
+.svc-strip a:hover span { background-size: 100% 1px; }
 .svc-strip .svc-dup { display: none; }
 @keyframes svc-marquee { to { transform: translateX(-50%); } }
 @media (max-width: 1100px) {

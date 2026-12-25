@@ -12,6 +12,7 @@
 
   /* ---------- English → Bangla ---------- */
   var BN = {
+    "Tanzania's largest city and main port": "তানজানিয়ার বৃহত্তম শহর ও প্রধান বন্দর",
     // ---- business sections ----
     "Choosing the right visa type": "সঠিক ভিসার ধরন নির্বাচন",
     "Document checklist and review": "কাগজপত্রের তালিকা ও যাচাই",
@@ -413,6 +414,7 @@
      through their English translation in EN above, so they need no entry
      of their own here. */
   var ZH = {
+    "Tanzania's largest city and main port": "坦桑尼亚最大的城市和主要港口",
     // ---- business sections ----
     "Choosing the right visa type": "选择合适的签证类型",
     "Document checklist and review": "材料清单与审核",

@@ -72,13 +72,13 @@ html[lang="bn"] .menu a { text-transform: none; font-size: 1rem; letter-spacing:
 .menu a:hover, .menu a.active { background: var(--sky); }
 .menu-cta { display: inline-flex; align-items: center; height: 36px; padding: 0 16px; background: var(--green); color: #fff; font-size: .88rem; font-weight: 500; text-decoration: none; white-space: nowrap; }
 .menu-cta:hover { background: var(--green-2); }
-/* desktop: header and menu bar share the edges of the white page and the strip below */
+/* desktop: menu bar and header right side share the edges of the white page; the logo lines up with the content */
 @media (min-width: 821px) {
   .menubar-in { padding-left: 0; padding-right: 0; }
   .menu li:first-child a { padding-left: 20px; }
 }
 @media (min-width: 1240px) {
-  .banner-in { padding-left: 0; padding-right: 0; }
+  .banner-in { padding-right: 0; }
 }
 .burger { display: none; align-items: center; gap: 10px; height: 52px; padding: 0; border: 0; background: none; color: #fff; font-weight: 500; text-transform: uppercase; cursor: pointer; }
 .bars { display: grid; gap: 4px; width: 22px; }

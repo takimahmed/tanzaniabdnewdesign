@@ -97,6 +97,8 @@ html[lang="bn"] .h-sec { text-transform: none; font-size: 1.12rem; font-weight: 
 html[lang="bn"] .envoy-kicker { letter-spacing: .02em; font-size: .9rem; }
 .envoy-kicker i { font-style: normal; color: var(--yellow); margin: 0 4px; }
 .envoy-name { font-size: clamp(1.25rem, 2.4vw, 1.7rem); font-weight: 700; color: var(--navy); line-height: 1.25; }
+.envoy-role { margin: 2px 0 0; font-size: 1.02rem; font-weight: 700; color: var(--green-2); text-transform: uppercase; letter-spacing: .04em; }
+html[lang="bn"] .envoy-role { text-transform: none; letter-spacing: 0; font-size: 1.1rem; }
 .envoy-title { font-size: .92rem; color: var(--ink-2); }
 .envoy-arms { width: 72px; height: auto; flex: none; }
 
@@ -256,6 +258,7 @@ html[lang="bn"] .album-tabs button { font-size: .95rem; font-weight: 600; }
 .profile img { width: 100%; aspect-ratio: 1 / 1.05; object-fit: cover; object-position: 50% 20%; }
 .profile-body { padding: 14px 16px 12px; }
 .profile-body b { display: block; color: var(--ink); font-weight: 700; }
+.profile-body > .profile-role { margin: 2px 0 2px; font-size: .95rem; font-weight: 700; color: var(--green-2); }
 .profile-body > span { display: block; font-size: .88rem; color: var(--ink-2); }
 .profile-meta { display: flex; justify-content: space-between; gap: 10px; margin: 10px 0 0; padding-top: 10px; border-top: 1px solid var(--line); font-size: .8rem; font-style: italic; color: var(--muted); }
 .profile-meta a { color: var(--muted); text-decoration: none; }

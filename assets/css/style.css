@@ -1781,3 +1781,23 @@ main *:not(.vg-led img):not(.leader-card img):not(.round-btn), .modal-box, .ligh
 .price-tag::before { content: ""; position: absolute; left: 9px; top: 50%; width: 5px; height: 5px; margin-top: -2.5px; border-radius: 50%; background: #fff; }
 .vg-consul { margin: 0 0 18px; font-size: .9rem; color: rgba(255,255,255,.78); }
 .vg-consul .price-tag { margin-left: 6px; }
+/* hero: hanging "Currently closed" price tag */
+.hang-tag { position: absolute; z-index: 3; top: 128px; right: max(var(--gutter), calc((100% - var(--wrap)) / 2 + var(--gutter))); width: 168px;
+  transform-origin: 50% 0; animation: tag-swing 4.5s ease-in-out infinite; }
+.ht-string { display: block; width: 2px; height: 64px; margin: 0 auto; background: rgba(255,255,255,.65); }
+.ht-body { position: relative; margin: -4px 0 0; padding: 40px 14px 18px; text-align: center; color: #fff; background: #b9382b;
+  clip-path: polygon(50% 0, 100% 22px, 100% 100%, 0 100%, 0 22px); filter: drop-shadow(0 14px 18px rgba(0,0,0,.35)); }
+.ht-body::before { content: ""; position: absolute; left: 50%; top: 14px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: var(--vg-dark); box-shadow: inset 0 0 0 2px rgba(255,255,255,.5); }
+.ht-body small { display: block; font-size: .74rem; line-height: 1.35; opacity: .9; }
+.ht-body b { display: block; margin-top: 6px; padding-top: 8px; border-top: 1px dashed rgba(255,255,255,.45); font-size: 1.08rem; font-weight: 600; line-height: 1.25; }
+@keyframes tag-swing { 0%, 100% { transform: rotate(4deg); } 50% { transform: rotate(-4deg); } }
+@media (prefers-reduced-motion: reduce) { .hang-tag { animation: none; transform: rotate(3deg); } }
+@media (max-width: 760px) {
+  .hang-tag { top: 68px; right: 16px; width: 112px; }
+  .ht-string { height: 18px; }
+  .ht-body { padding: 30px 8px 12px; clip-path: polygon(50% 0, 100% 16px, 100% 100%, 0 100%, 0 16px); }
+  .ht-body::before { top: 10px; width: 8px; height: 8px; margin-left: -4px; }
+  .ht-body small { font-size: .62rem; }
+  .ht-body b { margin-top: 4px; padding-top: 5px; font-size: .86rem; }
+  .vg-hero { padding-top: calc(68px + 150px); }
+}

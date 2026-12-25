@@ -314,7 +314,13 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
 .hero-note { margin: 0 0 28px; font-size: 1rem; color: rgba(255,255,255,.95); }
 .hero-copy .hero-lead { font-weight: 400; }
 .hero-note span { color: rgba(255,255,255,.75); }
-.hero h1 { font-size: clamp(2rem, 3.9vw, 3.4rem); text-wrap: balance; line-height: 1.05; font-weight: 500; letter-spacing: -.025em; }
+.hero h1 { font-size: clamp(2.4rem, 4.6vw, 4.2rem); text-wrap: balance; line-height: 1.05; font-weight: 500; letter-spacing: -.025em; }
+/* English/Chinese keep "Your Gateway to Africa" on one line, so on desktop the size is capped by the text column's width */
+@media (min-width: 921px) {
+  .hero-copy { container-type: inline-size; }
+  html:not([lang="bn"]) .hero h1 { font-size: min(clamp(2.4rem, 4.6vw, 4.2rem), 9.6cqi); }
+}
+@media (min-width: 1101px) { .hero-grid { grid-template-columns: 1.4fr 1fr; } }   /* a bit more room for the bigger title */
 .hero-lead { margin: 26px 0 42px; max-width: 29em; font-size: clamp(1.06rem, 1.4vw, 1.2rem); font-weight: 300; line-height: 1.55; color: #fff; }
 .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 32px; }
 .hero-link { display: inline-flex; align-items: center; gap: 12px; color: #fff; font-size: 1.12rem; font-weight: 500; text-decoration: none; }
@@ -817,7 +823,7 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 
   .hero { padding-top: 28px; }
   .hero-grid { grid-template-columns: 1fr; min-height: 0; }
-  .hero h1 { font-size: clamp(2rem, 7vw, 3.4rem); }
+  .hero h1 { font-size: clamp(2.4rem, 8.6vw, 4rem); }
   .hero-copy { padding: 0 0 24px; }
   .hero-phones { width: 100%; max-width: 560px; margin: 0 auto; height: 540px; }
   .head-split, .quote-grid, .bio-grid, .contact-card { grid-template-columns: 1fr; }
@@ -955,7 +961,7 @@ html[lang="bn"] .album-more .pill { font-family: var(--bn); font-size: 1.08rem; 
 .hero-grid > * { min-width: 0; }
 @media (max-width: 400px) {
   /* hero title scales with the screen so "Your Gateway to Africa" stays on one line */
-  .hero h1 { font-size: clamp(1.55rem, 8.1vw, 2rem); }
+  .hero h1 { font-size: clamp(1.7rem, 8.6vw, 2.4rem); }
   .hero-actions { gap: 20px; }
   /* envoy band grows instead of squashing its text */
   .envoy-title { font-size: .62rem; line-height: 1.35; }

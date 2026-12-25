@@ -12,6 +12,10 @@
 
   /* ---------- English → Bangla ---------- */
   var BN = {
+    "What we do": "আমাদের কাজ",
+    "Opportunities": "সম্ভাবনা",
+    "For organisations": "প্রতিষ্ঠানের জন্য",
+    "FAQ": "সাধারণ জিজ্ঞাসা",
     "Have a question?": "কোনো প্রশ্ন আছে?",
     "Need help with your visa?": "ভিসা নিয়ে সাহায্য দরকার?",
     "Business meeting in Tanzania": "তানজানিয়ায় ব্যবসায়িক বৈঠক",
@@ -499,6 +503,10 @@
      through their English translation in EN above, so they need no entry
      of their own here. */
   var ZH = {
+    "What we do": "我们的业务",
+    "Opportunities": "发展机遇",
+    "For organisations": "面向机构",
+    "FAQ": "常见问题",
     "Have a question?": "有疑问吗？",
     "Need help with your visa?": "签证需要帮助吗？",
     "Business meeting in Tanzania": "在坦桑尼亚的商务会议",

@@ -1705,3 +1705,54 @@ html[lang="bn"] .eyebrow, html[lang="zh"] .eyebrow { letter-spacing: .02em; font
 }
 /* square corners across page content (round avatars stay round) */
 main *:not(.vg-led img):not(.leader-card img):not(.round-btn), .modal-box, .lightbox img { border-radius: 0 !important; }
+
+/* ==========================================================================
+   Inner pages in the agency layout
+   ========================================================================== */
+.vg-soft { background: var(--bg-soft); }
+.page-first > .wrap > .vg-head-row:first-child { display: none; }
+.vg-head-sm { margin-top: clamp(72px, 9vw, 110px); }
+.who-copy .vg-h2, .leader-copy .vg-h2, .contact-card .vg-h2 { margin: 0 0 24px; font-size: clamp(1.8rem, 3.3vw, 2.7rem); line-height: 1.15; }
+.leader-copy .vg-h2 { margin-bottom: 10px; }
+.leader-copy > p.eyebrow, .who-copy > p.eyebrow { margin: 0 0 12px; line-height: 1.4; color: var(--brand); }
+.contact-info > .eyebrow { margin: 0 0 12px; }
+
+/* service and consultancy boxes */
+.svc-cards, .card-grid.g3 { gap: 24px; }
+.svc-card, .card-sm { padding: 30px 26px 28px; background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--brand); transition: box-shadow .3s, transform .3s var(--ease); }
+.svc-card:hover, .card-sm:hover { border-color: var(--line); border-top-color: var(--brand); box-shadow: 0 30px 50px -30px rgba(0,0,0,.3); transform: translateY(-4px); }
+.card .ic { background: var(--brand-50); color: var(--brand); box-shadow: none; }
+
+/* why Africa on the dark band */
+.why-sec.vg-dark { background: var(--vg-dark); }
+.vg-dark .why-reasons li { border-left-color: rgba(255,255,255,.12); }
+.vg-dark .why-reasons i { background: rgba(255,255,255,.08); color: #8fdcb0; }
+.vg-dark .why-reasons h3 { color: #fff; }
+.vg-dark .why-reasons p { color: rgba(255,255,255,.68); }
+.why-sec .slides { box-shadow: none; }
+
+/* investors box */
+.invest-help { background: var(--vg-dark); box-shadow: 0 30px 60px -30px rgba(0,0,0,.45); }
+.invest-help .btn-sq { margin-top: auto; }
+.invest-help h3 { margin-top: 0; }
+
+/* FAQ: heading on the left, questions on the right */
+.faq-split { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.3fr); gap: clamp(32px, 6vw, 80px); align-items: start; }
+.faq-split .vg-head-row { position: sticky; top: 100px; margin: 0; }
+.faq-split .faq { max-width: none; margin: 0; }
+.vg-help-dark { margin: 26px 0 0; max-width: none; color: var(--muted); }
+.vg-help-dark span { color: var(--ink); }
+.vg-help-dark a { color: var(--brand); }
+@media (max-width: 920px) {
+  .faq-split { grid-template-columns: 1fr; }
+  .faq-split .vg-head-row { position: static; }
+}
+
+/* contact card */
+.contact-card { background: var(--vg-dark); }
+.contact-card .vg-h2 { border-left-color: var(--vg-accent); }
+.contact-card .vg-h2 span { color: #8fdcb0; }
+
+/* videos page */
+.videos-follow { border-top-color: var(--line); border-bottom-color: var(--line); }
+.videos-follow p { color: var(--ink-2); }

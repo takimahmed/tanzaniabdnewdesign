@@ -419,3 +419,13 @@ html[lang="bn"] :is(.brand-name, .slide figcaption b, .about-text .lede, .facts 
 html[lang="bn"] .about-text .lede { font-size: 1.25rem; line-height: 1.7; }
 .item h3 { font-size: 1.3rem; }
 .facts dt { font-size: 2rem; font-weight: 500; }
+/* mobile: name and title stay on one line each */
+@media (max-width: 600px) {
+  .bs-x { display: none; }
+  .brand { flex: 0 1 auto; min-width: 0; }
+  .brand > span { min-width: 0; }
+  .brand-name, .brand-sub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .brand-name { font-size: min(5.2vw, 1.3rem); }
+  .brand-sub { font-size: min(3.3vw, .8rem); }
+  .banner-side { flex: none; }
+}

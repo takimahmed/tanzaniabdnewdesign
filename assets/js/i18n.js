@@ -12,6 +12,7 @@
 
   /* ---------- English → Bangla ---------- */
   var BN = {
+    "Currently closed": "বর্তমানে বন্ধ",
     "Speakers at a business seminar": "ব্যবসায়িক সেমিনারে বক্তারা",
     "What we do": "আমাদের কাজ",
     "Opportunities": "সম্ভাবনা",
@@ -504,6 +505,7 @@
      through their English translation in EN above, so they need no entry
      of their own here. */
   var ZH = {
+    "Currently closed": "目前关闭",
     "Speakers at a business seminar": "商务研讨会上的发言嘉宾",
     "What we do": "我们的业务",
     "Opportunities": "发展机遇",

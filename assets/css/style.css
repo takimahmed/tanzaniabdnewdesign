@@ -315,10 +315,14 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
 .hero-copy .hero-lead { font-weight: 400; }
 .hero-note span { color: rgba(255,255,255,.75); }
 .hero h1 { font-size: clamp(2.4rem, 4.6vw, 4.2rem); text-wrap: balance; line-height: 1.05; font-weight: 500; letter-spacing: -.025em; }
-/* English/Chinese keep "Your Gateway to Africa" on one line, so on desktop the size is capped by the text column's width */
+/* English: the longest line ("Gateway to Africa") never wraps, so its size follows the text column's width (cqi) */
+.hero-copy { container-type: inline-size; }
+html[lang="en"] .hero h1 { font-size: min(5rem, 12.2cqi); }
 @media (min-width: 921px) {
-  .hero-copy { container-type: inline-size; }
-  html:not([lang="bn"]) .hero h1 { font-size: min(clamp(2.4rem, 4.6vw, 4.2rem), 9.6cqi); }
+  html[lang="zh"] .hero h1 { font-size: min(clamp(2.4rem, 4.6vw, 4.2rem), 9.6cqi); }
+}
+@media (max-width: 920px) {
+  html[lang="en"] .hero h1 { font-size: min(4.6rem, 12.2cqi); }
 }
 @media (min-width: 1101px) { .hero-grid { grid-template-columns: 1.4fr 1fr; } }   /* a bit more room for the bigger title */
 .hero-lead { margin: 26px 0 42px; max-width: 29em; font-size: clamp(1.06rem, 1.4vw, 1.2rem); font-weight: 300; line-height: 1.55; color: #fff; }

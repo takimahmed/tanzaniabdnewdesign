@@ -88,20 +88,16 @@ html[lang="bn"] .h-sec { font-size: 1.35rem; font-weight: 500; line-height: 1.45
 .block { margin-top: 42px; }
 .sec-intro { margin: -6px 0 20px; color: var(--ink-2); }
 
-/* ---------- envoy band ---------- */
-.envoy { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0 -20px; padding: 18px 20px; background: linear-gradient(180deg, #f7fbfd, #fff); border-bottom: 1px solid var(--line); }
-.envoy-flag { width: 92px; height: 61px; object-fit: cover; flex: none; }
-.envoy-center { display: flex; align-items: center; justify-content: center; gap: 20px; min-width: 0; }
-.envoy-photo { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; flex: none; }
-.envoy-id { text-align: center; }
-.envoy-id p { margin: 0; }
-.envoy-kicker { font-size: .76rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--sky); }
-html[lang="bn"] .envoy-kicker { letter-spacing: .02em; font-size: .9rem; }
-.envoy-id { max-width: 560px; }
-.envoy-line { margin: 4px 0 6px !important; font-size: clamp(1.05rem, 1.8vw, 1.3rem); font-weight: 500; line-height: 1.4; color: var(--navy); }
-html[lang="bn"] .envoy-line { line-height: 1.6; }
-.envoy-more { font-size: .88rem; font-weight: 600; color: var(--green-2); text-decoration: none; }
-.envoy-more:hover { text-decoration: underline; }
+/* ---------- envoy band: Bangladesh <-> Tanzania bridge ---------- */
+.envoy { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 24px; margin: 0 -20px; padding: 22px 40px; background: linear-gradient(180deg, #f7fbfd, #fff); border-bottom: 1px solid var(--line); }
+.b-end { display: flex; flex-direction: column; align-items: center; text-align: center; line-height: 1.25; }
+.envoy-flag { width: 92px; height: 61px; object-fit: cover; margin-bottom: 6px; }
+.b-end b { font-size: 1rem; font-weight: 700; color: var(--navy); }
+.b-end small { font-size: .8rem; color: var(--muted); }
+.b-mid { position: relative; display: flex; justify-content: center; }
+.b-mid::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 2px dashed #b9cbd9; }
+.b-tags { position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0; padding: 0 14px; list-style: none; background: linear-gradient(180deg, #f9fcfd, #fefefe); }
+.b-tags li { padding: 5px 14px; border: 1px solid #cfdde8; border-radius: 999px; background: #fff; font-size: .86rem; font-weight: 600; color: var(--navy); }
 
 /* ---------- trust strip ---------- */
 .trust { display: flex; align-items: center; gap: 22px; margin: 0 -20px; padding: 12px 20px; background: var(--navy-2); color: #fff; }
@@ -359,6 +355,7 @@ html[lang="bn"] .foot-h { font-size: 1.12rem; font-weight: 500; }
   .menu a { line-height: 1.4; padding: 13px 4px; border-top: 1px solid rgba(255,255,255,.12); }
   .banner::after { width: 100%; opacity: .25; -webkit-mask-image: none; mask-image: none; }
   .envoy-flag { width: 64px; height: 42px; }
+  .envoy { padding: 18px 24px; gap: 16px; }
   .began-grid { grid-template-columns: 220px 1fr; padding: 18px; }
   .item { grid-template-columns: 180px 1fr; gap: 16px; }
   .videos { grid-template-columns: 1fr 1fr; }
@@ -374,11 +371,13 @@ html[lang="bn"] .foot-h { font-size: 1.12rem; font-weight: 500; }
   .brand { gap: 10px; }
   .brand-sub { font-size: .8rem; }
   .lang { height: 28px; padding: 0 9px; font-size: .78rem; }
-  .envoy { margin: 0 -16px; padding: 14px 12px; gap: 8px; }
-  .envoy-flag { width: 40px; height: 27px; }
-  .envoy-center { flex-direction: column; gap: 8px; }
-  .envoy-photo { width: 72px; height: 72px; }
-  .envoy-line { font-size: 1rem; }
+  .envoy { margin: 0 -16px; padding: 16px 12px; gap: 10px; }
+  .envoy-flag { width: 48px; height: 32px; }
+  .b-end b { font-size: .88rem; }
+  .b-end small { font-size: .72rem; }
+  .b-mid::before { display: none; }
+  .b-tags { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 0; background: none; }
+  .b-tags li { padding: 4px 8px; font-size: .78rem; text-align: center; }
   .trust { margin: 0 -16px; padding: 12px 16px; flex-direction: column; align-items: flex-start; gap: 6px; }
   .trust ul { gap: 4px 22px; font-size: .9rem; }
   .slider { aspect-ratio: 4 / 3; margin: 0 -16px; }

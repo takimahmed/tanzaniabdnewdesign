@@ -14,8 +14,10 @@
   --line: #e5e5e5;
   --soft: #f5f5f5;
   --bg: #e9eef3;
-  --sans: "Ubuntu", "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --bn: "Hind Siliguri", "Ubuntu", sans-serif;
+  --sans: "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bn: "Hind Siliguri", system-ui, sans-serif;
+  --serif: "Newsreader", "Noto Serif Bengali", Georgia, serif;
+  --bnserif: "Noto Serif Bengali", Georgia, serif;
   --wrap: 1200px;
 }
 *, *::before, *::after { box-sizing: border-box; }
@@ -57,7 +59,7 @@ html[lang="bn"] .brand-name { letter-spacing: 0; }
 .banner-flags img { width: 54px; height: 36px; object-fit: cover; }
 .lang { height: 30px; padding: 0 12px; border: 1px solid var(--navy); background: #fff; color: var(--navy); font-size: .84rem; font-weight: 500; cursor: pointer; }
 .lang:hover { background: var(--navy); color: #fff; }
-.lang .en { font-family: var(--bn); }
+.lang .en { font-family: var(--bnserif); }
 
 /* ---------- menu bar ---------- */
 .menubar { position: sticky; top: 0; z-index: 40; background: var(--navy); box-shadow: 0 2px 6px rgba(0,0,0,.15); }
@@ -82,7 +84,7 @@ html[lang="bn"] .menu a { text-transform: none; font-size: 1rem; letter-spacing:
 
 .h-sec { position: relative; margin: 0 0 22px; padding-bottom: 12px; border-bottom: 1px solid var(--line); font-size: .98rem; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; color: var(--ink); }
 .h-sec::after { content: ""; position: absolute; left: 0; bottom: -1px; width: 70px; height: 2px; background: var(--green); }
-html[lang="bn"] .h-sec { text-transform: none; font-size: 1.12rem; font-weight: 600; letter-spacing: 0; }
+html[lang="bn"] .h-sec { font-size: 1.35rem; font-weight: 500; line-height: 1.45; }
 .block { margin-top: 42px; }
 .sec-intro { margin: -6px 0 20px; color: var(--ink-2); }
 
@@ -317,7 +319,7 @@ html[lang="bn"] .side-btn { text-transform: none; font-size: 1rem; font-weight: 
 .foot { background: var(--navy); color: rgba(255,255,255,.8); font-size: .9rem; }
 .foot-grid { display: grid; grid-template-columns: 1.3fr .8fr 1.1fr; gap: 34px; padding-top: 34px; padding-bottom: 30px; }
 .foot-h { margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,.14); font-size: .95rem; font-weight: 700; text-transform: uppercase; color: #fff; letter-spacing: .02em; }
-html[lang="bn"] .foot-h { text-transform: none; font-size: 1.05rem; font-weight: 600; }
+html[lang="bn"] .foot-h { font-size: 1.12rem; font-weight: 500; }
 .foot-id { display: flex; gap: 16px; align-items: flex-start; }
 .foot-id img { width: 72px; height: auto; flex: none; }
 .foot-id p { margin: 0; line-height: 1.75; }
@@ -412,3 +414,16 @@ html[lang="bn"] .foot-h { text-transform: none; font-size: 1.05rem; font-weight:
   .foot-grid { grid-template-columns: 1fr; gap: 26px; }
   .lb-nav { top: auto; bottom: 16px; transform: none; }
 }
+
+/* ---------- typography: Newsreader + Noto Serif Bengali for display, Hind Siliguri for text ---------- */
+:is(.brand-name, .envoy-name, .slide figcaption b, .about-text .lede, .facts dt, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .side-quote p, .began-text h3, .h-sec, .foot-h) { font-family: var(--serif); }
+html[lang="bn"] :is(.brand-name, .envoy-name, .slide figcaption b, .about-text .lede, .facts dt, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .side-quote p, .began-text h3, .h-sec, .foot-h) { font-family: var(--bnserif); }
+:is(.brand-name, .envoy-name, .slide figcaption b, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .facts dt) { font-weight: 600; }
+.brand-name, .envoy-name { letter-spacing: -.005em; }
+.h-sec, .foot-h { text-transform: none; letter-spacing: 0; font-weight: 500; }
+.h-sec { font-size: 1.45rem; line-height: 1.25; }
+.foot-h { font-size: 1.2rem; }
+.about-text .lede { font-size: 1.3rem; font-weight: 400; line-height: 1.45; }
+html[lang="bn"] .about-text .lede { font-size: 1.25rem; line-height: 1.7; }
+.item h3 { font-size: 1.3rem; }
+.facts dt { font-size: 2rem; font-weight: 500; }

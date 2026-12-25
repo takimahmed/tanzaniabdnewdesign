@@ -2,132 +2,201 @@
 <html lang="bn">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Dr. Eng. Rafiqul Islam — Brand Ambassador, Bangladesh and Africa</title>
   <meta name="description" content="Dr. Eng. Rafiqul Islam, Brand Ambassador. Promoting Tanzania and Africa in Bangladesh: trade, investment, tourism and partnership.">
   <meta property="og:title" content="Dr. Eng. Rafiqul Islam — Brand Ambassador">
   <meta property="og:description" content="Promoting Tanzania and Africa in Bangladesh: trade, investment, tourism and partnership.">
   <meta property="og:image" content="img/og.jpg">
-  <meta name="theme-color" content="#0a2e1f">
+  <meta name="theme-color" content="#0a2419">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Noto+Serif+Bengali:wght@400;500;600&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css?v=7">
-  <script>try{var l=localStorage.getItem('ri-lang');if(l==='en')document.documentElement.lang='en'}catch(e){}</script>
+  <link rel="preload" as="image" href="../assets/img/rafiqul-islam-dar.jpg">
+  <link rel="stylesheet" href="site.css?v=9">
+  <script>document.documentElement.classList.add('js');try{var l=localStorage.getItem('ri-lang');if(l==='en')document.documentElement.lang='en'}catch(e){}</script>
 </head>
 <body>
   <a class="skip" href="#main"><span class="bn">মূল লেখায় যান</span><span class="en">Skip to content</span></a>
 
-  <header class="top">
+  <header class="top" data-top>
     <div class="wrap top-in">
-      <a class="mark" href="#main"><span class="bn">রফিকুল ইসলাম</span><span class="en">Rafiqul Islam</span></a>
-      <nav aria-label="Sections">
-        <a href="#champions"><span class="bn">যা নিয়ে কাজ</span><span class="en">What he champions</span></a>
-        <a href="#story"><span class="bn">পরিচিতি</span><span class="en">Story</span></a>
-        <a href="#partners"><span class="bn">অংশীদার</span><span class="en">Partners</span></a>
-        <a href="#invite"><span class="bn">আমন্ত্রণ</span><span class="en">Invite</span></a>
+      <a class="mark" href="#top">
+        <span class="mark-name"><span class="bn">রফিকুল ইসলাম</span><span class="en">Rafiqul Islam</span></span>
+        <span class="mark-role"><span class="bn">ব্র্যান্ড অ্যাম্বাসেডর</span><span class="en">Brand Ambassador</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Sections">
+        <a href="#about"><span class="bn">পরিচিতি</span><span class="en">About</span></a>
+        <a href="#ambassador"><span class="bn">যার পক্ষে</span><span class="en">Ambassador for</span></a>
+        <a href="#journey"><span class="bn">পথচলা</span><span class="en">Journey</span></a>
+        <a href="#gallery"><span class="bn">ছবি</span><span class="en">Gallery</span></a>
+        <a class="nav-cta" href="#invite"><span class="bn">আমন্ত্রণ জানান</span><span class="en">Invite</span></a>
       </nav>
-      <button class="lang" type="button" data-lang-toggle><span class="bn" lang="en">English</span><span class="en" lang="bn">বাংলা</span></button>
+      <button class="lang" type="button" data-lang-toggle><span class="bn" lang="en">EN</span><span class="en" lang="bn">বাং</span></button>
+      <button class="burger" type="button" aria-controls="nav" aria-expanded="false" data-burger><span></span><span></span><span class="sr"><span class="bn">মেনু</span><span class="en">Menu</span></span></button>
     </div>
   </header>
 
   <main id="main">
 
-    <section class="hero">
-      <div class="wrap hero-grid">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <figure class="hero-photo">
+        <img src="../assets/img/rafiqul-islam-dar.jpg" alt="Dr. Eng. Rafiqul Islam at Dar es Salaam harbour" width="864" height="864">
+        <figcaption><span class="bn">দার এস সালাম বন্দর, তানজানিয়া</span><span class="en">Dar es Salaam harbour, Tanzania</span></figcaption>
+      </figure>
+      <div class="wrap hero-in">
         <div class="hero-copy">
-          <p class="badge"><span class="bn">ব্র্যান্ড অ্যাম্বাসেডর</span><span class="en">Brand Ambassador</span></p>
-          <h1><span class="bn">ড. ইঞ্জিঃ<br>রফিকুল ইসলাম</span><span class="en">Dr. Eng.<br>Rafiqul Islam</span></h1>
-          <p class="hero-line"><span class="bn">বাংলাদেশে তানজানিয়া ও আফ্রিকার পরিচিত মুখ — বাণিজ্য, বিনিয়োগ, পর্যটন ও অংশীদারত্বের পক্ষে।</span><span class="en">The face of Tanzania and Africa in Bangladesh, championing trade, investment, tourism and partnership.</span></p>
-          <p class="hero-links">
+          <p class="kicker"><span class="bn">ব্র্যান্ড অ্যাম্বাসেডর · বাংলাদেশ ও আফ্রিকা</span><span class="en">Brand Ambassador · Bangladesh &amp; Africa</span></p>
+          <h1><span class="bn">ড. ইঞ্জিঃ <em>রফিকুল ইসলাম</em></span><span class="en">Dr. Eng. <em>Rafiqul Islam</em></span></h1>
+          <p class="hero-line"><span class="bn">বাংলাদেশে তানজানিয়া ও আফ্রিকার পরিচিত মুখ। বাণিজ্য, বিনিয়োগ, পর্যটন ও অংশীদারত্বের মাধ্যমে দুই অঞ্চলের মানুষকে কাছে আনেন।</span><span class="en">The face of Tanzania and Africa in Bangladesh, bringing two regions closer through trade, investment, tourism and partnership.</span></p>
+          <div class="hero-links">
             <a class="btn btn-gold" href="#invite"><span class="bn">আমন্ত্রণ জানান</span><span class="en">Invite Rafiqul</span></a>
-            <a class="btn btn-line" href="#story"><span class="bn">তাঁর গল্প</span><span class="en">His story</span></a>
-          </p>
+            <a class="btn btn-ghost" href="#about"><span class="bn">তাঁর সম্পর্কে</span><span class="en">About him</span></a>
+          </div>
         </div>
-        <figure class="hero-portrait">
-          <span class="arch" aria-hidden="true"></span>
-          <img src="img/portrait-cut.webp" alt="Portrait of Dr. Eng. Rafiqul Islam" width="820" height="978">
-        </figure>
       </div>
-      <div class="wrap">
-        <ul class="creds">
+      <div class="hero-creds">
+        <ul class="wrap creds">
           <li><b><span class="bn">সম্মানীয় রাষ্ট্রদূত (প্রাক্তন)</span><span class="en">Honorary Ambassador (former)</span></b><span><span class="bn">গণপ্রজাতন্ত্রী তানজানিয়া</span><span class="en">United Republic of Tanzania</span></span></li>
-          <li><b><span class="bn">জাতিসংঘ ILO/UNDP</span><span class="en">UN ILO/UNDP</span></b><span><span class="bn">২৭ বছর বয়সে তানজানিয়ায় যোগদান</span><span class="en">Joined in Tanzania at 27</span></span></li>
+          <li><b><span class="bn">জাতিসংঘ ILO/UNDP</span><span class="en">UN ILO/UNDP</span></b><span><span class="bn">তানজানিয়ায় উন্নয়ন প্রকল্প</span><span class="en">Development projects in Tanzania</span></span></li>
           <li><b><span class="bn">বাংলাদেশ ⇄ আফ্রিকা</span><span class="en">Bangladesh ⇄ Africa</span></b><span><span class="bn">ব্র্যাক ও টিকে গ্রুপকে আফ্রিকায় পরিচয়</span><span class="en">Introduced BRAC and TK Group to Africa</span></span></li>
         </ul>
       </div>
     </section>
 
-    <section class="sec" id="champions">
-      <div class="wrap">
-        <div class="head">
-          <p class="label"><span class="bn">যা নিয়ে কাজ করেন</span><span class="en">What he champions</span></p>
-          <h2><span class="bn">আফ্রিকার সম্ভাবনাকে বাংলাদেশের মানুষের কাছে পৌঁছে দেওয়া</span><span class="en">Bringing Africa’s opportunities to the people of Bangladesh</span></h2>
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <figure class="about-portrait rv">
+          <img src="img/portrait-cut.webp" alt="Portrait of Dr. Eng. Rafiqul Islam" width="820" height="978" loading="lazy">
+        </figure>
+        <div class="about-text">
+          <p class="label rv"><span class="bn">পরিচিতি</span><span class="en">About</span></p>
+          <p class="statement rv"><span class="bn">তানজানিয়ার গ্রামে জাতিসংঘের প্রকৌশলী হিসেবে শুরু। আজ তিনি বাংলাদেশ ও আফ্রিকার মধ্যে ব্যবসা, বিনিয়োগ ও বন্ধুত্বের দরজা খুলে দেওয়া এক পরিচিত মুখ।</span><span class="en">He began as a UN engineer in rural Tanzania. Today he is the familiar face opening doors for business, investment and friendship between Bangladesh and Africa.</span></p>
+          <p class="rv"><span class="bn">ড. ইঞ্জিঃ রফিকুল ইসলাম তানজানিয়া সরকারের সঙ্গে দীর্ঘ কাজের অভিজ্ঞতা নিয়ে বাংলাদেশে ফিরে আসেন এবং গণপ্রজাতন্ত্রী তানজানিয়ার সম্মানীয় রাষ্ট্রদূত হিসেবে দায়িত্ব পালন করেন। ব্র্যাক ও টিকে গ্রুপসহ বহু প্রতিষ্ঠানকে তিনি আফ্রিকার সম্ভাবনার সঙ্গে পরিচয় করিয়ে দিয়েছেন।</span><span class="en">Dr. Eng. Rafiqul Islam returned to Bangladesh with long experience of working with the Government of Tanzania, and served as Honorary Ambassador of the United Republic of Tanzania. He has introduced many organisations, among them BRAC and TK Group, to Africa’s potential.</span></p>
+          <dl class="facts rv">
+            <div><dt><span class="bn">২৭</span><span class="en">27</span></dt><dd><span class="bn">বছর বয়সে জাতিসংঘের ILO/UNDP প্রকল্পে যোগদান</span><span class="en">His age when he joined the UN ILO/UNDP programme</span></dd></div>
+            <div><dt><span class="bn">৩ <small>মাস</small></span><span class="en">3 <small>months</small></span></dt><dd><span class="bn">দুই বছর থেমে থাকা পানি সরবরাহ প্রকল্প চালু করতে</span><span class="en">To restart a water supply project stalled for two years</span></dd></div>
+            <div><dt>UN</dt><dd><span class="bn">ফ্রান্স, নরওয়েসহ বহু দেশের বিশেষজ্ঞ দলের নেতৃত্ব</span><span class="en">Led specialist teams from France, Norway and more</span></dd></div>
+          </dl>
         </div>
-        <div class="champ">
-          <article>
-            <h3><span class="bn">তানজানিয়া, গন্তব্য হিসেবে</span><span class="en">Tanzania as a destination</span></h3>
-            <p><span class="bn">সেরেঙ্গেটি, কিলিমানজারো ও জাঞ্জিবার — বাংলাদেশি পর্যটক ও পরিবারের কাছে তানজানিয়াকে তুলে ধরা।</span><span class="en">The Serengeti, Kilimanjaro and Zanzibar: presenting Tanzania to travellers and families from Bangladesh.</span></p>
+      </div>
+    </section>
+
+    <!-- Ambassador for -->
+    <section class="amb" id="ambassador">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="label rv"><span class="bn">যার পক্ষে কাজ করেন</span><span class="en">Ambassador for</span></p>
+            <h2 class="rv"><span class="bn">আফ্রিকার সম্ভাবনা, বাংলাদেশের মানুষের জন্য</span><span class="en">Africa’s opportunities, for the people of Bangladesh</span></h2>
+          </div>
+          <p class="sec-note rv"><span class="bn">পর্যটন থেকে বিনিয়োগ — চারটি ক্ষেত্রে তিনি তানজানিয়া ও আফ্রিকার প্রতিনিধিত্ব করেন।</span><span class="en">From tourism to investment: four areas where he represents Tanzania and Africa.</span></p>
+        </div>
+        <div class="amb-grid">
+          <article class="amb-card amb-tall rv">
+            <img src="../assets/img/city/pexels-amani-allan.jpg" alt="Glass towers in Dar es Salaam" width="1085" height="1600" loading="lazy">
+            <div class="amb-body">
+              <h3><span class="bn">বাণিজ্য ও বিনিয়োগ</span><span class="en">Trade &amp; investment</span></h3>
+              <p><span class="bn">বাংলাদেশি ব্যবসায়ী ও রপ্তানিকারকদের আফ্রিকার বাজার ও অংশীদারদের সঙ্গে যুক্ত করা।</span><span class="en">Connecting Bangladeshi businesses and exporters with African markets and partners.</span></p>
+            </div>
           </article>
-          <article>
-            <h3><span class="bn">বাণিজ্য ও বিনিয়োগ</span><span class="en">Trade and investment</span></h3>
-            <p><span class="bn">বাংলাদেশি ব্যবসায়ী ও রপ্তানিকারকদের আফ্রিকার বাজার, অংশীদার ও সুযোগের সঙ্গে যুক্ত করা।</span><span class="en">Connecting Bangladeshi businesses and exporters with African markets, partners and opportunities.</span></p>
+          <article class="amb-card rv">
+            <img src="../assets/img/tours/serengeti.jpg" alt="A giraffe on the savanna" width="800" height="600" loading="lazy">
+            <div class="amb-body">
+              <h3><span class="bn">পর্যটন</span><span class="en">Tourism</span></h3>
+              <p><span class="bn">সেরেঙ্গেটি, কিলিমানজারো ও জাঞ্জিবারকে বাংলাদেশি পর্যটকের কাছে তুলে ধরা।</span><span class="en">Presenting the Serengeti, Kilimanjaro and Zanzibar to travellers from Bangladesh.</span></p>
+            </div>
           </article>
-          <article>
-            <h3><span class="bn">উন্নয়ন ও অংশীদারত্ব</span><span class="en">Development and partnership</span></h3>
-            <p><span class="bn">জাতিসংঘের উন্নয়ন প্রকল্পের অভিজ্ঞতা দিয়ে প্রতিষ্ঠানগুলোর আফ্রিকায় কাজ শুরু ও সম্প্রসারণে সহায়তা।</span><span class="en">Drawing on UN development experience to help organisations start and grow their work in Africa.</span></p>
+          <article class="amb-card rv">
+            <img src="../assets/img/city/pexels-droneafrica-30380875.jpg" alt="A wide avenue through an African city" width="1600" height="899" loading="lazy">
+            <div class="amb-body">
+              <h3><span class="bn">উন্নয়ন ও অংশীদারত্ব</span><span class="en">Development &amp; partnership</span></h3>
+              <p><span class="bn">জাতিসংঘের অভিজ্ঞতায় প্রতিষ্ঠানগুলোর আফ্রিকায় কাজ শুরু ও সম্প্রসারণে সহায়তা।</span><span class="en">Helping organisations start and grow in Africa, drawing on UN experience.</span></p>
+            </div>
           </article>
-          <article>
-            <h3><span class="bn">মানুষের জন্য সুযোগ</span><span class="en">Opportunity for people</span></h3>
-            <p><span class="bn">কর্মসংস্থান, শিক্ষা ও দক্ষতার মাধ্যমে বাংলাদেশ ও আফ্রিকার মানুষের মধ্যে সম্পর্ক গড়ে তোলা।</span><span class="en">Building ties between the people of Bangladesh and Africa through jobs, education and skills.</span></p>
+          <article class="amb-card amb-wide rv">
+            <img src="../assets/img/gallery/whatsapp-image-2026-11-28-at-3.49.25-pm-1.jpg" alt="Speakers at a business seminar" width="1280" height="960" loading="lazy">
+            <div class="amb-body">
+              <h3><span class="bn">মানুষের জন্য সুযোগ</span><span class="en">Opportunity for people</span></h3>
+              <p><span class="bn">কর্মসংস্থান, শিক্ষা ও দক্ষতার মাধ্যমে দুই অঞ্চলের মানুষের সম্পর্ক গড়া।</span><span class="en">Building ties between people of both regions through jobs, education and skills.</span></p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- Quote -->
     <section class="quote">
+      <img class="quote-bg" src="../assets/img/city/pexels-droneafrica-18218728.jpg" alt="" width="1600" height="1172" loading="lazy">
       <div class="wrap quote-in">
-        <img src="img/rafiqul-islam-dar.jpg" alt="Dr. Eng. Rafiqul Islam at Dar es Salaam harbour" width="864" height="864" loading="lazy">
-        <blockquote>
-          <p class="bn">“আফ্রিকাকে শুধু সম্ভাবনার মহাদেশ হিসেবে দেখা নয়; বরং সেই সম্ভাবনাকে কাজে লাগিয়ে মানুষের জীবনমান উন্নয়ন, কর্মসংস্থান এবং আন্তর্জাতিক অর্থনৈতিক সহযোগিতার নতুন দিগন্ত সৃষ্টি করা।”</p>
-          <p class="en">“Not only to see Africa as a continent of potential, but to use that potential to improve people’s lives, create jobs and open new horizons of international economic cooperation.”</p>
-          <footer><span class="bn">— ড. ইঞ্জিঃ রফিকুল ইসলাম, দার এস সালাম বন্দরে</span><span class="en">— Dr. Eng. Rafiqul Islam, at Dar es Salaam harbour</span></footer>
+        <span class="qmark" aria-hidden="true">“</span>
+        <blockquote class="rv">
+          <p class="bn">আফ্রিকাকে শুধু সম্ভাবনার মহাদেশ হিসেবে দেখা নয়; বরং সেই সম্ভাবনাকে কাজে লাগিয়ে মানুষের জীবনমান উন্নয়ন, কর্মসংস্থান এবং আন্তর্জাতিক অর্থনৈতিক সহযোগিতার নতুন দিগন্ত সৃষ্টি করা।</p>
+          <p class="en">Not only to see Africa as a continent of potential, but to use that potential to improve people’s lives, create jobs and open new horizons of international economic cooperation.</p>
+          <footer><img src="../assets/img/rafiqul-islam-dar-face.jpg" alt="" width="240" height="240" loading="lazy"><span><b><span class="bn">ড. ইঞ্জিঃ রফিকুল ইসলাম</span><span class="en">Dr. Eng. Rafiqul Islam</span></b><span class="bn">ব্র্যান্ড অ্যাম্বাসেডর</span><span class="en">Brand Ambassador</span></span></footer>
         </blockquote>
       </div>
     </section>
 
-    <section class="sec" id="story">
-      <div class="wrap story-grid">
-        <aside class="story-side">
-          <p class="label"><span class="bn">পরিচিতি</span><span class="en">His story</span></p>
-          <h2><span class="bn">প্রকৌশলী থেকে বাংলাদেশ ও আফ্রিকার সেতুবন্ধন</span><span class="en">From UN engineer to a bridge between Bangladesh and Africa</span></h2>
-          <figure class="archive">
+    <!-- Journey -->
+    <section class="journey" id="journey">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="label rv"><span class="bn">পথচলা</span><span class="en">Journey</span></p>
+            <h2 class="rv"><span class="bn">জাতিসংঘের প্রকৌশলী থেকে দুই অঞ্চলের সেতুবন্ধন</span><span class="en">From UN engineer to a bridge between two regions</span></h2>
+          </div>
+        </div>
+        <ol class="steps rv">
+          <li><span class="s-when"><span class="bn">২৭ বছর বয়সে</span><span class="en">At 27</span></span><b><span class="bn">জাতিসংঘে যোগদান</span><span class="en">Joins the United Nations</span></b><span class="s-what"><span class="bn">ILO/UNDP উন্নয়ন প্রকল্প, তানজানিয়া</span><span class="en">ILO/UNDP development programme, Tanzania</span></span></li>
+          <li><span class="s-when"><span class="bn">প্রকৌশলী</span><span class="en">Engineer</span></span><b><span class="bn">রুরাল ওয়াটার সাপ্লাই</span><span class="en">Rural Water Supply</span></b><span class="s-what"><span class="bn">দুই বছর থেমে থাকা প্রকল্প তিন মাসে চালু</span><span class="en">A project stalled for two years, restarted in three months</span></span></li>
+          <li><span class="s-when"><span class="bn">প্রজেক্ট ম্যানেজার</span><span class="en">Project Manager</span></span><b><span class="bn">আঞ্চলিক উন্নয়ন</span><span class="en">Regional development</span></b><span class="s-what"><span class="bn">সড়ক, পানি সরবরাহ ও সেতু প্রকল্প</span><span class="en">Roads, water supply and bridge projects</span></span></li>
+          <li><span class="s-when"><span class="bn">দার এস সালাম</span><span class="en">Dar es Salaam</span></span><b><span class="bn">সদর দপ্তর</span><span class="en">Headquarters</span></b><span class="s-what"><span class="bn">এরপর বাংলাদেশে প্রত্যাবর্তন</span><span class="en">Then the return to Bangladesh</span></span></li>
+          <li class="now"><span class="s-when"><span class="bn">আজ</span><span class="en">Today</span></span><b><span class="bn">ব্র্যান্ড অ্যাম্বাসেডর</span><span class="en">Brand Ambassador</span></b><span class="s-what"><span class="bn">বাংলাদেশে তানজানিয়া ও আফ্রিকার প্রতিনিধিত্ব</span><span class="en">Representing Tanzania and Africa in Bangladesh</span></span></li>
+        </ol>
+
+        <div class="story">
+          <figure class="archive rv">
             <img src="img/rafiqul-islam-archive.jpg" alt="Archive photo of Rafiqul Islam from when he joined the United Nations in Tanzania" width="545" height="600" loading="lazy">
             <figcaption><span class="bn">আর্কাইভ ছবি — তানজানিয়ায় জাতিসংঘে কাজ শুরুর সময়</span><span class="en">Archive photo — when he started with the United Nations in Tanzania</span></figcaption>
           </figure>
-        </aside>
-        <div class="story-text">
-          <p class="lede"><span class="bn">ড. ইঞ্জিঃ রফিকুল ইসলাম মাত্র ২৭ বছর বয়সে জাতিসংঘের ILO/UNDP উন্নয়ন প্রকল্পে যোগদান করেন। কর্মজীবনের শুরুতেই তিনি তাঁর দক্ষতা, নেতৃত্বগুণ ও কর্মনিষ্ঠার পরিচয় দেন।</span><span class="en">Dr. Eng. Rafiqul Islam joined the United Nations ILO/UNDP development programme at just 27. From the start of his career he showed skill, leadership and dedication.</span></p>
-          <p><span class="bn">রুরাল ওয়াটার সাপ্লাই প্রজেক্টের প্রকৌশলী হিসেবে দুই বছর থেমে থাকা একটি প্রকল্প তিনি তিন মাসে চালু করেন। পরে Project Manager হিসেবে একটি বৃহৎ অঞ্চলে সড়ক, পানি সরবরাহ ও সেতু প্রকল্পে ফ্রান্স, নরওয়েসহ বিভিন্ন দেশের বিশেষজ্ঞ দলের নেতৃত্ব দেন এবং দার এস সালামের সদর দপ্তরে কাজ করেন।</span><span class="en">As engineer on the Rural Water Supply Project, he restarted a project that had stalled for two years within three months. As Project Manager across a large region, he then led specialists from France, Norway and other countries on road, water supply and bridge projects, and worked at the headquarters in Dar es Salaam.</span></p>
-          <details class="more">
-            <summary><span class="bn">পুরো গল্প পড়ুন</span><span class="en">Read the full story</span></summary>
-            <p><span class="bn">তাঁর কাজের স্বীকৃতিস্বরূপ জাতিসংঘ তাঁকে অন্যান্য জেলার Roads &amp; Highways প্রকল্পের দায়িত্ব প্রদান করে। পরবর্তীকালে তিনি একটি বৃহৎ অঞ্চলের উন্নয়ন প্রকল্পের দায়িত্ব গ্রহণ করেন।</span><span class="en">In recognition of his work, the UN gave him responsibility for Roads &amp; Highways projects in other districts, and later for development across a large region.</span></p>
-            <p><span class="bn">নিজের অভিজ্ঞতা ও উদ্যোগকে বৃহত্তর পরিসরে কাজে লাগানোর লক্ষ্যে তিনি চাকরি থেকে অব্যাহতি নিয়ে বাংলাদেশে ফিরে আসেন। তানজানিয়া সরকারের সঙ্গে তাঁর কাজ ও সম্পর্কের অভিজ্ঞতা তাঁকে বাংলাদেশ ও আফ্রিকার মধ্যে একটি গুরুত্বপূর্ণ যোগাযোগ-সেতু হিসেবে ভূমিকা রাখার সুযোগ করে দেয়।</span><span class="en">To put his experience to wider use, he left the post and returned to Bangladesh. His work and relationship with the Government of Tanzania allowed him to serve as an important bridge between Bangladesh and Africa.</span></p>
-            <p><span class="bn">তিনি বাংলাদেশসহ বিভিন্ন দেশের ব্যবসায়ী, উদ্যোক্তা ও প্রতিষ্ঠানকে আফ্রিকার সম্ভাবনার সঙ্গে পরিচয় করিয়ে দেন। উল্লেখযোগ্য প্রতিষ্ঠানগুলোর মধ্যে রয়েছে টিকে গ্রুপ ও ব্র্যাক বাংলাদেশ। তানজানিয়ায় ব্র্যাকের কার্যক্রম প্রতিষ্ঠা ও সম্প্রসারণে তাঁর সহযোগিতা তাঁর আফ্রিকাবিষয়ক অভিজ্ঞতার একটি উল্লেখযোগ্য দিক।</span><span class="en">He has introduced businesses, entrepreneurs and institutions from Bangladesh and other countries to Africa’s potential, among them TK Group and BRAC Bangladesh. His support in establishing and expanding BRAC’s work in Tanzania is a notable part of his experience in Africa.</span></p>
-          </details>
-
-          <ol class="career">
-            <li><span class="c-when"><span class="bn">২৭ বছর বয়সে</span><span class="en">At 27</span></span><b><span class="bn">জাতিসংঘে যোগদান</span><span class="en">Joins the United Nations</span></b><span class="c-what"><span class="bn">ILO/UNDP, তানজানিয়া</span><span class="en">ILO/UNDP, Tanzania</span></span></li>
-            <li><span class="c-when"><span class="bn">প্রকৌশলী</span><span class="en">Engineer</span></span><b><span class="bn">রুরাল ওয়াটার সাপ্লাই</span><span class="en">Rural Water Supply</span></b><span class="c-what"><span class="bn">থেমে থাকা প্রকল্প তিন মাসে চালু</span><span class="en">A stalled project restarted in three months</span></span></li>
-            <li><span class="c-when"><span class="bn">প্রজেক্ট ম্যানেজার</span><span class="en">Project Manager</span></span><b><span class="bn">আঞ্চলিক উন্নয়ন</span><span class="en">Regional development</span></b><span class="c-what"><span class="bn">সড়ক, পানি সরবরাহ ও সেতু</span><span class="en">Roads, water supply and bridges</span></span></li>
-            <li><span class="c-when"><span class="bn">দার এস সালাম</span><span class="en">Dar es Salaam</span></span><b><span class="bn">সদর দপ্তর</span><span class="en">Headquarters</span></b><span class="c-what"><span class="bn">তারপর বাংলাদেশে ফেরা</span><span class="en">Then the return to Bangladesh</span></span></li>
-            <li><span class="c-when"><span class="bn">আজ</span><span class="en">Today</span></span><b><span class="bn">ব্র্যান্ড অ্যাম্বাসেডর</span><span class="en">Brand Ambassador</span></b><span class="c-what"><span class="bn">বাংলাদেশে তানজানিয়া ও আফ্রিকার প্রতিনিধিত্ব</span><span class="en">Representing Tanzania and Africa in Bangladesh</span></span></li>
-          </ol>
+          <div class="story-text rv">
+            <p class="lede"><span class="bn">মাত্র ২৭ বছর বয়সে জাতিসংঘের ILO/UNDP উন্নয়ন প্রকল্পে যোগ দিয়ে কর্মজীবনের শুরুতেই তিনি দক্ষতা, নেতৃত্বগুণ ও কর্মনিষ্ঠার পরিচয় দেন।</span><span class="en">Joining the UN ILO/UNDP development programme at just 27, he showed skill, leadership and dedication from the very start.</span></p>
+            <p><span class="bn">রুরাল ওয়াটার সাপ্লাই প্রজেক্টের প্রকৌশলী হিসেবে দুই বছর থেমে থাকা একটি প্রকল্প তিনি তিন মাসে চালু করেন। স্বীকৃতিস্বরূপ জাতিসংঘ তাঁকে অন্যান্য জেলার Roads &amp; Highways প্রকল্পের দায়িত্ব দেয়। পরে Project Manager হিসেবে একটি বৃহৎ অঞ্চলে ফ্রান্স, নরওয়েসহ বিভিন্ন দেশের বিশেষজ্ঞ দলের নেতৃত্ব দেন এবং দার এস সালামের সদর দপ্তরে কাজ করেন।</span><span class="en">As engineer on the Rural Water Supply Project, he restarted a project that had stalled for two years within three months. In recognition, the UN gave him Roads &amp; Highways projects in other districts. As Project Manager across a large region, he then led specialists from France, Norway and other countries, and worked at the headquarters in Dar es Salaam.</span></p>
+            <details class="more">
+              <summary><span class="bn">আরও পড়ুন</span><span class="en">Read more</span></summary>
+              <p><span class="bn">নিজের অভিজ্ঞতা ও উদ্যোগকে বৃহত্তর পরিসরে কাজে লাগানোর লক্ষ্যে তিনি চাকরি থেকে অব্যাহতি নিয়ে বাংলাদেশে ফিরে আসেন। তানজানিয়া সরকারের সঙ্গে তাঁর কাজ ও সম্পর্কের অভিজ্ঞতা তাঁকে বাংলাদেশ ও আফ্রিকার মধ্যে একটি গুরুত্বপূর্ণ যোগাযোগ-সেতু হিসেবে ভূমিকা রাখার সুযোগ করে দেয়।</span><span class="en">To put his experience to wider use, he left the post and returned to Bangladesh. His work and relationship with the Government of Tanzania allowed him to serve as an important bridge between Bangladesh and Africa.</span></p>
+              <p><span class="bn">তিনি বাংলাদেশসহ বিভিন্ন দেশের ব্যবসায়ী, উদ্যোক্তা ও প্রতিষ্ঠানকে আফ্রিকার সম্ভাবনার সঙ্গে পরিচয় করিয়ে দেন, যাদের মধ্যে রয়েছে টিকে গ্রুপ ও ব্র্যাক বাংলাদেশ। তানজানিয়ায় ব্র্যাকের কার্যক্রম প্রতিষ্ঠা ও সম্প্রসারণে তাঁর সহযোগিতা তাঁর আফ্রিকাবিষয়ক অভিজ্ঞতার একটি উল্লেখযোগ্য দিক।</span><span class="en">He has introduced businesses, entrepreneurs and institutions from Bangladesh and other countries to Africa’s potential, among them TK Group and BRAC Bangladesh. His support in establishing and expanding BRAC’s work in Tanzania is a notable part of his experience in Africa.</span></p>
+            </details>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="partners" id="partners">
+    <!-- Gallery -->
+    <section class="gallery" id="gallery">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="label label-gold rv"><span class="bn">মাঠে ও মঞ্চে</span><span class="en">On the ground</span></p>
+            <h2 class="rv"><span class="bn">সেমিনার, বৈঠক ও প্রতিনিধিদল</span><span class="en">Seminars, meetings and delegations</span></h2>
+          </div>
+          <p class="sec-note rv"><span class="bn">তানজানিয়া: দ্য গেটওয়ে টু আফ্রিকা-এর আয়োজন থেকে।</span><span class="en">From events by Tanzania: The Gateway to Africa.</span></p>
+        </div>
+        <div class="g-grid">
+          <button class="g-item g-big rv" type="button" data-full="../assets/img/gallery/whatsapp-image-2026-11-28-at-3.49.25-pm-2.jpg"><img src="../assets/img/gallery/whatsapp-image-2026-11-28-at-3.49.25-pm-2.jpg" alt="Business seminar" width="1280" height="960" loading="lazy"><span class="g-cap"><span class="bn">ব্যবসায়িক সেমিনার</span><span class="en">Business seminar</span></span></button>
+          <button class="g-item rv" type="button" data-full="../assets/img/gallery/whatsapp-image-2026-11-28-at-3.49.25-pm.jpg"><img src="../assets/img/gallery/whatsapp-image-2026-11-28-at-3.49.25-pm-sm.jpg" alt="Meeting with business partners" width="520" height="390" loading="lazy"><span class="g-cap"><span class="bn">ব্যবসায়িক অংশীদারদের সঙ্গে বৈঠক</span><span class="en">Meeting with business partners</span></span></button>
+          <button class="g-item rv" type="button" data-full="../assets/img/gallery/dsc00130.jpg"><img src="../assets/img/gallery/dsc00130-sm.jpg" alt="Boarding the ferry to Zanzibar" width="520" height="390" loading="lazy"><span class="g-cap"><span class="bn">জাঞ্জিবারগামী ফেরিতে</span><span class="en">Boarding the ferry to Zanzibar</span></span></button>
+          <button class="g-item rv" type="button" data-full="../assets/img/gallery/zanzibar-tor-1.jpg"><img src="../assets/img/gallery/zanzibar-tor-1-sm.jpg" alt="Delegation at Dar es Salaam harbour" width="520" height="390" loading="lazy"><span class="g-cap"><span class="bn">দার এস সালাম বন্দরে প্রতিনিধিদল</span><span class="en">Delegation at Dar es Salaam harbour</span></span></button>
+          <button class="g-item rv" type="button" data-full="../assets/img/gallery/dsc00171.jpg"><img src="../assets/img/gallery/dsc00171-sm.jpg" alt="Meeting on the way to Zanzibar" width="520" height="390" loading="lazy"><span class="g-cap"><span class="bn">জাঞ্জিবারের পথে আলোচনা</span><span class="en">Talks on the way to Zanzibar</span></span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="partners">
       <div class="wrap">
         <p class="label label-center"><span class="bn">যাঁদের সঙ্গে কাজ করেছেন</span><span class="en">Worked with</span></p>
         <ul class="partner-row">
@@ -140,47 +209,87 @@
       </div>
     </section>
 
+    <!-- Invite -->
     <section class="invite" id="invite">
-      <div class="wrap invite-grid">
-        <div>
-          <p class="label label-gold"><span class="bn">আমন্ত্রণ ও সহযোগিতা</span><span class="en">Invitations and collaboration</span></p>
-          <h2><span class="bn">রফিকুল ইসলামকে আমন্ত্রণ জানান</span><span class="en">Invite Rafiqul Islam</span></h2>
-          <ul class="invite-list">
-            <li><span class="bn">ব্র্যান্ড পার্টনারশিপ ও ক্যাম্পেইন</span><span class="en">Brand partnerships and campaigns</span></li>
-            <li><span class="bn">অনুষ্ঠান, সম্মেলন ও বক্তৃতা</span><span class="en">Events, conferences and talks</span></li>
-            <li><span class="bn">গণমাধ্যম সাক্ষাৎকার</span><span class="en">Media interviews</span></li>
-            <li><span class="bn">আফ্রিকায় ব্যবসায়িক প্রতিনিধিদল</span><span class="en">Business delegations to Africa</span></li>
-          </ul>
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="label label-gold rv"><span class="bn">আমন্ত্রণ ও সহযোগিতা</span><span class="en">Invitations &amp; collaboration</span></p>
+            <h2 class="rv"><span class="bn">আপনার আয়োজনে রফিকুল ইসলামকে আমন্ত্রণ জানান</span><span class="en">Invite Rafiqul Islam to your event or campaign</span></h2>
+          </div>
         </div>
-        <div class="contact-card">
-          <a class="btn btn-gold btn-block" href="mailto:raf55555@gmail.com?subject=Invitation%20for%20Dr.%20Eng.%20Rafiqul%20Islam"><span class="bn">ইমেইলে আমন্ত্রণ পাঠান</span><span class="en">Send an invitation by email</span></a>
-          <dl>
-            <div><dt><span class="bn">ইমেইল</span><span class="en">Email</span></dt><dd><a href="mailto:raf55555@gmail.com">raf55555@gmail.com</a></dd></div>
-            <div><dt><span class="bn">ফোন ও হোয়াটসঅ্যাপ</span><span class="en">Phone &amp; WhatsApp</span></dt><dd><a href="tel:+8801713202221">+880 1713-202221</a></dd></div>
-            <div><dt><span class="bn">অফিস</span><span class="en">Office</span></dt><dd><span class="bn">৫৬ সিদ্ধেশ্বরী রোড, ঢাকা</span><span class="en">56 Siddheswari Road, Dhaka</span></dd></div>
-          </dl>
+        <div class="invite-grid">
+          <ul class="ways">
+            <li class="rv"><b><span class="bn">ব্র্যান্ড পার্টনারশিপ ও ক্যাম্পেইন</span><span class="en">Brand partnerships &amp; campaigns</span></b><span><span class="bn">বাংলাদেশ ও আফ্রিকার দর্শকের কাছে আপনার ব্র্যান্ড, পণ্য বা গন্তব্যের প্রতিনিধিত্ব।</span><span class="en">Representing your brand, product or destination to audiences in Bangladesh and Africa.</span></span></li>
+            <li class="rv"><b><span class="bn">অনুষ্ঠান ও বক্তৃতা</span><span class="en">Events &amp; speaking</span></b><span><span class="bn">আফ্রিকা, বাণিজ্য ও বিনিয়োগ বিষয়ে কিনোট, প্যানেল ও সেমিনার।</span><span class="en">Keynotes, panels and seminars on Africa, trade and investment.</span></span></li>
+            <li class="rv"><b><span class="bn">গণমাধ্যম ও সাক্ষাৎকার</span><span class="en">Media &amp; interviews</span></b><span><span class="bn">বাংলাদেশ–আফ্রিকা সম্পর্ক নিয়ে টিভি, পত্রিকা ও অনলাইন সাক্ষাৎকার।</span><span class="en">TV, print and online interviews on Bangladesh–Africa relations.</span></span></li>
+            <li class="rv"><b><span class="bn">ব্যবসায়িক প্রতিনিধিদল</span><span class="en">Business delegations</span></b><span><span class="bn">তানজানিয়া ও আফ্রিকায় আগ্রহী প্রতিষ্ঠানের জন্য পরিচিতি ও সফর।</span><span class="en">Introductions and visits for companies exploring Tanzania and Africa.</span></span></li>
+          </ul>
+
+          <form class="form rv" data-invite novalidate>
+            <div class="f-row">
+              <label><span class="f-l"><span class="bn">আপনার নাম</span><span class="en">Your name</span></span><input name="name" required autocomplete="name"></label>
+              <label><span class="f-l"><span class="bn">প্রতিষ্ঠান</span><span class="en">Organisation</span></span><input name="org" autocomplete="organization"></label>
+            </div>
+            <div class="f-row">
+              <label><span class="f-l"><span class="bn">ফোন বা ইমেইল</span><span class="en">Phone or email</span></span><input name="contact" required></label>
+              <label><span class="f-l"><span class="bn">তারিখ (যদি থাকে)</span><span class="en">Date (if any)</span></span><input name="date" type="date"></label>
+            </div>
+            <label><span class="f-l"><span class="bn">আমন্ত্রণের ধরন</span><span class="en">Type of invitation</span></span>
+              <select name="type">
+                <option data-bn="ব্র্যান্ড পার্টনারশিপ ও ক্যাম্পেইন" data-en="Brand partnership or campaign">Brand partnership or campaign</option>
+                <option data-bn="অনুষ্ঠান ও বক্তৃতা" data-en="Event or speaking">Event or speaking</option>
+                <option data-bn="গণমাধ্যম ও সাক্ষাৎকার" data-en="Media or interview">Media or interview</option>
+                <option data-bn="ব্যবসায়িক প্রতিনিধিদল" data-en="Business delegation">Business delegation</option>
+                <option data-bn="অন্যান্য" data-en="Other">Other</option>
+              </select>
+            </label>
+            <label><span class="f-l"><span class="bn">বিস্তারিত</span><span class="en">Details</span></span><textarea name="msg" rows="4"></textarea></label>
+            <p class="f-err" data-err hidden><span class="bn">অনুগ্রহ করে নাম এবং ফোন বা ইমেইল লিখুন।</span><span class="en">Please add your name and a phone number or email.</span></p>
+            <button class="btn btn-gold btn-block" type="submit"><span class="bn">আমন্ত্রণ পাঠান</span><span class="en">Send invitation</span></button>
+            <p class="f-note"><span class="bn">পাঠালে আপনার ইমেইল অ্যাপে বার্তাটি খুলবে।</span><span class="en">Sending opens the message in your email app.</span></p>
+          </form>
+        </div>
+
+        <div class="direct">
+          <a href="tel:+8801713202221"><small><span class="bn">ফোন</span><span class="en">Phone</span></small>+880 1713-202221</a>
+          <a href="https://wa.me/8801713202221" target="_blank" rel="noopener"><small>WhatsApp</small><span class="bn">বার্তা পাঠান</span><span class="en">Send a message</span></a>
+          <a href="mailto:raf55555@gmail.com"><small><span class="bn">ইমেইল</span><span class="en">Email</span></small>raf55555@gmail.com</a>
+          <span><small><span class="bn">অফিস</span><span class="en">Office</span></small><span class="bn">৫৬ সিদ্ধেশ্বরী রোড, ঢাকা</span><span class="en">56 Siddheswari Road, Dhaka</span></span>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="foot">
-    <div class="wrap foot-in">
-      <span>© <span id="y">2026</span> <span class="bn">ড. ইঞ্জিঃ রফিকুল ইসলাম</span><span class="en">Dr. Eng. Rafiqul Islam</span></span>
-      <a href="../index.html"><span class="bn">তানজানিয়া: দ্য গেটওয়ে টু আফ্রিকা →</span><span class="en">Tanzania: The Gateway to Africa →</span></a>
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <p class="foot-name"><span class="bn">ড. ইঞ্জিঃ রফিকুল ইসলাম</span><span class="en">Dr. Eng. Rafiqul Islam</span></p>
+        <p><span class="bn">ব্র্যান্ড অ্যাম্বাসেডর — বাংলাদেশে তানজানিয়া ও আফ্রিকার প্রতিনিধি।</span><span class="en">Brand Ambassador, representing Tanzania and Africa in Bangladesh.</span></p>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="#about"><span class="bn">পরিচিতি</span><span class="en">About</span></a>
+        <a href="#ambassador"><span class="bn">যার পক্ষে</span><span class="en">Ambassador for</span></a>
+        <a href="#journey"><span class="bn">পথচলা</span><span class="en">Journey</span></a>
+        <a href="#gallery"><span class="bn">ছবি</span><span class="en">Gallery</span></a>
+        <a href="#invite"><span class="bn">আমন্ত্রণ</span><span class="en">Invite</span></a>
+      </nav>
+      <div class="foot-contact">
+        <a href="tel:+8801713202221">+880 1713-202221</a>
+        <a href="mailto:raf55555@gmail.com">raf55555@gmail.com</a>
+        <a href="../index.html"><span class="bn">তানজানিয়া: দ্য গেটওয়ে টু আফ্রিকা →</span><span class="en">Tanzania: The Gateway to Africa →</span></a>
+      </div>
     </div>
+    <div class="wrap foot-bottom">© <span data-year>2026</span> <span class="bn">ড. ইঞ্জিঃ রফিকুল ইসলাম</span><span class="en">Dr. Eng. Rafiqul Islam</span></div>
   </footer>
 
-  <script>
-  (function () {
-    var b = document.querySelector('[data-lang-toggle]');
-    b.addEventListener('click', function () {
-      var l = document.documentElement.lang === 'en' ? 'bn' : 'en';
-      document.documentElement.lang = l;
-      try { localStorage.setItem('ri-lang', l); } catch (e) {}
-    });
-    document.getElementById('y').textContent = new Date().getFullYear();
-  })();
-  </script>
+  <dialog class="lightbox" data-lightbox aria-label="Photo">
+    <button class="lb-close" type="button" data-lb-close aria-label="Close">×</button>
+    <button class="lb-nav lb-prev" type="button" data-lb-prev aria-label="Previous">‹</button>
+    <figure><img alt="" data-lb-img><figcaption data-lb-cap></figcaption></figure>
+    <button class="lb-nav lb-next" type="button" data-lb-next aria-label="Next">›</button>
+  </dialog>
+
+  <script src="site.js?v=9"></script>
 </body>
 </html>

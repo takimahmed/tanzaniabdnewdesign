@@ -1831,8 +1831,3 @@ html[lang="bn"] .brand-lg .brand-sub, html[lang="zh"] .brand-lg .brand-sub { fon
 @media (max-width: 380px) { .brand-name { letter-spacing: .08em; } .brand-sub { letter-spacing: .1em; } }
 .brand-lg .brand-sub { font-size: .64rem; white-space: nowrap; }
 .f-brand { max-width: 300px; }
-/* mobile: copyright as its own band with room above and below (same as the Rafiqul Islam site) */
-@media (max-width: 600px) {
-  .footer-panel { padding-bottom: 0; }
-  .footer-bottom { margin: 0 calc(var(--gutter) * -1); padding: 18px var(--gutter) 22px; border-top: 1px solid rgba(255,255,255,.12); background: #0a1510; }
-}

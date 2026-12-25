@@ -1771,3 +1771,7 @@ main *:not(.vg-led img):not(.leader-card img):not(.round-btn), .modal-box, .ligh
 /* Invest: more room between the sector list and the investors box */
 .invest-grid { column-gap: clamp(40px, 5vw, 72px); }
 .sectors { column-gap: 48px; }
+/* hero title: two lines on tablets and desktops; free wrapping on phones */
+.vg-hero h1 { max-width: none; }
+.vg-hero h1 .nw { white-space: nowrap; }
+@media (max-width: 760px) { .vg-hero h1 { font-size: clamp(1.4rem, 7.4vw, 2.8rem); } }

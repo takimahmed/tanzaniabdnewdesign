@@ -99,7 +99,7 @@ html[lang="bn"] .menu a { font-size: 1.02rem; }
 .lang .en { font-family: var(--bn); }
 .is-solid .lang { border-color: var(--line); color: var(--ink); }
 .head-cta { min-height: 42px; padding: 0 18px; font-size: .92rem; }
-.burger { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 44px; height: 44px; padding: 0 11px; border: 1px solid rgba(255,255,255,.5); background: transparent; cursor: pointer; }
+.burger { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 40px; height: 40px; padding: 0 10px; border: 1px solid rgba(255,255,255,.5); background: transparent; cursor: pointer; }
 .burger i { display: block; height: 2px; background: #fff; transition: transform .2s, opacity .2s; }
 .is-solid .burger { border-color: var(--line); }
 .is-solid .burger i { background: var(--ink); }

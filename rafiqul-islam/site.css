@@ -1,3 +1,5 @@
+@font-face { font-family: "SolaimanLipi"; font-style: normal; font-weight: 400; font-display: swap; src: url("../assets/fonts/solaimanlipi-regular.woff2") format("woff2"); }
+@font-face { font-family: "SolaimanLipi"; font-style: normal; font-weight: 700; font-display: swap; src: url("../assets/fonts/solaimanlipi-bold.woff2") format("woff2"); }
 /* Dr. Eng. Rafiqul Islam — brand ambassador site
    Colours after in.tzembassy.go.tz, typography after tanzaniabd */
 :root {
@@ -15,9 +17,9 @@
   --soft: #f5f5f5;
   --bg: #e9eef3;
   --sans: "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --bn: "Hind Siliguri", system-ui, sans-serif;
-  --serif: "Newsreader", "Noto Serif Bengali", Georgia, serif;
-  --bnserif: "Noto Serif Bengali", Georgia, serif;
+  --bn: "SolaimanLipi", system-ui, sans-serif;
+  --serif: "Newsreader", "SolaimanLipi", Georgia, serif;
+  --bnserif: "SolaimanLipi", system-ui, sans-serif;
   --wrap: 1200px;
 }
 *, *::before, *::after { box-sizing: border-box; }
@@ -415,7 +417,7 @@ html[lang="bn"] .foot-h { font-size: 1.12rem; font-weight: 500; }
   .lb-nav { top: auto; bottom: 16px; transform: none; }
 }
 
-/* ---------- typography: Newsreader + Noto Serif Bengali for display, Hind Siliguri for text ---------- */
+/* ---------- typography: Newsreader for English display, Hind Siliguri for English text, SolaimanLipi for all Bangla ---------- */
 :is(.brand-name, .envoy-name, .slide figcaption b, .about-text .lede, .facts dt, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .side-quote p, .began-text h3, .h-sec, .foot-h) { font-family: var(--serif); }
 html[lang="bn"] :is(.brand-name, .envoy-name, .slide figcaption b, .about-text .lede, .facts dt, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .side-quote p, .began-text h3, .h-sec, .foot-h) { font-family: var(--bnserif); }
 :is(.brand-name, .envoy-name, .slide figcaption b, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .facts dt) { font-weight: 600; }

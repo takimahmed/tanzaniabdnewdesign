@@ -1,3 +1,5 @@
+@font-face { font-family: "SolaimanLipi"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/solaimanlipi-regular.woff2") format("woff2"); }
+@font-face { font-family: "SolaimanLipi"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/solaimanlipi-bold.woff2") format("woff2"); }
 /* ==========================================================================
    Tanzania: The Gateway to Africa
    Clean white layout, one strong accent (Tanzania green), Ubuntu.
@@ -20,8 +22,8 @@
 
   --gold: #f2c230;
 
-  --sans: "Ubuntu", "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --bn: "Hind Siliguri", "Ubuntu", sans-serif;
+  --sans: "Ubuntu", "SolaimanLipi", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bn: "SolaimanLipi", "Ubuntu", sans-serif;
   --zh: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC";
 
   --wrap: 1200px;

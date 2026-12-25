@@ -255,7 +255,46 @@
   });
   // arriving from another page's "Get a quote" link (contact.html?topic=quote)
   if (/[?&]topic=quote\b/.test(location.search)) F.topic.value = 'Quote request';
+  // arriving from the Home page's visa assessment form (contact.html?dest=...&type=...&phone=...)
+  var q = new URLSearchParams(location.search);
+  if (q.get('type')) {
+    F.topic.value = q.get('dest') === 'Tanzania' ? 'Tanzania visa' : 'Visa for another African country';
+    if (q.get('phone')) F.phone.value = q.get('phone');
+    F.message.value = 'Visa assessment request\nDestination: ' + (q.get('dest') || '') + '\nVisa type: ' + q.get('type');
+  }
   } // end form
+
+  /* ---------- Visa types: tabs (click, arrow keys, and the hero's visa links) ---------- */
+  document.querySelectorAll('[data-tabs]').forEach(function (box) {
+    var tabs = Array.prototype.slice.call(box.querySelectorAll('[role="tab"]'));
+    function show(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { show(t); });
+      t.addEventListener('keydown', function (e) {
+        var k = e.key, n = null;
+        if (k === 'ArrowDown' || k === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
+        if (k === 'ArrowUp' || k === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (k === 'Home') n = tabs[0];
+        if (k === 'End') n = tabs[tabs.length - 1];
+        if (n) { e.preventDefault(); show(n, true); }
+      });
+    });
+    // links elsewhere on the page (hero) open the matching tab
+    document.querySelectorAll('a[data-visa]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        var t = box.querySelector('[role="tab"][data-visa="' + a.getAttribute('data-visa') + '"]');
+        if (t) show(t);
+      });
+    });
+  });
 
   /* ---------- Read more (long Bangla texts) ---------- */
   document.querySelectorAll('.read-more').forEach(function (btn) {

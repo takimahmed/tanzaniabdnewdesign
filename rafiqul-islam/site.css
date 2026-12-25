@@ -16,9 +16,9 @@
   --line: #e5e5e5;
   --soft: #f5f5f5;
   --bg: #e9eef3;
-  --sans: "Lato", "Helvetica Neue", Arial, sans-serif;
+  --sans: "Open Sans", "Helvetica Neue", Arial, sans-serif;
   --bn: "SolaimanLipi", system-ui, sans-serif;
-  --serif: "Lato", "Helvetica Neue", Arial, sans-serif;
+  --serif: "Open Sans", "Helvetica Neue", Arial, sans-serif;
   --bnserif: "SolaimanLipi", system-ui, sans-serif;
   --wrap: 1200px;
 }
@@ -417,7 +417,7 @@ html[lang="bn"] .foot-h { font-size: 1.12rem; font-weight: 500; }
   .lb-nav { top: auto; bottom: 16px; transform: none; }
 }
 
-/* ---------- typography: Lato for English, SolaimanLipi for all Bangla ---------- */
+/* ---------- typography: Open Sans for English, SolaimanLipi for all Bangla ---------- */
 :is(.brand-name, .envoy-name, .slide figcaption b, .about-text .lede, .facts dt, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .side-quote p, .began-text h3, .h-sec, .foot-h) { font-family: var(--serif); }
 html[lang="bn"] :is(.brand-name, .envoy-name, .slide figcaption b, .about-text .lede, .facts dt, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .side-quote p, .began-text h3, .h-sec, .foot-h) { font-family: var(--bnserif); }
 :is(.brand-name, .envoy-name, .slide figcaption b, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .facts dt) { font-weight: 600; }

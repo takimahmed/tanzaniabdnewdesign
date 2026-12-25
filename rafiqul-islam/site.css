@@ -366,6 +366,7 @@ html[lang="bn"] .foot-h { font-size: 1.12rem; font-weight: 500; }
 }
 @media (max-width: 600px) {
   .wrap { padding: 0 16px; }
+  .foot-bar-in { flex-direction: column; gap: 8px; padding-top: 18px; padding-bottom: 22px; }
   .banner-in { min-height: 92px; gap: 10px; }
   .brand img { width: 56px; }
   .brand { gap: 10px; }

@@ -57,6 +57,8 @@ html[lang="bn"] .en, html[lang="en"] .bn { display: none !important; }
 html[lang="bn"] .brand-name { letter-spacing: 0; }
 .brand-sub { margin-top: 4px; font-size: clamp(.84rem, 1.4vw, 1.05rem); color: #2d5675; }
 .banner-side { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+.banner-flags { display: flex; gap: 8px; }
+.banner-flags img { width: 54px; height: 36px; object-fit: cover; }
 .lang { height: 30px; padding: 0 12px; border: 1px solid var(--navy); background: #fff; color: var(--navy); font-size: .84rem; font-weight: 500; cursor: pointer; }
 .lang:hover { background: var(--navy); color: #fff; }
 .lang .en { font-family: var(--bnserif); }
@@ -88,24 +90,6 @@ html[lang="bn"] .h-sec { font-size: 1.35rem; font-weight: 500; line-height: 1.45
 .block { margin-top: 42px; }
 .sec-intro { margin: -6px 0 20px; color: var(--ink-2); }
 
-/* ---------- envoy band: "Latest" ticker between the two flags ---------- */
-.envoy { display: flex; align-items: center; gap: 16px; margin: 0 -20px; padding: 14px 20px; background: #fff; border-bottom: 1px solid var(--line); }
-.envoy-flag { width: 60px; height: 40px; object-fit: cover; flex: none; }
-.tk-label { flex: none; margin: 0; padding: 7px 14px; background: var(--navy); color: #fff; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
-html[lang="bn"] .tk-label { letter-spacing: 0; font-size: .92rem; }
-.tk { flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent); mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent); }
-.tk-track { display: flex; width: max-content; animation: tk 60s linear infinite; }
-.tk:hover .tk-track, .tk:focus-within .tk-track { animation-play-state: paused; }
-.tk ul { display: flex; gap: 44px; margin: 0; padding: 0 44px 0 0; list-style: none; }
-.tk a { white-space: nowrap; color: var(--navy); font-size: .95rem; font-weight: 500; text-decoration: none; }
-.tk a::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 10px; border-radius: 50%; background: var(--green); vertical-align: middle; }
-.tk a:hover { color: var(--sky); text-decoration: underline; }
-@keyframes tk { to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) {
-  .tk { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
-  .tk-track { animation: none; }
-  .tk ul[aria-hidden] { display: none; }
-}
 
 /* ---------- trust strip ---------- */
 .trust { display: flex; align-items: center; gap: 22px; margin: 0 -20px; padding: 12px 20px; background: var(--navy-2); color: #fff; }
@@ -376,11 +360,8 @@ html[lang="bn"] .foot-h { font-size: 1.12rem; font-weight: 500; }
   .brand img { width: 56px; }
   .brand { gap: 10px; }
   .brand-sub { font-size: .8rem; }
+  .banner-flags { display: none; }
   .lang { height: 28px; padding: 0 9px; font-size: .78rem; }
-  .envoy { margin: 0 -16px; padding: 10px 12px; gap: 10px; }
-  .envoy-flag { width: 36px; height: 24px; }
-  .tk-label { padding: 5px 9px; font-size: .72rem; }
-  .tk a { font-size: .88rem; }
   .trust { margin: 0 -16px; padding: 12px 16px; flex-direction: column; align-items: flex-start; gap: 6px; }
   .trust ul { gap: 4px 22px; font-size: .9rem; }
   .slider { aspect-ratio: 4 / 3; margin: 0 -16px; }

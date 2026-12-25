@@ -85,7 +85,7 @@ html[lang="bn"] .brand-name { font-size: 1.2rem; font-weight: 600; }
 html[lang="bn"] .brand-sub { letter-spacing: .01em; font-size: .82rem; margin-top: 0; }
 .is-solid .brand-name { color: var(--ink); }
 .is-solid .brand-sub { color: var(--brand); }
-.menu { display: flex; gap: 26px; margin: 0; padding: 0; list-style: none; }
+.menu { display: flex; gap: 22px; margin: 0; padding: 0; list-style: none; }
 .menu a { position: relative; display: block; padding: 6px 0; color: #fff; font-size: .95rem; font-weight: 500; text-decoration: none; white-space: nowrap; }
 html[lang="bn"] .menu a { font-size: 1.02rem; }
 .menu a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: currentColor; transform: scaleX(0); transition: transform .2s; }
@@ -93,8 +93,8 @@ html[lang="bn"] .menu a { font-size: 1.02rem; }
 .is-solid .menu a { color: var(--ink); }
 .is-solid .menu a.active { color: var(--brand); }
 .head-side { display: flex; align-items: center; gap: 12px; }
-.head-flags { display: flex; gap: 6px; }
-.head-flags img { width: 34px; height: 23px; object-fit: cover; }
+.head-flags { display: flex; flex: none; gap: 6px; }
+.head-flags img { flex: none; width: 34px; height: 23px; object-fit: cover; }
 .lang { height: 40px; padding: 0 14px; border: 1px solid rgba(255,255,255,.5); background: transparent; color: #fff; font-size: .9rem; cursor: pointer; }
 .lang .en { font-family: var(--bn); }
 .is-solid .lang { border-color: var(--line); color: var(--ink); }

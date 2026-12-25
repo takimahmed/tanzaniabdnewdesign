@@ -1768,3 +1768,6 @@ main *:not(.vg-led img):not(.leader-card img):not(.round-btn), .modal-box, .ligh
   .leader-grid { grid-template-columns: 1fr 1fr; align-items: stretch; }
   .leader-photo { aspect-ratio: auto; height: 100%; min-height: 420px; }
 }
+/* Invest: more room between the sector list and the investors box */
+.invest-grid { column-gap: clamp(40px, 5vw, 72px); }
+.sectors { column-gap: 48px; }

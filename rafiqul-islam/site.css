@@ -54,7 +54,7 @@ html[lang="bn"] .brand-name { letter-spacing: 0; }
 .brand-sub { margin-top: 4px; font-size: clamp(.84rem, 1.4vw, 1.05rem); color: #2d5675; }
 .banner-side { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
 .banner-flags { display: flex; gap: 8px; }
-.banner-flags img { width: 54px; height: 36px; object-fit: cover; border: 1px solid rgba(0,0,0,.12); box-shadow: 0 2px 6px rgba(0,0,0,.12); }
+.banner-flags img { width: 54px; height: 36px; object-fit: cover; }
 .lang { height: 30px; padding: 0 12px; border: 1px solid var(--navy); background: #fff; color: var(--navy); font-size: .84rem; font-weight: 500; cursor: pointer; }
 .lang:hover { background: var(--navy); color: #fff; }
 .lang .en { font-family: var(--bn); }
@@ -88,7 +88,7 @@ html[lang="bn"] .h-sec { text-transform: none; font-size: 1.12rem; font-weight: 
 
 /* ---------- envoy band ---------- */
 .envoy { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0 -20px; padding: 18px 20px; background: linear-gradient(180deg, #f7fbfd, #fff); border-bottom: 1px solid var(--line); }
-.envoy-flag { width: 92px; height: 61px; object-fit: cover; border: 1px solid rgba(0,0,0,.1); box-shadow: 0 3px 8px rgba(0,0,0,.12); flex: none; }
+.envoy-flag { width: 92px; height: 61px; object-fit: cover; flex: none; }
 .envoy-center { display: flex; align-items: center; justify-content: center; gap: 20px; min-width: 0; }
 .envoy-photo { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; border: 3px solid #fff; box-shadow: 0 0 0 3px var(--green), 0 4px 10px rgba(0,0,0,.15); flex: none; }
 .envoy-id { text-align: center; }
@@ -320,7 +320,7 @@ html[lang="bn"] .foot-h { text-transform: none; font-size: 1.05rem; font-weight:
 .foot-id img { width: 72px; height: auto; flex: none; }
 .foot-id p { margin: 0; line-height: 1.75; }
 .foot-flags { display: flex; gap: 8px; margin: 16px 0 0; }
-.foot-flags img { width: 46px; height: 30px; object-fit: cover; border: 1px solid rgba(255,255,255,.3); }
+.foot-flags img { width: 46px; height: 30px; object-fit: cover; }
 .foot a { color: #8fd3ee; text-decoration: none; }
 .foot a:hover { color: #fff; }
 .foot-links { list-style: none; margin: 0; padding: 0; }

@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500&family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261226k">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261227a">
   <script>document.documentElement.classList.replace('no-js', 'js');try{var l=localStorage.getItem('site-lang-pick')||'bn';if(l==='bn'||l==='zh')document.documentElement.lang=l}catch(e){}</script>
 </head>
 <body>
@@ -23,6 +23,17 @@
 
   <!-- ================= Floating header ================= -->
   <header class="site-header" id="top">
+    <!-- DUMMY office hours -->
+    <div class="topbar">
+      <div class="topbar-in">
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>56 Siddheswari Road, Dhaka</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:raf55555@gmail.com">raf55555@gmail.com</a></li>
+          <li class="tb-hours"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Sat–Thu, 10:00 am – 6:00 pm</span></li>
+        </ul>
+        <a class="topbar-link" href="contact.html?topic=quote" data-topic="quote">Get a quote</a>
+      </div>
+    </div>
     <div class="header-bar">
       <a class="brand" href="index.html" aria-label="Tanzania: The Gateway to Africa — home">
         <img src="assets/img/logo.svg" alt="" width="44" height="44">
@@ -43,11 +54,10 @@
       </nav>
 
       <div class="header-actions">
-        <a class="header-phone" href="tel:+8801713202221">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
-          01713-202221
+        <a class="head-call" href="tel:+8801713202221" aria-label="Call 01713-202221">
+          <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i>
+          <span><small>Have a question?</small><b>01713-202221</b></span>
         </a>
-        <a class="pill pill-brand" href="contact.html?topic=quote" data-topic="quote">Get a quote</a>
         <div class="lang-switch" data-lang-switch data-i18n-skip>
           <button class="lang-toggle" type="button" lang="en" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Language: English">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9s1.2-6.4 3.8-9z"/></svg>
@@ -67,52 +77,77 @@
 
   <main id="main">
 
-    <div class="top-stage">
-    <!-- ================= Services strip (directly under the navigation) ================= -->
-    <section class="svc-strip" aria-label="Our Services">
-      <div class="wrap">
-        <ul>
-        <li><a href="services.html"><span>Tanzania Visa support</span></a></li>
-        <li><a href="services.html"><span>Africa’s other country Visa Support</span></a></li>
-        <li><a href="services.html"><span>Africa Tourism Package</span></a></li>
-        <li><a href="services.html"><span>Africa Investment &amp; Business Support</span></a></li>
-        </ul>
+    <!-- ================= Hero ================= -->
+    <section class="vg-hero">
+      <div class="wrap vg-hero-in">
+        <p class="eyebrow eyebrow-light">Visa &amp; travel consultancy <span>· Dhaka</span></p>
+        <h1 data-i18n="hero-title">Visa, Travel,<br><span class="nw">Business — Your</span><br><span class="nw">Gateway to Africa</span></h1>
+        <p class="vg-lead">Visa support, tour packages and investment advice for people and businesses in Bangladesh heading to Tanzania and across Africa.</p>
+        <div class="vg-actions">
+          <a class="btn-sq btn-solid" href="contact.html">Book a consultation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn-sq btn-line" href="#visas">Know more</a>
+        </div>
+      </div>
+      <div class="wrap vg-hero-foot">
+        <p class="vg-help"><span>Need help with your visa?</span> Or call <a href="tel:+8801713202221">01713-202221</a></p>
+        <div class="vg-feats">
+          <a class="vg-feat f-light" href="services.html">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 16h6"/></svg></i>
+            <h3>Tanzania Visa Support</h3>
+            <p>Help with choosing the right visa, preparing documents and applying for travel, business or work.</p>
+            <span class="vg-feat-link">Enquire now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="vg-feat f-green" href="services.html">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9c-3-3-4-6-4-9s1-6 4-9z"/></svg></i>
+            <h3>Africa's Other Country Visa Support</h3>
+            <p>Visa guidance and application help for other countries in Africa.</p>
+            <span class="vg-feat-link">Enquire now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="vg-feat f-dark" href="services.html">
+            <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 20l7-11 4 6 3-4 6 9z"/><circle cx="17" cy="6" r="2"/></svg></i>
+            <h3>Africa Tourism Package</h3>
+            <p>Tour packages for Tanzania and other African countries, planned around your dates and budget.</p>
+            <span class="vg-feat-link">Enquire now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+        </div>
       </div>
     </section>
 
-
-    <!-- ================= Hero ================= -->
-    <section class="hero">
-      <div class="hero-shape" aria-hidden="true"></div>
-        <div class="wrap hero-grid">
-          <div class="hero-copy">
-            <p class="hero-note">Visa &amp; travel consultancy <span>· Dhaka</span></p>
-            <h1 data-i18n="hero-title">Visa, Travel,<br><span class="nw">Business — Your</span><br><span class="nw">Gateway to Africa</span></h1>
-            <p class="hero-lead">Visa support, tour packages and investment advice for people and businesses in Bangladesh heading to Tanzania and across Africa.</p>
-            <div class="hero-actions">
-              <a class="pill pill-white pill-arrow" href="contact.html">
-                Book a consultation
-                <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-              </a>
-              <a class="hero-link" href="services.html">Know more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            </div>
-            <ul class="hero-visas" aria-label="Visa types">
-              <li><a href="#visas" data-visa="tourist">Tourist visa</a></li>
-              <li><a href="#visas" data-visa="business">Business visa</a></li>
-              <li><a href="#visas" data-visa="work">Work permit</a></li>
-              <li><a href="#visas" data-visa="student">Student visa</a></li>
-            </ul>
-            <!-- DUMMY office hours -->
-            <ul class="hero-info">
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Sat–Thu, 10:00 am – 6:00 pm</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>56 Siddheswari Road, Dhaka</span></li>
-            </ul>
+    <!-- ================= About ================= -->
+    <section class="section vg-about" id="about">
+      <div class="wrap vg-about-grid">
+        <div class="vg-collage reveal">
+          <img class="c1" src="assets/img/gallery/dsc00171.jpg" alt="Business meeting in Tanzania" width="800" height="600" loading="lazy">
+          <img class="c2" src="assets/img/tours/dar-es-salaam.jpg" alt="Sea bridge leading to the Dar es Salaam skyline at dusk" width="800" height="600" loading="lazy">
+          <img class="c3" src="assets/img/gallery/whatsapp-image-2026-11-28-at-3.49.14-pm-sm.jpg" alt="Meeting with business partners" width="520" height="390" loading="lazy">
+          <!-- DUMMY figure -->
+          <p class="vg-badge"><b>25+</b><span>Years of experience in Tanzania</span></p>
+        </div>
+        <div class="vg-about-copy reveal">
+          <p class="eyebrow">Who we are</p>
+          <h2 class="vg-h2" data-i18n="vg-about-title">Visa and travel support <span>you can trust</span></h2>
+          <div class="vg-cols">
+            <p>Tanzania: The Gateway to Africa is a consultancy based in Dhaka. We help people, companies and institutions in Bangladesh travel, study, trade and invest in Tanzania and across Africa.</p>
+            <p>Our work is built on decades of experience on the ground in Tanzania, from UN development projects to introducing Bangladeshi organisations such as BRAC and TK Group to Africa.</p>
           </div>
+          <ul class="vg-points"><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><h3>Decades in Tanzania</h3><p>Our experience in Tanzania goes back to UN development projects, so we know how things work on the ground.</p></div></li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg></i><div><h3>End-to-end support</h3><p>One team for visas, travel, meetings and investment, from the first call to arrival and beyond.</p></div></li></ul>
+          <div class="vg-about-foot">
+            <a class="btn-sq btn-solid" href="about.html">Know more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="vg-led" href="about.html#leadership"><img src="assets/img/rafiqul-islam-dar-face.jpg" alt="" width="240" height="240" loading="lazy"><span><small>Led by</small><b>Dr. Eng. Rafiqul Islam</b></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-          <!-- quick visa enquiry: opens the contact page with these details filled in (DUMMY promise: call back time) -->
-          <form class="visa-check" id="visa-check" action="contact.html" method="get">
-            <p class="vc-title">Free visa assessment</p>
+    <!-- ================= Free visa assessment (DUMMY promise: call back time) ================= -->
+    <section class="vg-assess" id="assessment">
+      <div class="wrap">
+        <div class="vg-assess-box reveal">
+          <div class="vg-assess-img"><img src="assets/img/tours/zanzibar.jpg" alt="Nungwi beach, Zanzibar" width="800" height="600" loading="lazy"></div>
+          <form class="visa-check vg-assess-form" id="visa-check" action="contact.html" method="get">
+            <h2 class="vc-title">Free visa assessment</h2>
             <p class="vc-sub">Tell us where you are going. We will call you back within one working day.</p>
+            <div class="vg-assess-fields">
             <label class="vc-field"><span>Destination</span>
               <select name="dest">
                 <option value="Tanzania">Tanzania</option>
@@ -132,46 +167,21 @@
             </label>
             <label class="vc-field"><span>Your phone</span><input name="phone" type="tel" autocomplete="tel" placeholder="01XXX-XXXXXX" required></label>
             <button class="pill pill-brand vc-btn" type="submit">Get free assessment <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
             <p class="vc-call">Or call <a href="tel:+8801713202221">01713-202221</a></p>
           </form>
         </div>
-    </section>
-
-    </div><!-- /.top-stage -->
-
-    <!-- ================= Experience strip ================= -->
-    <section class="trust" aria-label="Experience">
-      <div class="wrap">
-        <p>Experience with</p>
-        <ul>
-          <li>United Nations</li>
-          <li>ILO</li>
-          <li>UNDP</li>
-          <li>BRAC</li>
-          <li>TK Group</li>
-          <li>Govt. of Tanzania</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ================= Key figures (DUMMY numbers and licence no.) ================= -->
-    <section class="stats" aria-label="Key figures">
-      <div class="wrap">
-        <ul>
-          <li><b>25+</b><span>Years of experience in Tanzania</span></li>
-          <li><b>1,000+</b><span>Visa applications supported</span></li>
-          <li><b>10+</b><span>African countries covered</span></li>
-          <li><b>24 h</b><span>Typical response time</span></li>
-        </ul>
-        <p class="stats-licence">Trade licence no. TRAD/DNCC/000000/2026</p>
       </div>
     </section>
 
     <!-- ================= Visa types (DUMMY processing times; requirements are indicative) ================= -->
-    <section class="section visa-sec" id="visas">
+    <section class="section vg-dark visa-sec" id="visas">
       <div class="wrap">
-        <div class="sec-title reveal">
-          <h2 data-i18n="visa-title">Visa <span>types</span></h2>
+        <div class="vg-head-row reveal">
+          <div>
+            <p class="eyebrow eyebrow-light">Visa support</p>
+            <h2 class="vg-h2" data-i18n="visa-title">Visa <span>types</span></h2>
+          </div>
           <p>Choose your visa to see what you will need. We check every document before you apply.</p>
         </div>
         <div class="visa-tabs reveal" data-tabs>
@@ -214,57 +224,17 @@
       </div>
     </section>
 
-    <!-- ================= Services ================= -->
-    <section class="section" id="services">
-      <div class="wrap">
-        <div class="sec-title reveal">
-          <h2 data-i18n="services-title">Our <span>Services</span></h2>
-          <p>Practical help for travellers, students, entrepreneurs and institutions going to Tanzania and the rest of Africa</p>
-        </div>
-
-        <div class="card-grid g4 svc-cards reveal">
-          <article class="card svc-card">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 16h6"/></svg></span>
-            <h3>Tanzania Visa Support</h3>
-            <p>Help with choosing the right visa, preparing documents and applying for travel, business or work.</p>
-            <ul class="ticks"><li>Choosing the right visa type</li><li>Document checklist and review</li><li>Application support and follow-up</li></ul>
-            <a class="card-link" href="contact.html">Enquire now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </article>
-          <article class="card svc-card">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9c-3-3-4-6-4-9s1-6 4-9z"/></svg></span>
-            <h3>Africa's Other Country Visa Support</h3>
-            <p>Visa guidance and application help for other countries in Africa.</p>
-            <ul class="ticks"><li>Country-by-country requirements</li><li>Document preparation</li><li>Help with applications and appointments</li></ul>
-            <a class="card-link" href="contact.html">Enquire now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </article>
-          <article class="card svc-card">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 20l7-11 4 6 3-4 6 9z"/><circle cx="17" cy="6" r="2"/></svg></span>
-            <h3>Africa Tourism Package</h3>
-            <p>Tour packages for Tanzania and other African countries, planned around your dates and budget.</p>
-            <ul class="ticks"><li>Safari, beach and mountain trips</li><li>Hotels, transfers and local guides</li><li>Family, group and corporate tours</li></ul>
-            <a class="card-link" href="contact.html">Enquire now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </article>
-          <article class="card svc-card">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20h16M7 20v-7M12 20V8M17 20v-5"/><path d="M5 9l5-4 4 3 5-4"/></svg></span>
-            <h3>Africa Investment &amp; Business Support</h3>
-            <p>Introductions, market information and practical help for businesses moving into Africa.</p>
-            <ul class="ticks"><li>Market and sector information</li><li>Partner and supplier introductions</li><li>Business visits and meetings</li></ul>
-            <a class="card-link" href="contact.html">Enquire now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </article>
-        </div>
-
-        <p class="more-link reveal"><a class="card-link" href="services.html">See all services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
-      </div>
-    </section>
-
     <!-- ================= How it works ================= -->
-    <section class="section steps-sec">
+    <section class="section vg-steps-sec">
       <div class="wrap">
-        <div class="sec-title reveal">
-          <h2 data-i18n="steps-title">How it <span>works</span></h2>
+        <div class="vg-head-row reveal">
+          <div>
+            <p class="eyebrow">Our process</p>
+            <h2 class="vg-h2" data-i18n="steps-title">How it <span>works</span></h2>
+          </div>
           <p>A clear process from your first call to your arrival in Africa</p>
         </div>
-        <ol class="steps reveal">
+        <ol class="vg-steps reveal">
           <li><b>01</b><h3>Consultation</h3><p>Tell us your plans by phone, WhatsApp or at our Dhaka office.</p></li>
           <li><b>02</b><h3>Plan &amp; documents</h3><p>We recommend the right route and give you a clear checklist and timeline.</p></li>
           <li><b>03</b><h3>Applications &amp; arrangements</h3><p>We help with applications, bookings, meetings and local contacts.</p></li>
@@ -273,99 +243,47 @@
       </div>
     </section>
 
-    <!-- ================= Why work with us ================= -->
-    <section class="section choose-sec">
+    <!-- ================= Destinations / tour packages ================= -->
+    <section class="section vg-dest-sec" id="packages">
       <div class="wrap">
-        <div class="sec-title reveal">
-          <h2 data-i18n="choose-title">Why work <span>with us</span></h2>
-          <p>Local knowledge in Africa, a team you can meet in Dhaka</p>
-        </div>
-        <div class="choose-grid">
-          <ul class="choose-list reveal">
-            <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><h3>Decades in Tanzania</h3><p>Our experience in Tanzania goes back to UN development projects, so we know how things work on the ground.</p></li>
-            <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 11l7.4-3.8M8.3 13l7.4 3.8"/></svg></i><h3>A trusted network</h3><p>Contacts built over many years with businesses, organisations and officials in Tanzania.</p></li>
-            <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg></i><h3>End-to-end support</h3><p>One team for visas, travel, meetings and investment, from the first call to arrival and beyond.</p></li>
-            <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></i><h3>Based in Dhaka</h3><p>Talk to us in Bangla, at our Siddheswari office, by phone or on WhatsApp.</p></li>
-          </ul>
-          <aside class="leader-card reveal">
-            <img src="assets/img/rafiqul-islam-dar-face.jpg" alt="Dr. Eng. Rafiqul Islam" width="240" height="240" loading="lazy">
-            <div>
-              <span class="leader-kicker">Led by</span>
-              <h3>Dr. Eng. Rafiqul Islam</h3>
-              <p>Honorary Ambassador (former), United Republic of Tanzania</p>
-              <p class="leader-note">Engineer and project manager with the UN ILO/UNDP programme in Tanzania.</p>
-              <a class="card-link" href="about.html#leadership">Read profile <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= Client reviews (DUMMY: replace with real feedback) ================= -->
-    <section class="section reviews-sec">
-      <div class="wrap">
-        <div class="sec-title reveal">
-          <h2 data-i18n="reviews-title">What our <span>clients say</span></h2>
-          <p>Feedback from people and businesses we have helped</p>
-        </div>
-        <div class="reviews reveal">
-          <figure class="review">
-            <span class="review-tag">Sample</span>
-            <blockquote>They explained exactly which documents I needed and checked everything before I applied. My business visa came through without problems.</blockquote>
-            <figcaption><b>Client name</b><span>Business owner, Dhaka</span></figcaption>
-          </figure>
-          <figure class="review">
-            <span class="review-tag">Sample</span>
-            <blockquote>Our family safari was planned around our dates and budget. Hotels, transfers and guides were all arranged for us.</blockquote>
-            <figcaption><b>Client name</b><span>Traveller, Chattogram</span></figcaption>
-          </figure>
-          <figure class="review">
-            <span class="review-tag">Sample</span>
-            <blockquote>They introduced us to suppliers in Dar es Salaam and set up meetings for our first visit. Very practical support.</blockquote>
-            <figcaption><b>Client name</b><span>Exporter, Dhaka</span></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= Tour packages ================= -->
-    <section class="section pkg-sec" id="packages">
-      <div class="wrap">
-        <div class="sec-title reveal">
-          <h2 data-i18n="pkg-title">Tour <span>packages</span></h2>
+        <div class="vg-head-row reveal">
+          <div>
+            <p class="eyebrow">Destinations</p>
+            <h2 class="vg-h2" data-i18n="pkg-title">Tour <span>packages</span></h2>
+          </div>
           <p>Trips planned around your dates and budget, for families, groups and companies</p>
         </div>
-        <div class="pkg-grid reveal">
-          <article class="pkg">
-            <figure><img src="assets/img/tours/serengeti.jpg" alt="Giraffe in the Serengeti National Park" width="800" height="600" loading="lazy"><span class="pkg-tag">Safari</span></figure>
-            <div class="pkg-body">
+        <div class="vg-dest-grid reveal">
+          <article class="vg-dest">
+            <figure><img src="assets/img/tours/serengeti.jpg" alt="Giraffe in the Serengeti National Park" width="800" height="600" loading="lazy"><span class="vg-dest-tag">Safari</span></figure>
+            <div class="vg-dest-body">
               <h3>Serengeti &amp; Ngorongoro safari</h3>
               <p>Game drives in Tanzania's most famous national parks.</p>
-              <a class="card-link" href="contact.html?topic=quote" data-topic="quote">Ask for a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="vg-more" href="contact.html?topic=quote" data-topic="quote">Ask for a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             </div>
           </article>
-          <article class="pkg">
-            <figure><img src="assets/img/tours/zanzibar.jpg" alt="Nungwi beach, Zanzibar" width="800" height="600" loading="lazy"><span class="pkg-tag">Beach</span></figure>
-            <div class="pkg-body">
+          <article class="vg-dest">
+            <figure><img src="assets/img/tours/zanzibar.jpg" alt="Nungwi beach, Zanzibar" width="800" height="600" loading="lazy"><span class="vg-dest-tag">Beach</span></figure>
+            <div class="vg-dest-body">
               <h3>Zanzibar beach holiday</h3>
               <p>White-sand beaches, Stone Town and spice tours.</p>
-              <a class="card-link" href="contact.html?topic=quote" data-topic="quote">Ask for a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="vg-more" href="contact.html?topic=quote" data-topic="quote">Ask for a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             </div>
           </article>
-          <article class="pkg">
-            <figure><img src="assets/img/tours/kilimanjaro.jpg" alt="Mount Kilimanjaro" width="800" height="600" loading="lazy"><span class="pkg-tag">Adventure</span></figure>
-            <div class="pkg-body">
+          <article class="vg-dest">
+            <figure><img src="assets/img/tours/kilimanjaro.jpg" alt="Mount Kilimanjaro" width="800" height="600" loading="lazy"><span class="vg-dest-tag">Adventure</span></figure>
+            <div class="vg-dest-body">
               <h3>Kilimanjaro trek</h3>
               <p>Guided climbs of Africa's highest mountain.</p>
-              <a class="card-link" href="contact.html?topic=quote" data-topic="quote">Ask for a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="vg-more" href="contact.html?topic=quote" data-topic="quote">Ask for a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             </div>
           </article>
-          <article class="pkg">
-            <figure><img src="assets/img/tours/dar-es-salaam.jpg" alt="Sea bridge leading to the Dar es Salaam skyline at dusk" width="800" height="600" loading="lazy"><span class="pkg-tag">Business</span></figure>
-            <div class="pkg-body">
+          <article class="vg-dest">
+            <figure><img src="assets/img/tours/dar-es-salaam.jpg" alt="Sea bridge leading to the Dar es Salaam skyline at dusk" width="800" height="600" loading="lazy"><span class="vg-dest-tag">Business</span></figure>
+            <div class="vg-dest-body">
               <h3>Dar es Salaam business trip</h3>
               <p>Meetings, site visits and your city stay, arranged for you.</p>
-              <a class="card-link" href="contact.html?topic=quote" data-topic="quote">Ask for a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="vg-more" href="contact.html?topic=quote" data-topic="quote">Ask for a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             </div>
           </article>
         </div>
@@ -373,183 +291,93 @@
       </div>
     </section>
 
-    <!-- ================= Invest in Tanzania ================= -->
-    <section class="section invest-sec" id="invest">
-      <div class="wrap">
-        <div class="sec-title reveal">
-          <h2 data-i18n="invest-title">Invest in <span>Tanzania</span></h2>
-          <p>One of East Africa's largest economies, with a long coastline and a major port serving its landlocked neighbours</p>
+    <!-- ================= Testimonial + key figures (DUMMY review, numbers and licence no.) ================= -->
+    <section class="section vg-testi">
+      <div class="wrap vg-testi-grid">
+        <figure class="vg-testi-photo reveal"><img src="assets/img/city/pexels-amani-allan.jpg" alt="High-rise towers in central Dar es Salaam" width="1085" height="1600" loading="lazy"></figure>
+        <div class="vg-testi-body reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2 class="vg-h2" data-i18n="reviews-title">What our <span>clients say</span></h2>
+          <figure class="vg-quote"><span class="review-tag">Sample</span>
+            <blockquote>They explained exactly which documents I needed and checked everything before I applied. My business visa came through without problems.</blockquote>
+            <figcaption><b>Client name</b><span>Business owner, Dhaka</span></figcaption></figure>
+          <ul class="vg-stats"><li><b>25+</b><span>Years of experience in Tanzania</span></li>
+          <li><b>1,000+</b><span>Visa applications supported</span></li>
+          <li><b>10+</b><span>African countries covered</span></li>
+          <li><b>24 h</b><span>Typical response time</span></li></ul>
+          <p class="stats-licence">Trade licence no. TRAD/DNCC/000000/2026</p>
         </div>
-        <div class="invest-grid">
-          <ul class="sectors reveal">
-            <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21V10"/><path d="M12 10c0-4 3-6 7-6 0 4-3 6-7 6zM12 13c0-3-2.5-5-6-5 0 3 2.5 5 6 5z"/></svg></i><div><h3>Agriculture &amp; agro-processing</h3><p>Cashews, coffee, tea, spices and fertile land for farming and food processing.</p></div></li>
-            <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 20l7-11 4 6 3-4 6 9z"/><circle cx="17" cy="6" r="2"/></svg></i><div><h3>Tourism &amp; hospitality</h3><p>The Serengeti, Kilimanjaro and Zanzibar draw visitors from around the world.</p></div></li>
-            <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M9 3l3 18M15 3l-3 18"/></svg></i><div><h3>Mining &amp; minerals</h3><p>Gold, gemstones including tanzanite, and other minerals.</p></div></li>
-            <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6l6 4v11z"/><path d="M7 17h2M12 17h2M17 17h2"/></svg></i><div><h3>Manufacturing</h3><p>Textiles, food, building materials and consumer goods for a growing regional market.</p></div></li>
-            <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></i><div><h3>Energy</h3><p>Natural gas, hydropower and solar projects.</p></div></li>
-            <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-5h6v5"/></svg></i><div><h3>Construction &amp; infrastructure</h3><p>Roads, railways, ports and housing are expanding fast.</p></div></li>
-          </ul>
-          <aside class="invest-help reveal">
-            <span class="tag tag-light">For investors</span>
-            <h3>How we help investors</h3>
-            <ul class="ticks ticks-light">
+      </div>
+    </section>
+
+    <!-- ================= Invest in Tanzania (photo band) ================= -->
+    <section class="vg-band" id="invest">
+      <div class="wrap vg-band-grid">
+        <div class="reveal">
+          <p class="eyebrow eyebrow-light">For investors</p>
+          <h2 class="vg-h2" data-i18n="invest-title">Invest in <span>Tanzania</span></h2>
+          <p>One of East Africa's largest economies, with a long coastline and a major port serving its landlocked neighbours</p>
+          <a class="btn-sq btn-solid" href="contact.html">Discuss an investment <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="vg-band-list reveal">
+          <h3>How we help investors</h3>
+          <ul class="ticks ticks-light">
               <li>Sector and market briefings</li>
               <li>Introductions to local partners, suppliers and agents</li>
               <li>Guidance on company registration and investment procedures</li>
               <li>Business visits, site visits and meetings in Tanzania</li>
               <li>Support for Bangladeshi exporters entering African markets</li>
             </ul>
-            <a class="pill pill-white pill-arrow" href="contact.html">Discuss an investment <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-          </aside>
         </div>
       </div>
     </section>
 
-    <!-- ================= Why Africa slider ================= -->
-    <section class="section why-sec">
+    <!-- ================= Videos ================= -->
+    <section class="section vg-news-sec" id="videos">
       <div class="wrap">
-        <div class="sec-title reveal">
-          <h2 data-i18n="why-title">Why <span>Africa?</span></h2>
-          <p>Discover the vibrant cities of Africa, where new ports, roads and business districts are opening doors for Bangladesh</p>
-        </div>
-
-        <div class="slider reveal" data-slider aria-roledescription="carousel" aria-label="African cities">
-          <div class="slides">
-            <figure class="slide is-active"><img src="assets/img/city/pexels-droneafrica-15434536.jpg" alt="Aerial view of the Dar es Salaam coastline" width="1600" height="1068"><figcaption class="slide-cap"><small><span>Dar es Salaam</span> · <span>Tanzania</span></small><span>Aerial view of the Dar es Salaam coastline</span></figcaption></figure>
-            <figure class="slide"><img src="assets/img/city/pexels-droneafrica-18218728.jpg" alt="Sea bridge leading to the Dar es Salaam skyline at dusk" width="1600" height="1172" loading="lazy"><figcaption class="slide-cap"><small><span>Dar es Salaam</span> · <span>Tanzania</span></small><span>Sea bridge leading to the Dar es Salaam skyline at dusk</span></figcaption></figure>
-            <figure class="slide"><img src="assets/img/city/pexels-droneafrica-15434535.jpg" alt="Aerial view of the Dar es Salaam harbour front" width="1600" height="1200" loading="lazy"><figcaption class="slide-cap"><small><span>Dar es Salaam</span> · <span>Tanzania</span></small><span>Aerial view of the Dar es Salaam harbour front</span></figcaption></figure>
-            <figure class="slide"><img src="assets/img/city/pexels-droneafrica-30380875.jpg" alt="Aerial view of a wide city avenue" width="1600" height="899" loading="lazy"><figcaption class="slide-cap"><small><span>Africa</span></small><span>Aerial view of a wide city avenue</span></figcaption></figure>
-            <figure class="slide"><img src="assets/img/city/pexels-droneafrica-18806089.jpg" alt="A highway and a modern glass tower in an African city" width="1600" height="915" loading="lazy"><figcaption class="slide-cap"><small><span>Africa</span></small><span>A highway and a modern glass tower in an African city</span></figcaption></figure>
-            <figure class="slide"><img src="assets/img/city/pexels-keeganjchecks-2802903.jpg" alt="Office towers lit up at night" width="1600" height="1068" loading="lazy"><figcaption class="slide-cap"><small><span>Africa</span></small><span>Office towers lit up at night</span></figcaption></figure>
-            <figure class="slide"><img src="assets/img/city/pexels-amani-allan.jpg" alt="High-rise towers in central Dar es Salaam" width="1085" height="1600" loading="lazy"><figcaption class="slide-cap"><small><span>Dar es Salaam</span> · <span>Tanzania</span></small><span>High-rise towers in central Dar es Salaam</span></figcaption></figure>
-          <div class="slider-progress" aria-hidden="true"><span></span></div>
-          <div class="slider-ui">
-            <span class="slider-count" aria-live="polite">01 / 07</span>
-            <button class="round-btn prev" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button>
-            <button class="round-btn next" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button>
+        <div class="vg-head-row reveal">
+          <div>
+            <p class="eyebrow">Videos</p>
+            <h2 class="vg-h2" data-i18n="stories-title">Stories from <span>Africa</span></h2>
           </div>
-          </div>
-          <div class="slider-dots slider-thumbs" role="tablist" aria-label="Choose slide"></div>
+          <a class="btn-sq btn-line-dark" href="https://web.facebook.com/profile.php?id=61596997886287" target="_blank" rel="noopener">Follow us on Facebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
-
-        <ul class="why-reasons reveal">
-          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9c-3-3-4-6-4-9s1-6 4-9z"/></svg></i><h3>54 countries</h3><p>One continent of fast-growing markets for trade, travel and work.</p></li>
-          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.8 6 5.5"/></svg></i><h3>1.4 billion people</h3><p>A young population and a growing middle class looking for goods and services.</p></li>
-          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20h16M7 20v-7M12 20V8M17 20v-5"/><path d="M5 9l5-4 4 3 5-4"/></svg></i><h3>One single market</h3><p>The African Continental Free Trade Area links the continent into one trading bloc.</p></li>
-          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M8 11h8M5 14c0 4 3 7 7 7s7-3 7-7"/></svg></i><h3>Gateway port</h3><p>Dar es Salaam serves Tanzania and its landlocked neighbours in East and Central Africa.</p></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ================= FAQ ================= -->
-    <section class="section faq-sec" id="faq">
-      <div class="wrap">
-        <div class="sec-title reveal">
-          <h2 data-i18n="faq-title">Frequently asked <span>questions</span></h2>
-        </div>
-        <div class="faq reveal">
-          <details class="faq-item" open><summary>Do you issue visas?<i aria-hidden="true"></i></summary><p>No. Visas are issued only by the government of each country. We help you choose the right visa, prepare your documents and apply correctly, so your application is complete and clear.</p></details>
-          <details class="faq-item"><summary>How long does a Tanzania visa take?<i aria-hidden="true"></i></summary><p>It depends on the visa type and the immigration office. We give you a realistic timeline at your consultation, so apply well before your travel date.</p></details>
-          <details class="faq-item"><summary>Can you help with countries other than Tanzania?<i aria-hidden="true"></i></summary><p>Yes. We help with visas, travel and business contacts for other African countries too. Ask us about your destination.</p></details>
-          <details class="faq-item"><summary>Can you arrange business meetings in Tanzania?<i aria-hidden="true"></i></summary><p>Yes. We plan business visits, introduce you to local partners and suppliers, and set up meetings and site visits.</p></details>
-          <details class="faq-item"><summary>Is the Consulate of Tanzania in Dhaka open?<i aria-hidden="true"></i></summary><p>The consulate is currently closed. You can still contact our Dhaka office for visa guidance, travel and business support.</p></details>
-          <details class="faq-item"><summary>How do I get started?<i aria-hidden="true"></i></summary><p>Call 01713-202221, message us on WhatsApp or send an enquiry through the contact form. Tell us where you want to go and what you need.</p></details>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= Videos (news-card style) ================= -->
-    <section class="section videos-sec" id="videos">
-      <div class="wrap">
-        <div class="sec-title reveal">
-          <h2 data-i18n="stories-title">Stories from <span>Africa</span></h2>
-          <p>Videos about life, business and travel across the continent</p>
-        </div>
-
-        <div class="news-grid reveal">
-          <article class="news">
-            <div class="thumb" style="background-image:url(https://i.ytimg.com/vi/HH-2LYpaZwU/hqdefault.jpg)"></div>
-            <h3 lang="bn">আফ্রিকায় বাংলাদেশি উদ্যোক্তার গল্প</h3>
-            <p>A Bangladeshi entrepreneur's journey to success in Malawi.</p>
-            <button class="pill pill-outline" data-modal="v-malawi">Watch video</button>
+        <div class="vg-news reveal">
+          <article class="vg-post">
+            <button class="vg-thumb" type="button" data-modal="v-malawi" aria-label="Watch video"><img src="https://i.ytimg.com/vi/HH-2LYpaZwU/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="vg-play" aria-hidden="true"></span></button>
+            <div class="vg-post-body">
+              <h3 lang="bn">আফ্রিকায় বাংলাদেশি উদ্যোক্তার গল্প</h3>
+              <p>A Bangladeshi entrepreneur's journey to success in Malawi.</p>
+              <button class="vg-more" type="button" data-modal="v-malawi">Watch video <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
           </article>
-          <article class="news news-featured">
-            <div class="thumb" style="background-image:url(https://i.ytimg.com/vi/Opt0om_9v50/hqdefault.jpg)"></div>
-            <h3 lang="bn">কিগালি, রুয়ান্ডা — আফ্রিকার হৃদয়ে এক অনন্য নগর</h3>
-            <p lang="bn">পাহাড়ঘেরা প্রাকৃতিক সৌন্দর্য, পরিকল্পিত নগরায়ণ ও আধুনিক অবকাঠামোর সমন্বয়ে কিগালি আফ্রিকার অন্যতম বিকাশমান নগরী।</p>
-            <button class="pill pill-white" data-modal="v-kigali">Watch &amp; read</button>
+          <article class="vg-post">
+            <button class="vg-thumb" type="button" data-modal="v-kigali" aria-label="Watch video"><img src="https://i.ytimg.com/vi/Opt0om_9v50/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="vg-play" aria-hidden="true"></span></button>
+            <div class="vg-post-body">
+              <h3 lang="bn">কিগালি, রুয়ান্ডা — আফ্রিকার হৃদয়ে এক অনন্য নগর</h3>
+              <p lang="bn">পাহাড়ঘেরা প্রাকৃতিক সৌন্দর্য, পরিকল্পিত নগরায়ণ ও আধুনিক অবকাঠামোর সমন্বয়ে কিগালি আফ্রিকার অন্যতম বিকাশমান নগরী।</p>
+              <button class="vg-more" type="button" data-modal="v-kigali">Watch &amp; read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
           </article>
-          <article class="news">
-            <div class="thumb" style="background-image:url(https://i.ytimg.com/vi/3h3GeXA6i8U/hqdefault.jpg)"></div>
-            <h3 lang="bn">কিলিমানজারো জয় — বাংলায়</h3>
-            <p>Climbing Mount Kilimanjaro, Africa's highest peak, in Tanzania.</p>
-            <button class="pill pill-outline" data-modal="v-kili">Watch video</button>
+          <article class="vg-post">
+            <button class="vg-thumb" type="button" data-modal="v-kili" aria-label="Watch video"><img src="https://i.ytimg.com/vi/3h3GeXA6i8U/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="vg-play" aria-hidden="true"></span></button>
+            <div class="vg-post-body">
+              <h3 lang="bn">কিলিমানজারো জয় — বাংলায়</h3>
+              <p>Climbing Mount Kilimanjaro, Africa's highest peak, in Tanzania.</p>
+              <button class="vg-more" type="button" data-modal="v-kili">Watch video <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
           </article>
         </div>
-
-        <div class="videos-follow reveal">
-          <p>More videos and updates every week on our Facebook page.</p>
-          <a class="pill pill-white pill-arrow" href="https://web.facebook.com/profile.php?id=61596997886287" target="_blank" rel="noopener">Follow us on Facebook <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-        </div>
-
       </div>
     </section>
 
-    <!-- ================= Contact ================= -->
-    <section class="section contact-sec" id="contact">
-      <div class="wrap">
-        <div class="contact-card reveal">
-          <div class="contact-info">
-            <span class="tag tag-light">Get in touch</span>
-            <h2 data-i18n="contact-title">Talk to us about <span>your plans</span></h2>
-            <p>Call, email or visit the Dhaka office. Tell us where you want to go and what you need.</p>
-            <ul>
-              <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><span>56 Siddheswari Road, Dhaka, Bangladesh</span></li>
-              <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><a href="tel:+8801713202221">01713-202221</a></li>
-              <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><a href="mailto:raf55555@gmail.com">raf55555@gmail.com</a></li>
-              <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span>Sat–Thu, 10:00 am – 6:00 pm</span></li>
-            </ul>
-            <div class="c-social">
-              <span>Follow us</span>
-              <div class="socials" aria-label="Social media">
-                <a class="s-fb" href="https://web.facebook.com/profile.php?id=61596997886287" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg></a>
-                <a class="s-wa" href="https://wa.me/8801713202221" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2zm0 17.9a8.1 8.1 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8.1 8.1 0 1 1 12 20.1zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg></a>
-                <a class="s-mail" href="mailto:raf55555@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
-                <a class="s-tel" href="tel:+8801713202221" aria-label="Phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
-              </div>
-            </div>
-            <iframe class="map" title="Map: 56 Siddheswari Road, Dhaka" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-              src="https://maps.google.com/maps?q=56%20Siddheswari%20Road%2C%20Dhaka%2C%20Bangladesh&amp;z=16&amp;output=embed"></iframe>
-          </div>
-
-          <form class="form" id="enquiry" novalidate>
-            <h3>Send an enquiry</h3>
-            <p>Fill in the form and it will open as an email to us, ready to send.</p>
-            <div class="field-row">
-              <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
-              <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
-            </div>
-            <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-            <div class="field">
-              <label for="f-topic">What do you need help with?</label>
-              <select id="f-topic" name="topic">
-                <option value="Tanzania visa">Tanzania visa</option>
-                <option value="Visa for another African country">Visa for another African country</option>
-                <option value="Africa tour package">Africa tour package</option>
-                <option value="Investment &amp; business support">Investment &amp; business support</option>
-                <option value="Consultancy for an organisation">Consultancy for an organisation</option>
-                <option value="Education &amp; study abroad">Education &amp; study abroad</option>
-                <option value="Quote request">Request a quote</option>
-                <option value="Something else">Something else</option>
-              </select>
-            </div>
-            <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" placeholder="Where would you like to go, when, and how can we help?" required></textarea></div>
-            <button class="pill pill-brand pill-arrow" type="submit">
-              Send enquiry
-              <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-            </button>
-            <p class="form-note" aria-live="polite"></p>
-          </form>
+    <!-- ================= Call to action ================= -->
+    <section class="vg-cta">
+      <div class="wrap vg-cta-in">
+        <h2>Ready to plan your trip to Africa?</h2>
+        <div class="vg-cta-act">
+          <a class="vg-cta-phone" href="tel:+8801713202221"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>01713-202221</a>
+          <a class="btn-sq btn-white" href="contact.html">Book a consultation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
     </section>
@@ -700,7 +528,7 @@
     <div class="lb-count"></div>
   </div>
 
-  <script src="assets/js/i18n.js?v=20261226k" defer></script>
-  <script src="assets/js/main.js?v=20261226k" defer></script>
+  <script src="assets/js/i18n.js?v=20261227a" defer></script>
+  <script src="assets/js/main.js?v=20261227a" defer></script>
 </body>
 </html>

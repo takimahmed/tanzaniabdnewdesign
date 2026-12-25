@@ -12,6 +12,14 @@
 
   /* ---------- English → Bangla ---------- */
   var BN = {
+    "Have a question?": "কোনো প্রশ্ন আছে?",
+    "Need help with your visa?": "ভিসা নিয়ে সাহায্য দরকার?",
+    "Business meeting in Tanzania": "তানজানিয়ায় ব্যবসায়িক বৈঠক",
+    "Meeting with business partners": "ব্যবসায়িক অংশীদারদের সঙ্গে বৈঠক",
+    "Visa support": "ভিসা সহায়তা",
+    "Our process": "আমাদের প্রক্রিয়া",
+    "Testimonials": "গ্রাহকদের মতামত",
+    "Ready to plan your trip to Africa?": "আফ্রিকা ভ্রমণের পরিকল্পনা করতে প্রস্তুত?",
     // ---- visa consultancy ----
     "Visa & travel consultancy": "ভিসা ও ভ্রমণ পরামর্শ প্রতিষ্ঠান",
     "· Dhaka": "· ঢাকা",
@@ -465,6 +473,7 @@
 
   /* ---------- Headings with coloured words (data-i18n="key") ---------- */
   var HTML = {
+    "vg-about-title": "নির্ভরযোগ্য <span>ভিসা ও ভ্রমণ সহায়তা</span>",
     "visa-title": "ভিসার <span>ধরন</span>",
     "reviews-title": "ক্লায়েন্টরা <span>যা বলেন</span>",
     // ---- business section titles ----
@@ -490,6 +499,14 @@
      through their English translation in EN above, so they need no entry
      of their own here. */
   var ZH = {
+    "Have a question?": "有疑问吗？",
+    "Need help with your visa?": "签证需要帮助吗？",
+    "Business meeting in Tanzania": "在坦桑尼亚的商务会议",
+    "Meeting with business partners": "与商业伙伴会谈",
+    "Visa support": "签证支持",
+    "Our process": "服务流程",
+    "Testimonials": "客户评价",
+    "Ready to plan your trip to Africa?": "准备好规划您的非洲之行了吗？",
     // ---- visa consultancy ----
     "Visa & travel consultancy": "签证与旅行咨询",
     "· Dhaka": "· 达卡",
@@ -937,6 +954,7 @@
   };
 
   var HTML_ZH = {
+    "vg-about-title": "值得信赖的<span>签证与旅行服务</span>",
     "visa-title": "签证<span>类型</span>",
     "reviews-title": "客户<span>评价</span>",
     // ---- business section titles ----

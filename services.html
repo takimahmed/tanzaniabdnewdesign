@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500&family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261226k">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261227a">
   <script>document.documentElement.classList.replace('no-js', 'js');try{var l=localStorage.getItem('site-lang-pick')||'bn';if(l==='bn'||l==='zh')document.documentElement.lang=l}catch(e){}</script>
 </head>
 <body>
@@ -23,6 +23,17 @@
 
   <!-- ================= Floating header ================= -->
   <header class="site-header" id="top">
+    <!-- DUMMY office hours -->
+    <div class="topbar">
+      <div class="topbar-in">
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>56 Siddheswari Road, Dhaka</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:raf55555@gmail.com">raf55555@gmail.com</a></li>
+          <li class="tb-hours"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Sat–Thu, 10:00 am – 6:00 pm</span></li>
+        </ul>
+        <a class="topbar-link" href="contact.html?topic=quote" data-topic="quote">Get a quote</a>
+      </div>
+    </div>
     <div class="header-bar">
       <a class="brand" href="index.html" aria-label="Tanzania: The Gateway to Africa — home">
         <img src="assets/img/logo.svg" alt="" width="44" height="44">
@@ -43,11 +54,10 @@
       </nav>
 
       <div class="header-actions">
-        <a class="header-phone" href="tel:+8801713202221">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
-          01713-202221
+        <a class="head-call" href="tel:+8801713202221" aria-label="Call 01713-202221">
+          <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i>
+          <span><small>Have a question?</small><b>01713-202221</b></span>
         </a>
-        <a class="pill pill-brand" href="contact.html?topic=quote" data-topic="quote">Get a quote</a>
         <div class="lang-switch" data-lang-switch data-i18n-skip>
           <button class="lang-toggle" type="button" lang="en" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Language: English">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9s1.2-6.4 3.8-9z"/></svg>
@@ -68,17 +78,6 @@
   <main id="main">
 
     <div class="top-stage">
-    <!-- ================= Services strip (directly under the navigation) ================= -->
-    <section class="svc-strip" aria-label="Our Services">
-      <div class="wrap">
-        <ul>
-        <li><a href="services.html"><span>Tanzania Visa support</span></a></li>
-        <li><a href="services.html"><span>Africa’s other country Visa Support</span></a></li>
-        <li><a href="services.html"><span>Africa Tourism Package</span></a></li>
-        <li><a href="services.html"><span>Africa Investment &amp; Business Support</span></a></li>
-        </ul>
-      </div>
-    </section>
 
 
     <!-- ================= Page title ================= -->
@@ -235,6 +234,16 @@
       </div>
     </section>
 
+    <!-- ================= Call to action ================= -->
+    <section class="vg-cta">
+      <div class="wrap vg-cta-in">
+        <h2>Ready to plan your trip to Africa?</h2>
+        <div class="vg-cta-act">
+          <a class="vg-cta-phone" href="tel:+8801713202221"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>01713-202221</a>
+          <a class="btn-sq btn-white" href="contact.html">Book a consultation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- ================= Footer ================= -->
@@ -378,7 +387,7 @@
     <div class="lb-count"></div>
   </div>
 
-  <script src="assets/js/i18n.js?v=20261226k" defer></script>
-  <script src="assets/js/main.js?v=20261226k" defer></script>
+  <script src="assets/js/i18n.js?v=20261227a" defer></script>
+  <script src="assets/js/main.js?v=20261227a" defer></script>
 </body>
 </html>

@@ -244,15 +244,15 @@ html[lang="bn"] .envoy-kicker { letter-spacing: .04em; font-size: .78rem; }
 
 /* ---------- Services strip: its own band directly under the navigation ---------- */
 
-.svc-strip { position: relative; padding: 102px 0 12px; background: linear-gradient(180deg, rgba(255,255,255,.06) 0, transparent 70px, rgba(0,0,0,.12) 100%); border-bottom: 1px solid rgba(216,180,90,.35); }
+.svc-strip { position: relative; padding: 102px 0 12px; background: linear-gradient(180deg, rgba(255,255,255,.06) 0, transparent 70px, rgba(0,0,0,.12) 100%); border-bottom: 1px solid rgba(255,255,255,.16); }
 .svc-strip::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; background: linear-gradient(90deg, #1eb53a 0 40%, #fcd116 40% 42%, #111 42% 58%, #fcd116 58% 60%, #00a3dd 60%); }
 .svc-strip ul { list-style: none; margin: 0; padding: 0; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .svc-strip li { flex: none; }
 .svc-strip li + li { position: relative; }
-.svc-strip li + li::before { content: ""; position: absolute; left: -5px; top: 20%; bottom: 20%; width: 1px; background: rgba(216,180,90,.35); }
+.svc-strip li + li::before { content: ""; position: absolute; left: -5px; top: 20%; bottom: 20%; width: 1px; background: rgba(255,255,255,.22); }
 .svc-strip a { display: flex; align-items: center; gap: 10px; padding: 6px 12px; border-radius: 999px; color: #fff; text-decoration: none; font-size: clamp(.84rem, 1.05vw, .95rem); font-weight: 500; line-height: 1.2; white-space: nowrap; transition: background .2s; }
 .svc-strip a:hover { background: rgba(255,255,255,.08); }
-.svc-strip i { flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: rgba(216,180,90,.16); border: 1px solid rgba(216,180,90,.45); color: #e8cd82; }
+.svc-strip i { flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.32); color: #fff; }
 .svc-strip svg { width: 16px; height: 16px; }
 .svc-strip .svc-dup { display: none; }
 @keyframes svc-marquee { to { transform: translateX(-50%); } }

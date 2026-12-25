@@ -123,7 +123,7 @@
   vm.addEventListener('click', function (e) { if (e.target === vm) closeVm(); });
   vm.addEventListener('close', function () { vmFrame.innerHTML = ''; });
 
-  // Invitation form -> email; links with data-pick preselect the type
+  // Contact form -> email; links with data-pick preselect the type
   var form = $('[data-invite]');
   var err = $('[data-err]', form);
   $$('[data-pick]').forEach(function (a) {
@@ -145,7 +145,7 @@
       '',
       f.msg.value.trim()
     ].join('\n');
-    window.location.href = 'mailto:raf55555@gmail.com?subject=' + encodeURIComponent('Invitation: ' + type + ' (' + name + ')') + '&body=' + encodeURIComponent(body);
+    window.location.href = 'mailto:raf55555@gmail.com?subject=' + encodeURIComponent('Enquiry: ' + type + ' (' + name + ')') + '&body=' + encodeURIComponent(body);
   });
 
   var y = $('[data-year]');

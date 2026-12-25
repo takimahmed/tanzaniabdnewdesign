@@ -88,14 +88,24 @@ html[lang="bn"] .h-sec { font-size: 1.35rem; font-weight: 500; line-height: 1.45
 .block { margin-top: 42px; }
 .sec-intro { margin: -6px 0 20px; color: var(--ink-2); }
 
-/* ---------- envoy band: his words between the two flags ---------- */
-.envoy { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 32px; margin: 0 -20px; padding: 26px 40px; background: linear-gradient(180deg, #f7fbfd, #fff); border-bottom: 1px solid var(--line); }
-.envoy-flag { width: 92px; height: 61px; object-fit: cover; }
-.e-quote { margin: 0 auto; max-width: 720px; text-align: center; }
-.e-quote blockquote { margin: 0; }
-.e-quote p { margin: 0; font-size: clamp(1.05rem, 1.7vw, 1.28rem); font-style: italic; line-height: 1.5; color: var(--navy); }
-html[lang="bn"] .e-quote p { font-style: normal; line-height: 1.7; }
-.e-quote figcaption { margin-top: 10px; font-size: .88rem; font-weight: 600; color: var(--green-2); }
+/* ---------- envoy band: "Latest" ticker between the two flags ---------- */
+.envoy { display: flex; align-items: center; gap: 16px; margin: 0 -20px; padding: 14px 20px; background: #fff; border-bottom: 1px solid var(--line); }
+.envoy-flag { width: 60px; height: 40px; object-fit: cover; flex: none; }
+.tk-label { flex: none; margin: 0; padding: 7px 14px; background: var(--navy); color: #fff; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+html[lang="bn"] .tk-label { letter-spacing: 0; font-size: .92rem; }
+.tk { flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent); mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent); }
+.tk-track { display: flex; width: max-content; animation: tk 60s linear infinite; }
+.tk:hover .tk-track, .tk:focus-within .tk-track { animation-play-state: paused; }
+.tk ul { display: flex; gap: 44px; margin: 0; padding: 0 44px 0 0; list-style: none; }
+.tk a { white-space: nowrap; color: var(--navy); font-size: .95rem; font-weight: 500; text-decoration: none; }
+.tk a::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 10px; border-radius: 50%; background: var(--green); vertical-align: middle; }
+.tk a:hover { color: var(--sky); text-decoration: underline; }
+@keyframes tk { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .tk { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+  .tk-track { animation: none; }
+  .tk ul[aria-hidden] { display: none; }
+}
 
 /* ---------- trust strip ---------- */
 .trust { display: flex; align-items: center; gap: 22px; margin: 0 -20px; padding: 12px 20px; background: var(--navy-2); color: #fff; }
@@ -352,8 +362,6 @@ html[lang="bn"] .foot-h { font-size: 1.12rem; font-weight: 500; }
   .menu.open { display: flex; }
   .menu a { line-height: 1.4; padding: 13px 4px; border-top: 1px solid rgba(255,255,255,.12); }
   .banner::after { width: 100%; opacity: .25; -webkit-mask-image: none; mask-image: none; }
-  .envoy-flag { width: 64px; height: 42px; }
-  .envoy { padding: 20px 24px; gap: 18px; }
   .began-grid { grid-template-columns: 220px 1fr; padding: 18px; }
   .item { grid-template-columns: 180px 1fr; gap: 16px; }
   .videos { grid-template-columns: 1fr 1fr; }
@@ -369,11 +377,10 @@ html[lang="bn"] .foot-h { font-size: 1.12rem; font-weight: 500; }
   .brand { gap: 10px; }
   .brand-sub { font-size: .8rem; }
   .lang { height: 28px; padding: 0 9px; font-size: .78rem; }
-  .envoy { grid-template-columns: 1fr 1fr; margin: 0 -16px; padding: 18px 16px; gap: 14px 10px; }
-  .envoy-flag { width: 52px; height: 34px; grid-row: 1; }
-  .envoy-flag:last-child { justify-self: end; }
-  .e-quote { grid-column: 1 / -1; grid-row: 2; }
-  .e-quote p { font-size: 1rem; }
+  .envoy { margin: 0 -16px; padding: 10px 12px; gap: 10px; }
+  .envoy-flag { width: 36px; height: 24px; }
+  .tk-label { padding: 5px 9px; font-size: .72rem; }
+  .tk a { font-size: .88rem; }
   .trust { margin: 0 -16px; padding: 12px 16px; flex-direction: column; align-items: flex-start; gap: 6px; }
   .trust ul { gap: 4px 22px; font-size: .9rem; }
   .slider { aspect-ratio: 4 / 3; margin: 0 -16px; }

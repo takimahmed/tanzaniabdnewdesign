@@ -1757,3 +1757,9 @@ main *:not(.vg-led img):not(.leader-card img):not(.round-btn), .modal-box, .ligh
 .videos-follow { border-top-color: var(--line); border-bottom-color: var(--line); }
 .videos-follow p { color: var(--ink-2); }
 .vg-collage .c3 { object-position: 75% center; }
+.vg-collage .c1 { object-position: 4% center; }
+@media (max-width: 600px) {
+  .vg-badge { max-width: 140px; padding: 10px 12px; bottom: 10px; }
+  .vg-badge b { font-size: 1.4rem; }
+  .vg-badge span { margin-top: 3px; font-size: .74rem; line-height: 1.3; }
+}

@@ -57,8 +57,6 @@ html[lang="bn"] .en, html[lang="en"] .bn { display: none !important; }
 html[lang="bn"] .brand-name { letter-spacing: 0; }
 .brand-sub { margin-top: 4px; font-size: clamp(.84rem, 1.4vw, 1.05rem); color: #2d5675; }
 .banner-side { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
-.banner-flags { display: flex; gap: 8px; }
-.banner-flags img { width: 54px; height: 36px; object-fit: cover; }
 .lang { height: 30px; padding: 0 12px; border: 1px solid var(--navy); background: #fff; color: var(--navy); font-size: .84rem; font-weight: 500; cursor: pointer; }
 .lang:hover { background: var(--navy); color: #fff; }
 .lang .en { font-family: var(--bnserif); }
@@ -99,11 +97,11 @@ html[lang="bn"] .h-sec { font-size: 1.35rem; font-weight: 500; line-height: 1.45
 .envoy-id p { margin: 0; }
 .envoy-kicker { font-size: .76rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--sky); }
 html[lang="bn"] .envoy-kicker { letter-spacing: .02em; font-size: .9rem; }
-.envoy-name { font-size: clamp(1.25rem, 2.4vw, 1.7rem); font-weight: 700; color: var(--navy); line-height: 1.25; }
-.envoy-role { margin: 2px 0 0; font-size: 1.02rem; font-weight: 700; color: var(--green-2); text-transform: uppercase; letter-spacing: .04em; }
-html[lang="bn"] .envoy-role { text-transform: none; letter-spacing: 0; font-size: 1.1rem; }
-.envoy-title { font-size: .92rem; color: var(--ink-2); }
-.envoy-arms { width: 72px; height: auto; flex: none; }
+.envoy-id { max-width: 560px; }
+.envoy-line { margin: 4px 0 6px !important; font-size: clamp(1.05rem, 1.8vw, 1.3rem); font-weight: 500; line-height: 1.4; color: var(--navy); }
+html[lang="bn"] .envoy-line { line-height: 1.6; }
+.envoy-more { font-size: .88rem; font-weight: 600; color: var(--green-2); text-decoration: none; }
+.envoy-more:hover { text-decoration: underline; }
 
 /* ---------- trust strip ---------- */
 .trust { display: flex; align-items: center; gap: 22px; margin: 0 -20px; padding: 12px 20px; background: var(--navy-2); color: #fff; }
@@ -360,9 +358,7 @@ html[lang="bn"] .foot-h { font-size: 1.12rem; font-weight: 500; }
   .menu.open { display: flex; }
   .menu a { line-height: 1.4; padding: 13px 4px; border-top: 1px solid rgba(255,255,255,.12); }
   .banner::after { width: 100%; opacity: .25; -webkit-mask-image: none; mask-image: none; }
-  .banner-flags { display: none; }
   .envoy-flag { width: 64px; height: 42px; }
-  .envoy-arms { display: none; }
   .began-grid { grid-template-columns: 220px 1fr; padding: 18px; }
   .item { grid-template-columns: 180px 1fr; gap: 16px; }
   .videos { grid-template-columns: 1fr 1fr; }
@@ -382,7 +378,7 @@ html[lang="bn"] .foot-h { font-size: 1.12rem; font-weight: 500; }
   .envoy-flag { width: 40px; height: 27px; }
   .envoy-center { flex-direction: column; gap: 8px; }
   .envoy-photo { width: 72px; height: 72px; }
-  .envoy-title { font-size: .84rem; }
+  .envoy-line { font-size: 1rem; }
   .trust { margin: 0 -16px; padding: 12px 16px; flex-direction: column; align-items: flex-start; gap: 6px; }
   .trust ul { gap: 4px 22px; font-size: .9rem; }
   .slider { aspect-ratio: 4 / 3; margin: 0 -16px; }
@@ -418,10 +414,10 @@ html[lang="bn"] .foot-h { font-size: 1.12rem; font-weight: 500; }
 }
 
 /* ---------- typography: Source Sans 3 for English, SolaimanLipi for all Bangla ---------- */
-:is(.brand-name, .envoy-name, .slide figcaption b, .about-text .lede, .facts dt, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .side-quote p, .began-text h3, .h-sec, .foot-h) { font-family: var(--serif); }
-html[lang="bn"] :is(.brand-name, .envoy-name, .slide figcaption b, .about-text .lede, .facts dt, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .side-quote p, .began-text h3, .h-sec, .foot-h) { font-family: var(--bnserif); }
-:is(.brand-name, .envoy-name, .slide figcaption b, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .facts dt) { font-weight: 600; }
-.brand-name, .envoy-name { letter-spacing: -.005em; }
+:is(.brand-name, .slide figcaption b, .about-text .lede, .facts dt, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .side-quote p, .began-text h3, .h-sec, .foot-h) { font-family: var(--serif); }
+html[lang="bn"] :is(.brand-name, .slide figcaption b, .about-text .lede, .facts dt, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .side-quote p, .began-text h3, .h-sec, .foot-h) { font-family: var(--bnserif); }
+:is(.brand-name, .slide figcaption b, .item h3, .box h3, .why h3, .video h3, .steps b, .profile-body b, .side-list b, .facts dt) { font-weight: 600; }
+.brand-name { letter-spacing: -.005em; }
 .h-sec, .foot-h { text-transform: none; letter-spacing: 0; font-weight: 500; }
 .h-sec { font-size: 1.45rem; line-height: 1.25; }
 .foot-h { font-size: 1.2rem; }

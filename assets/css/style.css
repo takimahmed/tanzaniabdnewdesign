@@ -1815,3 +1815,17 @@ main *:not(.vg-led img):not(.leader-card img):not(.round-btn), .modal-box, .ligh
   .ht-body b { margin-top: 3px; padding-top: 4px; font-size: .76rem; }
   .vg-hero { padding-top: calc(68px + 130px); }
 }
+
+/* wordmark next to the logo */
+.brand { gap: 12px; }
+.brand img { border-radius: 0; }
+.brand-name { font-size: 1.12rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; line-height: 1; }
+.brand-sub { margin-top: 5px; font-size: .62rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; line-height: 1; }
+.brand-lg .brand-name { font-size: 1.5rem; }
+.brand-lg .brand-sub { font-size: .72rem; }
+html[lang="bn"] .brand-name, html[lang="zh"] .brand-name, html[lang="bn"] .brand-sub, html[lang="zh"] .brand-sub { letter-spacing: .02em; }
+html[lang="bn"] .brand-sub, html[lang="zh"] .brand-sub { font-size: .78rem; margin-top: 3px; }
+html[lang="bn"] .brand-lg .brand-sub, html[lang="zh"] .brand-lg .brand-sub { font-size: .9rem; }
+@media (max-width: 380px) { .brand-name { letter-spacing: .08em; } .brand-sub { letter-spacing: .1em; } }
+.brand-lg .brand-sub { font-size: .64rem; white-space: nowrap; }
+.f-brand { max-width: 300px; }
